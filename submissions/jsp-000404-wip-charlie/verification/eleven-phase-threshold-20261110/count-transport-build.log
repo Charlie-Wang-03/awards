@@ -1,0 +1,115 @@
+ℹ [3093/3111] Replayed JSP000404Research.CyclicGraphPotential
+info: JSP000404Research/CyclicGraphPotential.lean:142:0: 'JSP000404Research.CyclicGraph.pathWeight_comp' depends on axioms: [propext]
+info: JSP000404Research/CyclicGraphPotential.lean:143:0: 'JSP000404Research.CyclicGraph.exists_nodup_path_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicGraphPotential.lean:144:0: 'JSP000404Research.CyclicGraph.closed_walk_nonpos_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicGraphPotential.lean:145:0: 'JSP000404Research.CyclicGraph.exists_potential_of_closed_walk_nonpos' depends on axioms: [propext]
+info: JSP000404Research/CyclicGraphPotential.lean:146:0: 'JSP000404Research.CyclicGraph.exists_potential_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3094/3111] Replayed JSP000404Research.CyclicHalfGrid
+info: JSP000404Research/CyclicHalfGrid.lean:107:0: 'JSP000404Research.CyclicGraph.pathWeight_le_potential_difference' depends on axioms: [propext]
+info: JSP000404Research/CyclicHalfGrid.lean:108:0: 'JSP000404Research.CyclicGraph.pathWeight_lt_potential_difference' depends on axioms: [propext]
+info: JSP000404Research/CyclicHalfGrid.lean:109:0: 'JSP000404Research.CyclicGraph.exists_half_grid_retiming' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3095/3111] Replayed JSP000404Research.WeightedHansel
+info: JSP000404Research/WeightedHansel.lean:92:0: 'JSP000404Research.completeWord_sigma_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:93:0: 'JSP000404Research.card_freeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:94:0: 'JSP000404Research.weighted_hansel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:95:0: 'JSP000404Research.weighted_hansel_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3096/3111] Replayed JSP000404Research.IntegralWireCapacity
+info: JSP000404Research/IntegralWireCapacity.lean:157:0: 'JSP000404Research.IntegralWire.phaseSign_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:158:0: 'JSP000404Research.IntegralWire.exists_integer_retiming' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:159:0: 'JSP000404Research.IntegralWire.phaseSign_eq_of_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:160:0: 'JSP000404Research.IntegralWire.card_le_two_pow_of_integral_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3097/3111] Replayed JSP000404Research.CyclicWireLocalGaps
+info: JSP000404Research/CyclicWireLocalGaps.lean:150:0: 'JSP000404Research.IntegralWire.sign_eq_of_equal_time' depends on axioms: [propext, Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:151:0: 'JSP000404Research.IntegralWire.local_signed_gaps_of_monotone_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:152:0: 'JSP000404Research.IntegralWire.local_signed_gaps_of_cyclic_delays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:153:0: 'JSP000404Research.IntegralWire.card_le_two_pow_of_cyclic_wire_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3098/3111] Replayed JSP000404Research.SmallOddWireCapacity
+info: JSP000404Research/SmallOddWireCapacity.lean:180:0: 'JSP000404Research.OddWire.card_le_small_period_of_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3100/3111] Replayed JSP000404Research.ElevenPhaseOrder
+info: JSP000404Research/ElevenPhaseOrder.lean:77:0: 'JSP000404Research.ElevenPhase.ordered_phases_of_integer_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ElevenPhaseOrder.lean:78:0: 'JSP000404Research.ElevenPhase.event_bit_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseOrder.lean:79:0: 'JSP000404Research.ElevenPhase.event_bit_before_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3101/3111] Replayed JSP000404Research.ElevenPhaseCores
+info: JSP000404Research/ElevenPhaseCores.lean:157:0: 'JSP000404Research.ElevenPhase.core3_impossible' depends on axioms: [propext]
+info: JSP000404Research/ElevenPhaseCores.lean:158:0: 'JSP000404Research.ElevenPhase.core5_impossible' depends on axioms: [propext, Quot.sound]
+ℹ [3102/3111] Replayed JSP000404Research.ElevenPhaseLRAT
+info: JSP000404Research/ElevenPhaseLRAT.lean:42:0: 'JSP000404Research.ElevenPhase.packing_refutation' depends on axioms: [propext]
+ℹ [3103/3111] Replayed JSP000404Research.ElevenPhaseCNFModel
+info: JSP000404Research/ElevenPhaseCNFModel.lean:183:0: 'JSP000404Research.ElevenPhase.modelFormula_eq' depends on axioms: [propext]
+⚠ [3104/3111] Replayed JSP000404Research.ElevenPhaseSATHelpers
+warning: JSP000404Research/ElevenPhaseSATHelpers.lean:47:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ℹ [3105/3111] Replayed JSP000404Research.ElevenPhaseCoverData
+info: JSP000404Research/ElevenPhaseCoverData.lean:81:0: 'JSP000404Research.ElevenPhase.group_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCoverData.lean:82:0: 'JSP000404Research.ElevenPhase.support_low_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCoverData.lean:83:0: 'JSP000404Research.ElevenPhase.support_special_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCoverData.lean:84:0: 'JSP000404Research.ElevenPhase.support_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3106/3111] Replayed JSP000404Research.ElevenPhaseCNFSemantics
+warning: JSP000404Research/ElevenPhaseCNFSemantics.lean:69:22: This simp argument is unused:
+  positive
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hk, hki, hkj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: JSP000404Research/ElevenPhaseCNFSemantics.lean:127:0: 'JSP000404Research.ElevenPhase.packing_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3107/3111] Replayed JSP000404Research.ElevenPhaseSequential
+warning: JSP000404Research/ElevenPhaseSequential.lean:26:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:28:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:44:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:56:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:56:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:58:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:58:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: JSP000404Research/ElevenPhaseSequential.lean:89:0: 'JSP000404Research.ElevenPhase.sequentialClauses_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3111] Replayed JSP000404Research.ElevenPhaseValuation
+info: JSP000404Research/ElevenPhaseValuation.lean:71:0: 'JSP000404Research.ElevenPhase.packingValuation_long_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseValuation.lean:72:0: 'JSP000404Research.ElevenPhase.packingValuation_medium_counter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ElevenPhaseValuation.lean:73:0: 'JSP000404Research.ElevenPhase.packingValuation_high_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3109/3111] Replayed JSP000404Research.ElevenPhasePackingLogic
+warning: JSP000404Research/ElevenPhasePackingLogic.lean:41:15: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: JSP000404Research/ElevenPhasePackingLogic.lean:41:29: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: JSP000404Research/ElevenPhasePackingLogic.lean:154:0: 'JSP000404Research.ElevenPhase.packing_contradiction_of_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3110/3111] Replayed JSP000404Research.ElevenPhaseCounting
+info: JSP000404Research/ElevenPhaseCounting.lean:150:0: 'JSP000404Research.ElevenPhase.saturation_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3111/3111] Built JSP000404Research.ElevenPhaseCountTransport (24s)
+info: JSP000404Research/ElevenPhaseCountTransport.lean:109:0: 'JSP000404Research.ElevenPhase.long_prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCountTransport.lean:110:0: 'JSP000404Research.ElevenPhase.medium_prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCountTransport.lean:111:0: 'JSP000404Research.ElevenPhase.high_prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCountTransport.lean:112:0: 'JSP000404Research.ElevenPhase.missing_cross_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3111 jobs).

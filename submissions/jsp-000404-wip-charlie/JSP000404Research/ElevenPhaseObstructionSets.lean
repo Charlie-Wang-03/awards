@@ -58,7 +58,7 @@ theorem selected_avoids_obstructionSets {V : Type*} [Fintype V] (code : V → Fi
   classical
   intro core hc hall
   have classified := (List.all_eq_true.mp obstructionSets_classified) core hc
-  rcases Bool.or_eq_true.mp classified with h3 | h5
+  rcases Bool.or_eq_true_iff.mp classified with h3 | h5
   · unfold matchesCore3 at h3
     obtain ⟨i, _, hi⟩ := List.any_eq_true.mp h3
     apply selected_avoids_core3 code phase hshared hcoherent i

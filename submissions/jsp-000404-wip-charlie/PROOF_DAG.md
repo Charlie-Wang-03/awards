@@ -440,3 +440,35 @@ The written proof is `NINE_PHASE_CAPACITY_PROOF.md`; focused evidence is in
 `verification/nine-phase-threshold-20261105/`. The 64-module / 1,088-declaration
 transitive audit passes with only the three standard axioms. No geometric
 capacity assumption is hidden in the exported original-point theorems.
+
+## Completed coherent eleven-phase branch — 2026-11-10
+
+`ElevenPhaseMaximal` proves completion to the 198-row catalog using a local
+three-coordinate maximality criterion and an exact pruned kernel check.
+`ElevenPhaseCatalog` proves pair separation and disjoint supports by bitmask
+algebra. `ElevenPhaseCoverData` and `ElevenPhaseCounting` derive the necessary
+orbit saturation counts from any separated family with at least 41 rows.
+`ElevenPhaseCountTransport` connects these finite-set counts to the unary
+counter semantics used by the explicit propositional certificate.
+
+`ElevenPhaseCores` and `ElevenPhaseCoreLemmas` exclude 66 three-row and 22
+five-row cores by triple coherence. `ElevenPhaseObstructionSets` transfers
+these exclusions to all CNF obstruction clauses. The structured formula,
+valuation and sequential-counter proofs connect the counts to the ordinary
+Lean LRAT refutation. `ElevenPhaseCapacity.card_le_forty_of_coherent_rows`
+then proves capacity forty with no unproved counting or catalog premise.
+
+`ElevenPhaseRows`, `ElevenPhaseOrder`, `ElevenPhaseSchedule`, and
+`OrderedElevenPhase` preserve every actual pair event and its triple order.
+`PlanarElevenPhaseThreshold` discharges the retiming and winding premises
+from ordinary finite injective planar sets. `OriginalEightyCases` proves all
+original lower bounds for 3 <= N <= 80. The umbrella imports this chain.
+The focused build passes with 3,295 jobs; its transitive axiom audit passes
+87 research modules / 1,489 declarations / zero failures. Evidence and the
+independent exact finite checker are under
+`verification/eleven-phase-threshold-20261110/`.
+
+The remaining complete-problem obligation is general B at n >= 6, first
+unresolved at original N=81. The new collapse locality lemma and fixed-phase
+nonclique obstruction are separate written/computational research; neither
+is assumed by the verified eleven-phase theorem.

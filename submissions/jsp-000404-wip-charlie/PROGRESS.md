@@ -352,3 +352,36 @@ sampled clocks; the targeted q=9 solver search returned UNKNOWN, so this is
 not a theorem. The reproducibility scripts, finite search output, build status,
 and exact resume points are recorded in
 `verification/eleven-phase-wip-20261106/`.
+
+## Eleven-phase resumption — 2026-11-10
+
+The user explicitly resumed research from `b100a096`. The original paused
+checkpoint remains in history. `ElevenPhaseCountTransport` now builds with
+unchanged theorem statements: explicit finite-sum rewriting and bounded
+simplification fix the four former elaboration failures.
+`ElevenPhaseObstructionSets` now builds after correcting the Boolean disjunction
+iff lemma. Both focused logs report only standard axioms. The missing
+`ElevenPhaseCapacity` and `OriginalEightyCases` now complete the assembled chain.
+The focused build passes with 3,295 jobs. The imported-closure axiom audit passes
+for 87 research modules and 1,489 declarations with zero failures; only
+`propext`, `Classical.choice`, and `Quot.sound` occur.
+
+The new independent standard-library checker
+`scripts/check_eleven_phase_capacity.py` passes exhaustive row completion,
+support/count data, all 88 phase obstructions, exact structural CNF matching,
+and every one of the 3,838 RUP additions ending in the empty clause. This is
+complementary finite evidence for the verified Lean chain. The complete written
+argument is `ELEVEN_PHASE_CAPACITY_PROOF.md`, with focused verification under
+`verification/eleven-phase-threshold-20261110/`. The unconditional ordinary
+5*pi/6 threshold is now proved, and `original_lower_three_through_eighty`
+covers every original lower bound for 3 <= N <= 80. General B now starts at
+n=6; the first unresolved original cardinality is N=81.
+
+General B research continues in parallel on selection of a collapse phase
+and selection of a critical-root independent-set representation. Neither
+unproved selection principle is assumed by the finite eleven-phase chain.
+`UNIT_COLLAPSE_LOCALITY_RESEARCH.md` proves a unique-short-gap reduction and
+an exact five-phase local description in ordinary mathematics. A new exactly
+checked eight-wire example excludes classifying every fixed-phase colouring
+obstruction by a complete bad five-set. These further results are not yet
+Lean formalized and do not decide the existential choice of phase.

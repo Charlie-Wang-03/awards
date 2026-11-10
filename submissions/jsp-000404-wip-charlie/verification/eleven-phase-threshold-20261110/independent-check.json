@@ -1,0 +1,80 @@
+{
+  "checker_sha256": "a2b377aac70763904e46466e8b13181780940bfb5546dc236da5b97d6b676565",
+  "cnf": {
+    "clauses": 3915,
+    "exact_structural_match": true,
+    "variables": 616
+  },
+  "cores": {
+    "classified_obstruction_sets": 88,
+    "incoherent_triples": 66,
+    "incompatible_five_row_cores": 22,
+    "method": "explicit shared phases and tournament order"
+  },
+  "cover": {
+    "each_row_weight": 12,
+    "group_sizes": [
+      22,
+      66,
+      22,
+      22
+    ],
+    "possible_residual_counts": [
+      [
+        41,
+        3,
+        4,
+        0,
+        1,
+        0
+      ],
+      [
+        41,
+        3,
+        4,
+        2,
+        0,
+        0
+      ]
+    ],
+    "residual_columns": [
+      "rows",
+      "long_rows",
+      "missing_low",
+      "missing_medium",
+      "missing_high",
+      "missing_special"
+    ],
+    "separated_pairs_checked": 18117,
+    "slots": 132,
+    "total_weight": 506
+  },
+  "elapsed_seconds": 0.42,
+  "lrat": {
+    "deleted_clauses": 0,
+    "empty_clause_derived": true,
+    "rup_additions": 3838,
+    "status": "passed",
+    "unit_propagation_hints": 136358
+  },
+  "rows": {
+    "all_partial_rows_completed": true,
+    "assignments_examined": 177147,
+    "maximal_rows": 198,
+    "occupied_histogram": {
+      "6": 22,
+      "8": 154,
+      "10": 22
+    },
+    "proper_partial_rows": 16237
+  },
+  "scope": "Independent finite evidence; Lean remains the proof authority",
+  "sources_sha256": {
+    "ElevenPhaseCNFModel.lean": "0b1f102c0e73037fa604000d03123208ed32adc3c9b859dbd709c987888c5c68",
+    "ElevenPhaseCertificate/packing.cnf": "97e34261c6b703a28ba9744f678e34d46868aa97435ead92d61f055390247def",
+    "ElevenPhaseCertificate/packing.lrat": "cbf26119806dbd539fc8a1d35e0603395d8d17c4e7f63781e56930662d3b3434",
+    "ElevenPhaseCores.lean": "214a2500cd71620080f45975f0320a11ca0419a491879354e8cc69ddf8ce7947",
+    "ElevenPhaseData.lean": "16057faa5e6afed55e88e2ba765ae109ac7041f0c564db38ab1b951cadb5ceff"
+  },
+  "status": "all_checks_passed"
+}

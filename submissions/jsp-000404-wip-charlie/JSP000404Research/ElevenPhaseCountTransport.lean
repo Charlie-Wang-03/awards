@@ -8,8 +8,7 @@ open scoped BigOperators
 
 theorem prefixCount_fin_card (input : ℕ → Bool) (n : ℕ) :
     prefixCount input n = ((Finset.univ : Finset (Fin n)).filter fun i ↦ input i.val).card := by
-  rw [Finset.card_filter, Fin.sum_univ_eq_sum_range]
-  rfl
+  simp only [Finset.card_filter, prefixCount, ← Fin.sum_univ_eq_sum_range]
 
 theorem missingBit_iff (selected : Fin 198 → Bool) (i : ℕ) :
     missingBit selected i = true ↔ slotIndex (missingSlot i) ∉ coveredSet selected := by
@@ -27,8 +26,6 @@ theorem long_prefix_eq (selected : Fin 198 → Bool) :
   rw [hfilter, longGroup, Finset.filter_image,
     Finset.card_image_of_injective _ coordinates_injective.2.2.2]
   congr 1
-  ext i
-  simp [chosenLong, longIndex, Nat.mod_eq_of_lt i.isLt]
 
 theorem medium_prefix_eq (selected : Fin 198 → Bool) :
     prefixCount (missingBit selected) 66 = (missingGroup selected mediumGroup).card := by
@@ -40,9 +37,10 @@ theorem medium_prefix_eq (selected : Fin 198 → Bool) :
     simp [missingGroup]
   rw [hfilter, mediumGroup_image, Finset.filter_image,
     Finset.card_image_of_injective _ coordinates_injective.1]
-  congr 1
+  apply congrArg Finset.card
   ext i
-  simp [missingBit_iff, missingSlot, mediumSlot, Nat.mod_eq_of_lt i.isLt]
+  simp only [Finset.mem_filter, Finset.mem_univ, true_and, missingBit_iff,
+    missingSlot, mediumSlot, i.isLt, ↓reduceIte, Nat.mod_eq_of_lt i.isLt]
 
 theorem high_prefix_eq (selected : Fin 198 → Bool) :
     prefixCount (fun i ↦ missingBit selected (66 + i)) 22 =
@@ -55,10 +53,12 @@ theorem high_prefix_eq (selected : Fin 198 → Bool) :
     simp [missingGroup]
   rw [hfilter, highGroup, Finset.filter_image,
     Finset.card_image_of_injective _ coordinates_injective.2.1]
-  congr 1
+  apply congrArg Finset.card
   ext i
   have hnot : ¬66 + i.val < 66 := by omega
-  simp [missingBit_iff, missingSlot, highSlot, hnot, Nat.mod_eq_of_lt i.isLt]
+  simp only [Finset.mem_filter, Finset.mem_univ, true_and, missingBit_iff,
+    missingSlot, highSlot, hnot, ↓reduceIte, Nat.add_sub_cancel_left,
+    Nat.mod_eq_of_lt i.isLt]
 
 theorem high341_covered (selected : Fin 198 → Bool)
     (hzero : (missingGroup selected specialGroup).card = 0) :

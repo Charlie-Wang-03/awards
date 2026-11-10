@@ -1761,3 +1761,6 @@ import JSP000404Research.OriginalSmallCases
 
 -- Triple coherence excludes saturation of the nine-phase cover, completing N<=40.
 import JSP000404Research.OriginalFortyCases
+
+-- The weighted eleven-phase cover and coherence certificate complete N<=80.
+import JSP000404Research.OriginalEightyCases

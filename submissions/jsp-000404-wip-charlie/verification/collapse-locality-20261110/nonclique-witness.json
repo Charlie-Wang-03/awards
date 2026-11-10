@@ -1,0 +1,8 @@
+{
+  "n": 8,
+  "q": 9,
+  "pair_order": "lexicographic unordered pairs of 0,...,7",
+  "values": [0, 2, 3, 0, 1, 2, 2, 8, 8, 2, 6, 3, 8, 4, 0, 0, 0, 4, 0, 0, 0, 1, 6, 6, 8, 3, 8, 8],
+  "scope": "The free collapse at phase 0 is impossible, and its bad-triple hypergraph has no complete five-vertex subhypergraph. Other phases succeed.",
+  "discovery": "Untrusted finite-domain search; independently checked using only integer arithmetic and exhaustive colourings."
+}
