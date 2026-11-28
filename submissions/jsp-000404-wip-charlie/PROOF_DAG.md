@@ -7,6 +7,10 @@ that unrestricted selection lemma. No effect on the verified finite chains.
 The free-colour collapse selection remains open. Four idle height levels
 give a smaller sufficient search family (`MIDDLE_PHASE_COLOURING_RESEARCH.md`),
 but no universal phase-selection input has been proved or assumed in Lean.
+The final-proper-core strengthening of MIS encoding is also false for a
+canonical zero-upper-bound clock; its checker exhausts 37 cores at q=9.
+The weaker retiming-plus-MIS representation remains open. Thirteen-phase
+catalog experiments do not yet discharge the next B(6) node.
 
 Current status: 2026-11-10. Research only. The original problem is now stated
 in Lean, but no theorem proving the full statement exists yet.

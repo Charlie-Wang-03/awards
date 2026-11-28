@@ -1,5 +1,17 @@
 # Half-grid signs and maximal independent sets
 
+2026-11-28 clarification: the stronger requirement that both positive and
+negative supports remain independent on the **final** residual odd cycle is
+false even for the greatest feasible potential below the all-zero upper bound.
+The independent checker `scripts/check_canonical_proper_core_obstruction.py`
+checks an eleven-wire period-nine example, all 37 residual odd-gap cycles,
+and both common polarities. The weaker MIS representation still succeeds on
+that clock. See `verification/canonical-proper-core-obstruction-20261128/`.
+The 66 original-cut exploratory clocks all passed the stronger test, but a
+rotation of clock 85 refuted its universal version. Canonical zero-upper-bound
+retiming depends on the initial cut; it is also different from critical-root
+retiming. Neither normalization may be substituted for the other silently.
+
 2026-11-05, after the completed family-A checkpoint `449be4d2`. Family B
 remains open. The fixed-schedule representation proposed at `727fc926` now
 has an exact coherent counterexample, even allowing arbitrary coordinate

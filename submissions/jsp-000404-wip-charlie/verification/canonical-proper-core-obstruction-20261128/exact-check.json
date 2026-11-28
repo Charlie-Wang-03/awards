@@ -1,0 +1,10 @@
+{
+  "scope": "Exact finite checker, not Lean or the original geometric theorem",
+  "events": 55,
+  "triangles": 165,
+  "arcs": 110,
+  "candidate_cores": 37,
+  "proper_cores": 2,
+  "incompatible_proper_core_polarities": 4,
+  "weaker_encoding": true
+}

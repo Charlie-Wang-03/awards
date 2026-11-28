@@ -11,6 +11,12 @@ selection via an independently checked nine-wire bad-K5 example.
 `MIDDLE_PHASE_COLOURING_RESEARCH.md` records a written reduction to six
 colourings of four idle height levels. Its phase-existence assertion remains
 unproved; successful finite tests and timed-out SMT queries are not proofs.
+The stronger final-proper-core MIS shortcut is now excluded even for one
+zero-upper-bound canonical clock; its weaker MIS encoding succeeds. Evidence:
+`verification/canonical-proper-core-obstruction-20261128/` and its independent
+checker. A thirteen-phase catalog search has started in ignored `artifacts/`:
+520 maximal rows, an exact rational covering upper bound 169/2, and locally
+incoherent small cores. It has not yet proved capacity eighty or extended Lean.
 After relocation, a focused `lake env lean JSP000404Research/OriginalEightyCases.lean`
 run again passed, with only the three standard axioms printed. Its log is
 `artifacts/original-eighty-relocation-20261128.log`; this is not a full rebuild.
