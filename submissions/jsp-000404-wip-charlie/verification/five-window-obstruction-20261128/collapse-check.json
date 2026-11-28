@@ -1,0 +1,276 @@
+[
+  {
+    "source": "witness.json",
+    "phases": [
+      {
+        "phase": 0,
+        "bad_triples": 87,
+        "colouring": null,
+        "search_nodes": 11
+      },
+      {
+        "phase": 1,
+        "bad_triples": 116,
+        "colouring": null,
+        "search_nodes": 5
+      },
+      {
+        "phase": 2,
+        "bad_triples": 110,
+        "colouring": null,
+        "search_nodes": 7
+      },
+      {
+        "phase": 3,
+        "bad_triples": 120,
+        "colouring": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "search_nodes": 7
+      },
+      {
+        "phase": 4,
+        "bad_triples": 151,
+        "colouring": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "search_nodes": 7
+      },
+      {
+        "phase": 5,
+        "bad_triples": 170,
+        "colouring": null,
+        "search_nodes": 15
+      },
+      {
+        "phase": 6,
+        "bad_triples": 127,
+        "colouring": null,
+        "search_nodes": 5
+      },
+      {
+        "phase": 7,
+        "bad_triples": 105,
+        "colouring": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "search_nodes": 7
+      },
+      {
+        "phase": 8,
+        "bad_triples": 81,
+        "colouring": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "search_nodes": 7
+      }
+    ]
+  },
+  {
+    "source": "nineteen-wire.json",
+    "phases": [
+      {
+        "phase": 0,
+        "bad_triples": 100,
+        "colouring": null,
+        "search_nodes": 9
+      },
+      {
+        "phase": 1,
+        "bad_triples": 136,
+        "colouring": null,
+        "search_nodes": 5
+      },
+      {
+        "phase": 2,
+        "bad_triples": 131,
+        "colouring": null,
+        "search_nodes": 5
+      },
+      {
+        "phase": 3,
+        "bad_triples": 137,
+        "colouring": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "search_nodes": 6
+      },
+      {
+        "phase": 4,
+        "bad_triples": 165,
+        "colouring": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "search_nodes": 5
+      },
+      {
+        "phase": 5,
+        "bad_triples": 181,
+        "colouring": null,
+        "search_nodes": 15
+      },
+      {
+        "phase": 6,
+        "bad_triples": 153,
+        "colouring": null,
+        "search_nodes": 5
+      },
+      {
+        "phase": 7,
+        "bad_triples": 120,
+        "colouring": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "search_nodes": 7
+      },
+      {
+        "phase": 8,
+        "bad_triples": 105,
+        "colouring": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "search_nodes": 7
+      }
+    ]
+  }
+]

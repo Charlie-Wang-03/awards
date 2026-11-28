@@ -1,7 +1,18 @@
 # JSP-000404 progress
 
-**INCOMPLETE — family A and all original cases through N=40 are kernel-checked.**
-2026-11-05, Windows. No complete original-problem theorem or prize submission.
+Workspace update, 2026-11-28: the user confirmed the moved repository
+`D:\github-repos\awards` as the current workspace; `D:\awards` no longer exists.
+`FIVE_WINDOW_OBSTRUCTION.md` now excludes universal abstract five-window
+selection even after any integer retiming of one fixed cyclic incident order.
+The independent checker passes. This changes no previously verified Lean
+threshold: general B for n>=6 remains the outstanding original obligation.
+
+**INCOMPLETE — family A and all original cases through N=80 are kernel-checked.**
+Current status: 2026-11-10, Windows. General family B for n>=6 remains open;
+the first unresolved original cardinality is N=81. No complete original-problem
+theorem or prize submission. The completed eleven-phase source and evidence are
+preserved at `9abaaf078c60f8622a3a85e61485350e56a3c2dc`, verified on origin.
+The dated continuation sections below retain earlier research status as history.
 
 **Historical full-replay source:** `b24bf60107959020e7b29b6e1263b739509987b0`
 on `Charlie-Wang-03/awards:codex/jsp-000404-goal-20261105`. Baseline:
@@ -55,9 +66,9 @@ retiming and signed-band packing. `OriginalFirstBranch` proves
 `OriginalLowerBound 3` and the exact first branch of the original formula.
 
 The general family B says that a strict cap at (1-1/(n+1))*pi implies
-cardinality <= 5*2^(n-2), for n >= 2. Its n=2, n=3, and n=4 cases are now
-proved by the five-, seven-, and coherent nine-phase capacities. The general
-n>=5 proof remains open; the first unresolved original cardinality is 41.
+cardinality <= 5*2^(n-2), for n >= 2. Its n=2, n=3, n=4, and n=5 cases are now
+proved by the five-, seven-, coherent nine-, and coherent eleven-phase capacities.
+The general n>=6 proof remains open; the first unresolved original cardinality is 81.
 The older weighted
 lower-strip payment route also remains conditional,
 but family A no longer depends on that route. The source's arbitrary-centre

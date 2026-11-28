@@ -1,6 +1,11 @@
 # JSP-000404 original-problem dependency ledger
 
-Restoration date: 2026-11-05. Research only. The original problem is now stated
+2026-11-28 exclusion: `FIVE_WINDOW_OBSTRUCTION.md` supplies an exact abstract
+eighteen-wire clock excluding every five-window choice under every integer
+retiming of its fixed cyclic incident orders. The general B proof cannot use
+that unrestricted selection lemma. No effect on the verified finite chains.
+
+Current status: 2026-11-10. Research only. The original problem is now stated
 in Lean, but no theorem proving the full statement exists yet.
 
 ## Original statement and acceptance target
@@ -47,9 +52,9 @@ Original all-N equality / lower + epsilon sharpness                  OPEN
 |   |-- direct unweighted threshold route
 |   |   |-- A for every n>=1 via cyclic projection wires             LEAN PASS
 |   |   |-- OriginalLowerBound 3 and exact original first branch     LEAN PASS
-|   |   |-- B at n=2,3,4 via five/seven/coherent-nine-phase capacities LEAN PASS
-|   |   |-- exact original lower bounds for all 3<=N<=40              LEAN PASS
-|   |   |-- B for every n>=5                                         OPEN
+|   |   |-- B at n=2,3,4,5 via five/seven/nine/eleven-phase capacities LEAN PASS
+|   |   |-- exact original lower bounds for all 3<=N<=80              LEAN PASS
+|   |   |-- B for every n>=6                                         OPEN
 |   |   `-- optional affine certificate approach to B                OPEN
 |   `-- alternative sufficient weighted route:
 |       |-- actual cycles from injective planar points; order/cap transfer
