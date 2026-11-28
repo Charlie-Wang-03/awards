@@ -82,3 +82,21 @@ the period-seven clock inequalities. These are positive certificates, not
 a proof that arbitrary clocks admit such a phase. The bad-triple hypergraph
 is smaller than the set of all triples in a five-window clique, explaining
 why the stronger window assertion can fail while collapse still succeeds.
+
+## Minimum-event and minimum-active selection also fail
+
+`minimum-phase.json` supplies a different nine-wire period-nine clock.
+Its event counts at phases 0,...,8 are `[6,6,1,5,2,3,7,4,2]`; its active-wire
+counts are `[7,5,2,8,3,5,6,5,3]`. Phase 2 is the unique minimum for both
+statistics. Nevertheless the collapse with this middle phase, deleting [1,3],
+has a complete bad five-set on wires 0,1,2,3,4. Their ten pair times are
+`[4,3,1,1,2,1,1,0,0,3]` in lexicographic pair order. After the quotient map
+F(0)=0, F(1)=F(2)=F(3)=1, F(t)=t-2 for t>=3, every triple in the five-set
+has its two outer event times less than two apart. Any two-colouring has a
+monochromatic triple among five vertices, so this phase cannot work.
+
+The independent checker verifies the complete parent clock, both unique
+minimum counts, and all ten bad triples. Thus neither choosing a phase
+with fewest events nor choosing one with fewest active wires is a general
+phase-selection proof. Other phases do work. This is another exclusion
+of a proposed shortcut, not a counterexample to existential collapse.

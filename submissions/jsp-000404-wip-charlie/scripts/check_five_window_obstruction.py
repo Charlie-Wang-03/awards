@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / 'verification/five-window-obstruction-20261128'
 
 
-def check(w):
+def check(w, require_large=True):
     n, q = w['size'], w['doubled_period']
     pairs = list(combinations(range(n), 2))
     values = w['times']
@@ -53,7 +53,9 @@ def check(w):
             lengths.append(1+max((lengths[j] for j in range(i)
                                  if ranks[orders[start][j]] > ranks[v]), default=0))
         heights.append(max(lengths))
-    assert heights == w['window_sizes'] and min(heights) >= 6
+    assert heights == w['window_sizes']
+    if require_large:
+        assert min(heights) >= 6
     return pairs, events, heights
 
 
@@ -138,6 +140,22 @@ def main():
                 assert abs(a-c) >= 2 and abs(a-b) <= q-4 and abs(b-c) <= q-4
             successes[entry['source']].append(cut)
     report['verified_successful_collapse_phases'] = successes
+    minimum = json.loads((EVIDENCE/'minimum-phase.json').read_text())
+    minimum_pairs, _, _ = check(minimum, require_large=False)
+    minimum_times = dict(zip(minimum_pairs, minimum['times']))
+    assert minimum['doubled_period'] == 9 and minimum['bad_cut'] == 1
+    event_counts = [minimum['times'].count(t) for t in range(9)]
+    active_counts = [len({v for p, t in minimum_times.items() if t == phase for v in p})
+                     for phase in range(9)]
+    assert event_counts[2] == 1 and active_counts[2] == 2
+    assert all(event_counts[t] > 1 and active_counts[t] > 2 for t in range(9) if t != 2)
+    core = minimum['core']
+    assert len(core) == len(set(core)) == 5
+    quotient = lambda t: 0 if t == 0 else max(1, t-2)
+    for i, j, k in combinations(sorted(core), 3):
+        assert abs(quotient(minimum_times[i, j])-quotient(minimum_times[j, k])) < 2
+    report['unique_minimum_phase_has_bad_K5'] = {
+        'middle_phase': 2, 'event_counts': event_counts, 'active_counts': active_counts}
     # This checker does not certify nonextendibility; that is a separate DP check.
     print(json.dumps(report, indent=2))
 

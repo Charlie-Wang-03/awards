@@ -6,9 +6,17 @@ Workspace update, 2026-11-28: the user confirmed the moved repository
 selection even after any integer retiming of one fixed cyclic incident order.
 The independent checker passes. This changes no previously verified Lean
 threshold: general B for n>=6 remains the outstanding original obligation.
+The same evidence now excludes minimum-event and minimum-active phase
+selection via an independently checked nine-wire bad-K5 example.
+`MIDDLE_PHASE_COLOURING_RESEARCH.md` records a written reduction to six
+colourings of four idle height levels. Its phase-existence assertion remains
+unproved; successful finite tests and timed-out SMT queries are not proofs.
+After relocation, a focused `lake env lean JSP000404Research/OriginalEightyCases.lean`
+run again passed, with only the three standard axioms printed. Its log is
+`artifacts/original-eighty-relocation-20261128.log`; this is not a full rebuild.
 
 **INCOMPLETE — family A and all original cases through N=80 are kernel-checked.**
-Current status: 2026-11-10, Windows. General family B for n>=6 remains open;
+Current status: 2026-11-28, Windows. General family B for n>=6 remains open;
 the first unresolved original cardinality is N=81. No complete original-problem
 theorem or prize submission. The completed eleven-phase source and evidence are
 preserved at `9abaaf078c60f8622a3a85e61485350e56a3c2dc`, verified on origin.

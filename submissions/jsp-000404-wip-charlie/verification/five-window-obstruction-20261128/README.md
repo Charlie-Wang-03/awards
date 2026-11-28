@@ -12,6 +12,8 @@ The mathematical scope and universal path-bound argument are in
 - `extension-check.json`: three single-wire extension types of the eighteen-wire clock.
 - `collapse-check.json`: explicit successful collapse colourings, independently
   checked on every monochromatic triple. Negative search entries are exploratory.
+- `minimum-phase.json`: nine-wire counterexample to choosing the unique phase
+  with fewest events or fewest active wires; its bad K5 is checked exactly.
 
 No Lean certificate or planar realization is claimed. All-retiming refers to
 integer times, period nine, and the checker's fixed cyclic incident orders.

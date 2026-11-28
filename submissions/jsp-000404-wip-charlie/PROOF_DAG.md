@@ -4,6 +4,9 @@
 eighteen-wire clock excluding every five-window choice under every integer
 retiming of its fixed cyclic incident orders. The general B proof cannot use
 that unrestricted selection lemma. No effect on the verified finite chains.
+The free-colour collapse selection remains open. Four idle height levels
+give a smaller sufficient search family (`MIDDLE_PHASE_COLOURING_RESEARCH.md`),
+but no universal phase-selection input has been proved or assumed in Lean.
 
 Current status: 2026-11-10. Research only. The original problem is now stated
 in Lean, but no theorem proving the full statement exists yet.
