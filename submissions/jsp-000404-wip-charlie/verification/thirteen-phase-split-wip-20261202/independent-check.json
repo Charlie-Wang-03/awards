@@ -1,0 +1,58 @@
+{
+  "scope": "Finite arithmetic and RUP replay; not a Lean or original-problem completion",
+  "maximal_rows": 520,
+  "cases": [
+    {
+      "lengths": [
+        8
+      ],
+      "excluded_cardinality": 18,
+      "maximal_rows": 182,
+      "group_weight": 78,
+      "missing_budget": 6,
+      "clauses": 43512,
+      "verified_core_clauses": {
+        "2": 3458,
+        "4": 37752,
+        "3": 910,
+        "5": 260
+      },
+      "cnf_sha256": "a57fe8d3340d550c9aa329f2774f912c9f53b56842f8ef59d8806be0206654f3",
+      "rup": {
+        "status": "passed",
+        "rup_additions": 72486,
+        "deleted_clauses": 0,
+        "unit_propagation_hints": 4138739,
+        "empty_clause_derived": true
+      },
+      "lrat_sha256": "237d5c71efd3e3dc6c273a194c2d113a554018d28d7dfd1dfe03aa3e7a79b229"
+    },
+    {
+      "lengths": [
+        10,
+        12
+      ],
+      "excluded_cardinality": 64,
+      "maximal_rows": 338,
+      "group_weight": 260,
+      "missing_budget": 4,
+      "clauses": 14500,
+      "verified_core_clauses": {
+        "2": 2886,
+        "4": 7930,
+        "3": 832,
+        "5": 78,
+        "6": 52
+      },
+      "cnf_sha256": "c889fbb29763259af7e467a0c9867091c838cae282b7b27e656701ab77fed3c3",
+      "rup": {
+        "status": "passed",
+        "rup_additions": 37850,
+        "deleted_clauses": 0,
+        "unit_propagation_hints": 2499701,
+        "empty_clause_derived": true
+      },
+      "lrat_sha256": "aff44404ae4d53052241763ef12f9c45b3ca572787022993503e7941a898948d"
+    }
+  ]
+}

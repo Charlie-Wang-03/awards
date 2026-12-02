@@ -1,5 +1,20 @@
 # JSP-000404 progress
 
+2026-12-02 continuation: `THIRTEEN_PHASE_CAPACITY_WIP.md` records independently
+checked finite C13 split refutations giving row-group bounds 17 and 63.
+The full CNF premises and RUP certificates passed the standard-library
+checker; compressed inputs are retained in
+`verification/thirteen-phase-split-wip-20261202/`. Lean catalog completeness
+and the ten/twelve-row propositional refutation have passed (the latter uses
+only `propext`). Earlier 4 GiB failures were overcome by synchronous checking
+and abbreviated formula subtrees. The eight-row probe is pending, as are
+the capacity theorem/geometry connection. Original Lean
+coverage therefore remains N<=80, with B(n>=6) unresolved.
+`SENDOV_PUBLICATION_AUDIT_20261202.md` records the user's original PDF,
+Sendov's published complete claim, the precise extremal-step gap, and the
+still-open public correction issue. No accepted change of prize status is
+inferred from that issue.
+
 Workspace update, 2026-11-28: the user confirmed the moved repository
 `D:\github-repos\awards` as the current workspace; `D:\awards` no longer exists.
 `FIVE_WINDOW_OBSTRUCTION.md` now excludes universal abstract five-window
@@ -16,7 +31,7 @@ zero-upper-bound canonical clock; its weaker MIS encoding succeeds. Evidence:
 `verification/canonical-proper-core-obstruction-20261128/` and its independent
 checker. A thirteen-phase catalog search has started in ignored `artifacts/`:
 520 maximal rows, an exact rational covering upper bound 169/2, and locally
-incoherent small cores. It has not yet proved capacity eighty or extended Lean.
+incoherent small cores. At that date it had not proved capacity eighty or extended Lean.
 After relocation, a focused `lake env lean JSP000404Research/OriginalEightyCases.lean`
 run again passed, with only the three standard axioms printed. Its log is
 `artifacts/original-eighty-relocation-20261128.log`; this is not a full rebuild.

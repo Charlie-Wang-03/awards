@@ -1,0 +1,69 @@
+# Published solution claim and current proof audit
+
+Checked 2026-12-02. This note records publication status separately from proof
+validity and separately from our Lean coverage.
+
+## Original supplied PDF
+
+The user supplied `D:/github-repos/awards/ActaMathHung_69.pdf`, the complete
+378-page scanned volume 69 (1995) of Acta Mathematica Hungarica. It contains
+Bl. Sendov, *Minimax of the angles in a plane configuration of points*,
+printed pages 27–46, DOI https://doi.org/10.1007/BF01874605.
+The article occupies PDF pages 29–48 (one-based). Printed pages 39, 40 and 42
+were rendered and visually checked, rather than trusting OCR formulas.
+The user PDF and rendered images are not research source files to upload.
+PDF SHA-256: `785a71aa2fb338fc7a2964653d75eae4234e83bb9e881ecd1d6d1f02944ec123`.
+
+Theorem 4.1 on printed page 42 explicitly claims the complete formula. Its
+first branch is `(1 - 2/(2*n+1))*pi`, with numerator **2**, on
+`2^n < N <= 2^n + 2^(n-2)`. The second branch is
+`(1 - 1/(n+1))*pi`, on `2^n + 2^(n-2) < N <= 2^(n+1)`.
+
+The lower-bound argument depends on Lemma 4.1, printed pages 37–40. On page
+39 the four-centre case c.2 asserts, without deriving optimality, that a
+maximizer has exponents `(n-1,n-2,n-2,n-3)`. It then gives the stronger bound
+`2^n + 2^(n-3)`. Pages 39–40 proceed to a claimed induction by specifying
+maximizing exponent sequences, without proving the requisite extremal step.
+These intermediate assertions need independent justification and cannot be
+imported as established Lean inputs. A failure of these stronger assertions
+does not itself refute Lemma 4.1's weaker bound or the final formula.
+
+## Public status, not an accepted correction
+
+The award catalog still says **Solved**, **Lean proof: No**, and
+**Eligible to claim: No**:
+https://github.com/TheJustinSunPrize/awards/blob/main/problems/catalog-0401-0500.md#JSP-000404
+
+An open correction issue, created 2026-11-30, reports the missing extremal
+step and explicit counterexamples to the intermediate bounds:
+https://github.com/TheJustinSunPrize/awards/issues/5656
+At inspection it was **open**, with one comment; its proposed change to
+Open/partial was not an accepted catalog correction. The author explicitly
+has not inspected the Se92/Se93 short notes. Therefore this is evidence of a
+specific proof problem, not grounds to assert that no complete proof can exist
+anywhere in the literature.
+
+Another public Lean research repository explicitly leaves the full general
+lower bound unproved and presents counterexamples to intermediate claims:
+https://github.com/yooeonwoo/erdos-504-sendov-lean
+We read its public account but have not independently built that repository.
+Do not report its results as our own verification or contributions.
+
+The author's own publication list confirms the two earlier short notes:
+https://parallel.bas.bg/~pencho/sendov/pap9bs.html
+Se92 is volume 45(12), pages 17–20; Se93 is volume 46(5), pages 27–30.
+The longer 1993 Blagoevgrad paper has a Bulgarian version in Fiz.-math. sp.
+34(2), pages 118–127. This search located bibliographic records, not readable
+new proofs. Earlier access attempts and the Russian-text audit are already
+recorded in `UNWEIGHTED_AFFINE_THRESHOLD.md`, section 3; do not repeat them
+unchanged or infer that unread sources cannot contain a repair.
+
+## Consequence for this project
+
+It is inaccurate to describe the problem as having no published solution
+claim. It is also inaccurate to describe our remaining task as a mechanical
+translation of a fully audited general proof. The project must supply a
+closed general lower-bound argument, or identify and check an existing repair.
+Our original imported Lean coverage remains all N from 3 through 80, all
+family A, and epsilon sharpness for all N. The new C13 finite certificates
+are a separate unfinished formalization step, not a complete original proof.

@@ -1,0 +1,25 @@
+Read certificate files; starting kernel reconstruction
+Synchronous kernel reconstruction
+Parsed 8326 initial clauses
+Declared formula tree
+Parsed 37850 LRAT actions
+Kernel checked initial projections
+Kernel checked 2000 RUP clauses
+Kernel checked 4000 RUP clauses
+Kernel checked 6000 RUP clauses
+Kernel checked 8000 RUP clauses
+Kernel checked 10000 RUP clauses
+Kernel checked 12000 RUP clauses
+Kernel checked 14000 RUP clauses
+Kernel checked 16000 RUP clauses
+Kernel checked 18000 RUP clauses
+Kernel checked 20000 RUP clauses
+Kernel checked 22000 RUP clauses
+Kernel checked 24000 RUP clauses
+Kernel checked 26000 RUP clauses
+Kernel checked 28000 RUP clauses
+Kernel checked 30000 RUP clauses
+Kernel checked 32000 RUP clauses
+Kernel checked 34000 RUP clauses
+Kernel checked 36000 RUP clauses
+'JSP000404Research.ThirteenPhaseProbe.ten_twelve_refutation' depends on axioms: [propext]

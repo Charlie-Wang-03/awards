@@ -1,5 +1,15 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02: C13 catalog completion is now kernel-checked. The split CNF
+refutations yielding 17+63=80 passed independent Python premise and RUP
+checks. The ten/twelve propositional refutation has now also passed Lean;
+the eight-row refutation and full semantic transport remain pending.
+Thus B(6) and original N=81 remain unresolved in the imported Lean chain.
+See `THIRTEEN_PHASE_CAPACITY_WIP.md` and the preserved finite certificates.
+The supplied Sendov PDF and latest public proof-gap reports are audited in
+`SENDOV_PUBLICATION_AUDIT_20261202.md`; published/claimed solved status is not
+a substitute for a verified general lower bound.
+
 2026-11-28 exclusion: `FIVE_WINDOW_OBSTRUCTION.md` supplies an exact abstract
 eighteen-wire clock excluding every five-window choice under every integer
 retiming of its fixed cyclic incident orders. The general B proof cannot use

@@ -1,0 +1,40 @@
+{
+  "scope": "Finite proof evidence; Lean capacity and original geometry still pending",
+  "files": [
+    {
+      "artifact": "thirteen-lengths-8-18-20261202.cnf",
+      "compressed_file": "thirteen-lengths-8-18-20261202.cnf.gz",
+      "sha256": "a57fe8d3340d550c9aa329f2774f912c9f53b56842f8ef59d8806be0206654f3",
+      "bytes": 951461,
+      "compressed_bytes": 128800
+    },
+    {
+      "artifact": "thirteen-lengths-8-18-trim-20261202.lrat",
+      "compressed_file": "thirteen-lengths-8-18-trim-20261202.lrat.gz",
+      "sha256": "237d5c71efd3e3dc6c273a194c2d113a554018d28d7dfd1dfe03aa3e7a79b229",
+      "bytes": 27854964,
+      "compressed_bytes": 5942611
+    },
+    {
+      "artifact": "thirteen-lengths-10-12-64-20261202-gac.cnf",
+      "compressed_file": "thirteen-lengths-10-12-64-20261202-gac.cnf.gz",
+      "sha256": "c889fbb29763259af7e467a0c9867091c838cae282b7b27e656701ab77fed3c3",
+      "bytes": 271884,
+      "compressed_bytes": 54337
+    },
+    {
+      "artifact": "thirteen-lengths-10-12-64-trim-20261202-gac.lrat",
+      "compressed_file": "thirteen-lengths-10-12-64-trim-20261202-gac.lrat.gz",
+      "sha256": "aff44404ae4d53052241763ef12f9c45b3ca572787022993503e7941a898948d",
+      "bytes": 16609029,
+      "compressed_bytes": 3111005
+    },
+    {
+      "artifact": "thirteen-six-row-gac-certificates-20261202.json",
+      "compressed_file": "thirteen-six-row-gac-certificates-20261202.json.gz",
+      "sha256": "18a6aaee96788564e71f0b0d48e6ee58ff5f800811b68b099062b7bf52741ac9",
+      "bytes": 76859,
+      "compressed_bytes": 3967
+    }
+  ]
+}
