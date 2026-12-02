@@ -1,0 +1,31 @@
+ℹ [106/106] Built JSP000404Research.FifteenPhaseThreeHoleRefutation (1208s)
+info: JSP000404Research/FifteenPhaseThreeHoleRefutation.lean:12:0: Read certificate files; starting kernel reconstruction
+Synchronous kernel reconstruction
+Parsed 36078 initial clauses
+Declared formula tree
+Parsed 45495 LRAT actions
+Kernel checked initial projections
+Kernel checked 2000 RUP clauses
+Kernel checked 4000 RUP clauses
+Kernel checked 6000 RUP clauses
+Kernel checked 8000 RUP clauses
+Kernel checked 10000 RUP clauses
+Kernel checked 12000 RUP clauses
+Kernel checked 14000 RUP clauses
+Kernel checked 16000 RUP clauses
+Kernel checked 18000 RUP clauses
+Kernel checked 20000 RUP clauses
+Kernel checked 22000 RUP clauses
+Kernel checked 24000 RUP clauses
+Kernel checked 26000 RUP clauses
+Kernel checked 28000 RUP clauses
+Kernel checked 30000 RUP clauses
+Kernel checked 32000 RUP clauses
+Kernel checked 34000 RUP clauses
+Kernel checked 36000 RUP clauses
+Kernel checked 38000 RUP clauses
+Kernel checked 40000 RUP clauses
+Kernel checked 42000 RUP clauses
+Kernel checked 44000 RUP clauses
+info: JSP000404Research/FifteenPhaseThreeHoleRefutation.lean:18:0: 'JSP000404Research.FifteenPhaseSAT.three_hole_refutation' depends on axioms: [propext]
+Build completed successfully (106 jobs).

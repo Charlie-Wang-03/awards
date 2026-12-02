@@ -1,0 +1,73 @@
+{
+  "sources_sha256": {
+    "IntegerDualBound": "0b8f09871619edae79921b31ecf0eab5a1e6868bfd54b4418ab8df4c146d58e5",
+    "FifteenPhaseOrder": "86845de447633db1fbb28f9d70b1ed8fcbda1abc16ec02ed13f0702b1e6516f2",
+    "FifteenPhaseCoherence": "c44bda95b8b055d76944fd5c8323831c366bbaab5845c5a9c62251939f736f40",
+    "FifteenPhaseSchedule": "f6c5db08380cb3d53c8fdb41ea70c13e66b88ad23f59b5f5f18c10a35868e3cb",
+    "FifteenPhaseExtension": "d6ac8961cf5065af4dd0ad33366e5cdfcbeefa1d43c737dc056b60962d6ed18a",
+    "FifteenPhaseProjectedCore": "3098bf5d394749d4816cf0c60708b78174b331b9e6347505794b8b360a1e6753",
+    "WeightedMissingCounterGeneral": "2fd7c775ca0947c17fb83f1232f89dbbc62daceb18c38360470bafd145f71e03",
+    "FifteenPhaseSymmetry": "d2eba27e229c4a97cefd15bb4bd4888c2863c027f01b56771607d5c5e3ea34a4",
+    "FifteenPhaseThreeHoleRefutation": "2396ca83a28b6cb070c71ea48fe96b8750dc4d90d44e2b00031c2ebd07e4eaf3",
+    "FifteenPhaseRowSymmetry": "1479dc8fa8f909f396f709ccbde139bf76559a842e62404c2b3aae0ac18f3a8d"
+  },
+  "observed_builds": [
+    {
+      "target": "JSP000404Research.IntegerDualBound",
+      "exit_code": 0,
+      "jobs": 3092
+    },
+    {
+      "target": "JSP000404Research.FifteenPhaseSchedule",
+      "exit_code": 0,
+      "jobs": 3103
+    },
+    {
+      "target": "JSP000404Research.FifteenPhaseExtension",
+      "exit_code": 0,
+      "jobs": 3106
+    },
+    {
+      "targets": [
+        "JSP000404Research.FifteenPhaseProjectedCore",
+        "JSP000404Research.WeightedMissingCounterGeneral"
+      ],
+      "exit_code": 0,
+      "jobs": 3110
+    },
+    {
+      "target": "JSP000404Research.FifteenPhaseSymmetry",
+      "exit_code": 0,
+      "jobs": 3100
+    },
+    {
+      "target": "JSP000404Research.FifteenPhaseThreeHoleRefutation",
+      "exit_code": 0,
+      "jobs": 106,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "target": "JSP000404Research.FifteenPhaseRowSymmetry",
+      "exit_code": 0,
+      "jobs": 3103,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Only listed interfaces; complete finite capacity interpretation pending",
+  "reduced_inputs_sha256": {
+    "pair-phase-capacity-reduced-20261202.cnf": "3cb9a28bf0beeffea848d0779629bc480ce905f4544b3fb4916017d130eee892",
+    "pair-phase-capacity-reduced-20261202.lrat": "7db8fa5510e9ce1ae90f92ff1af1eef1c6e0aaa423cb92a750843a1cd527c56d",
+    "pair-phase-capacity-reduced-20261202-initial-map.json": "f7db35230aad7fec4b29069203dd29f34880005b9ce834399921dbaa296ac5b5"
+  },
+  "restore_replay": "Restored to a separate ignored directory; all three reduced outputs byte-identical."
+}

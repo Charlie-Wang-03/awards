@@ -7,6 +7,11 @@ still N=161,...,168; the new Lean interval 169..256 is recorded separately.
 
 ## Exact proposed statement and why it would suffice
 
+Update: the C15,h=3 instance now has an independently verified complete finite
+certificate for f_3<=85, using conditional integer duals followed by RUP.
+See `verification/fifteen-three-hole-20261202/`. Its complete Lean interpretation
+is pending. This does not settle C15,h=5 or the general proposed inequality.
+
 Let q=2n+1 with n>=2. Consider a finite family of maximal proper partial
 two-colour rows on Cq. Require a single shared phase for every pair of rows,
 opposite occupied bits at that phase, and triangle coherence: the movement

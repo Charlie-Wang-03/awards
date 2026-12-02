@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "excludes_86": true,
+  "pair_steps": 743,
+  "row_steps": 4,
+  "dual_bounds": 2929,
+  "seconds": 61.5,
+  "sat": {
+    "variables": 21676,
+    "clauses": 88824,
+    "unit": 12,
+    "budget": 18,
+    "rup": {
+      "status": "passed",
+      "rup_additions": 45495,
+      "deleted_clauses": 0,
+      "unit_propagation_hints": 5511261,
+      "empty_clause_derived": true
+    }
+  },
+  "sha256": {
+    "D:\\github-repos\\awards\\submissions\\jsp-000404-wip-charlie\\verification\\fifteen-three-hole-20261202\\stage3.json.gz": "7940f4f6ac9a72e4eddc9f2074c378154475014a7e65c658dfedae2bedbe9cc7",
+    "D:\\github-repos\\awards\\submissions\\jsp-000404-wip-charlie\\verification\\fifteen-three-hole-20261202\\stage2.json.gz": "e76888a3f6bc000f4475b7c22425c7afbb7795450cb1ee715fd6e8cf96cfb1b9",
+    "D:\\github-repos\\awards\\submissions\\jsp-000404-wip-charlie\\verification\\fifteen-three-hole-20261202\\stage1.json.gz": "bd54a3a42c7b170c10aaeec61c680b36f34007c0cebac8a9a81ae250d4c28b83",
+    "verification\\fifteen-three-hole-20261202\\capacity.cnf.gz": "8f3fdc62e2b8c2926a5edb659b37c77f1923365bd8839a95fb848484e8cbbfe5",
+    "verification\\fifteen-three-hole-20261202\\capacity.lrat.gz": "6836cb0e8566c115cae9df053fe7013806186e0d6a2b82118d7fa1fedd59a816",
+    "verification\\fifteen-phase-cover-20261202\\cover.json": "3f46038c687077eda3dc637830ba13ff324defc0c42d73173aafd1aa1c180ba9"
+  },
+  "scope": "Independent finite certificate replay; not Lean kernel verification"
+}

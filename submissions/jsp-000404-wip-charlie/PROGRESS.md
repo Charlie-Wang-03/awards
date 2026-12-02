@@ -1,5 +1,20 @@
 # JSP-000404 progress
 
+2026-12-02 independently checked finite advance: shared-phase conditional
+integer duals and a retained RUP refutation now exclude 86 coherent C15
+three-hole rows. The full standard-library replay passes, including every
+geometric premise and counter clause. See `verification/fifteen-three-hole-20261202/`.
+The general profile remains open; complete Lean transport of this finite
+bound is pending. `IntegerDualBound.weighted_upper_bound` is kernel-checked
+with standard three axioms. Original Lean coverage is unchanged, with first
+gap N=161. Do not treat a propositional refutation alone as geometric transport.
+
+The retained 45,495-step propositional refutation has now passed Lean kernel
+reconstruction with only `propext`. C15 order, coherent rows, maximal extension,
+projected-third exclusion, phase symmetries, and the general weighted counter
+have also built successfully. Concrete conditional-dual interpretation remains
+unfinished, so this does not yet improve the original Lean interval.
+
 2026-12-02 forbidden-core refinement: `CoreDoubleStarCut.lean` proves the
 universal Boolean double-star counting inequality with only the standard
 three axioms (focused build passed). The geometric core premise is explicit;

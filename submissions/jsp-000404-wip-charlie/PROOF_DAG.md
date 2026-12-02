@@ -1,5 +1,19 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 new finite node, outside the completed Lean chain:
+`verification/fifteen-three-hole-20261202/` independently proves C15 f_3<=85
+from shared phases and triangle coherence. The checker verifies 2,929 integer
+dual bounds, all initial geometric constraints, symmetry, the exact weighted
+counter, and 45,495 retained RUP steps. The arithmetic soundness theorem
+`IntegerDualBound.weighted_upper_bound` is kernel-checked. Remaining Lean nodes:
+concrete dual data/premises, conditional deduction induction, phase symmetry,
+the counter/CNF interpretation, and original ordered-wire transport. The
+propositional refutation has passed kernel reconstruction with only `propext`.
+The C15 order/coherence/extension/projected-third interfaces and general
+weighted counter have passed, as have abstract phase-rotation/reflection
+invariance. Concrete certificate semantics remain unfinished; no new original
+interval is claimed until every dependency has passed.
+
 2026-12-02 isolated verified lemma: `CoreDoubleStarCut.double_star` is a
 kernel-checked Boolean counting result, with standard three axioms only.
 Its application requires a separately proved forbidden-core premise. It is
