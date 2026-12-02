@@ -68,8 +68,9 @@ This propagation is a finite proof, not an assumption of global realizability.
 
 The proof inputs are preserved as deterministic gzip files with byte hashes
 in `verification/thirteen-phase-split-wip-20261202/`. The raw artifact names
-below are recovery anchors. The independent checker has passed on both
-complete inputs; no Lean capacity theorem is claimed yet.
+below are recovery anchors. The independent checker has passed on both complete
+inputs. The capacity and geometric chain subsequently passed too, as recorded
+at the top of this note.
 
 - `artifacts/thirteen-lengths-8-18-20261202.cnf`: 43,512 clauses.
 - `artifacts/thirteen-lengths-8-18-trim-20261202.lrat`: 72,486 RUP additions,

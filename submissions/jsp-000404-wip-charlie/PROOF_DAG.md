@@ -1,5 +1,12 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 candidate: sparse odd-gap five-phase graph colouring plus binary
+choices on adjacent complementary pairs implies the exact family-B capacity
+by a written injective-code proof. `SPARSE_PHASE_COLOURING_RESEARCH.md` records
+the argument and finite witnesses avoiding older encoding/window obstructions.
+The node selecting a suitable core remains open, both at a fixed clock and
+after retiming. This candidate is outside the verified Lean dependency chain.
+
 2026-12-02 exclusion: the all-phase six idle-height-rule selection node is
 refuted by the independently checked nineteen-wire period-nine witness in
 `verification/idle-height-obstruction-20261202/`. Arbitrary idle colours with
@@ -45,10 +52,10 @@ give a smaller sufficient search family (`MIDDLE_PHASE_COLOURING_RESEARCH.md`),
 but no universal phase-selection input has been proved or assumed in Lean.
 The final-proper-core strengthening of MIS encoding is also false for a
 canonical zero-upper-bound clock; its checker exhausts 37 cores at q=9.
-The weaker retiming-plus-MIS representation remains open. Thirteen-phase
-catalog experiments do not yet discharge the next B(6) node.
+The weaker retiming-plus-MIS representation remains open. The then-pending B(6)
+node was discharged on 2026-12-02 by the verified chain recorded above.
 
-Current status: 2026-11-10. Research only. The original problem is now stated
+Historical ledger from 2026-11-10 follows. The original problem is stated
 in Lean, but no theorem proving the full statement exists yet.
 
 ## Original statement and acceptance target

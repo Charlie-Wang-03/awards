@@ -64,6 +64,17 @@ It is inaccurate to describe the problem as having no published solution
 claim. It is also inaccurate to describe our remaining task as a mechanical
 translation of a fully audited general proof. The project must supply a
 closed general lower-bound argument, or identify and check an existing repair.
-Our original imported Lean coverage remains all N from 3 through 80, all
-family A, and epsilon sharpness for all N. The new C13 finite certificates
-are a separate unfinished formalization step, not a complete original proof.
+The later continuation on the same date completed the C13 finite certificates
+and their original-plane transport. Imported Lean coverage is now every
+N from 3 through 160, all family A, and epsilon sharpness for all N, with a
+complete transitive axiom audit. This is still not a complete original proof.
+
+## Additional formalization search
+
+The [ATLAS source file](https://github.com/Deicyde/atlas-lean/blob/wiki/autoform-blueprint/WantedExt/Combinatorics/BlumenthalMinimaxAngleErdosProblem504Wanted.lean)
+was fetched directly through the GitHub connector. Its returned blob SHA was
+`fe7fb0e14583ebbf58adf71af3f4c7d5f07b9565`. The file defines the geometric
+quantity and the proposed value statement, but its final declaration uses
+`theorem_wanted`. Its historical solved-status comment cites Sendov; it is
+not an implemented Lean proof of that statement. No source from this package
+was imported, copied, or kernel-verified here.

@@ -1,5 +1,14 @@
 # JSP-000404 progress
 
+2026-12-02 additional research: `SPARSE_PHASE_COLOURING_RESEARCH.md` gives a
+written direct capacity implication from a five-colourable odd-gap five-phase
+crossing graph plus complementary binary coordinates. This is weaker than
+sign-preserving MIS representation and avoids the preserved fixed-MIS and
+consecutive-window obstructions in exact finite checks. The independent replay
+is `scripts/check_sparse_phase_colouring.py`. Universal core selection, with or
+without retiming, remains unproved; no new all-N Lean theorem is asserted.
+The finite lower/sharpness coverage below is unchanged.
+
 2026-12-02 general-route correction: a directed exchange search found an exact
 nineteen-wire period-nine counterexample to the all-phase six idle-height
 colouring conjecture. All 54 prescribed rules fail; independent checking also

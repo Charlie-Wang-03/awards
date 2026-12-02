@@ -94,3 +94,28 @@ This is a five-wire subclock of normalized retained sample 3, and its original
 triangle inequalities are checked directly by the script. Other cuts and the
 right-side choice still work, so it does not refute global side selection.
 It rules out reducing all side-graph failures to propagation of anchored units.
+
+Further checks include the older nine-wire forced-interval obstruction and
+the eight-wire nonclique collapse obstruction. Both admit side-graph choices;
+the middle-phase prescription here is weaker than prescribing colours over
+the entire two-phase collapsed interval. These distinct conditions must not
+be conflated. Also, neither implication between a right-side solution at cut k
+and a left-side solution at cut k+1 holds on the 91 retained samples (59 and
+16 failed implications respectively). The paired successes of the nineteen-wire
+witness therefore do not supply a general adjacent-cut transport rule.
+
+A literature check of the primary paper [Representing Permutations with Few
+Moves](https://arxiv.org/abs/1508.03674) found results counting straight moves
+per wire, not a bound on our common periodic phase schedule with delay two.
+Its abstract does not provide the required global selection theorem. The
+connection with 321-avoiding two-phase permutations is only a possible change
+of language at present, not a new bound or a source-based proof repair.
+
+A subsequent adversarial SMT synthesis at N=13, q=11 checked four coherent
+models and learned 75 clauses excluding their successful fixed colourings.
+It returned UNKNOWN (`canceled`) after 50.234 seconds. The initially incorrect
+negative-side contraction formula was corrected and exhaustively compared with
+the exact integer contraction on every phase before this run. Neither an
+obstruction nor an UNSAT proof was obtained. See local
+`artifacts/side-graph-cegis-13-11-20261202.json`; do not count this timeout as
+evidence of universal selection.
