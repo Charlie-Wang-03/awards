@@ -1,5 +1,11 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 exclusion: the all-phase six idle-height-rule selection node is
+refuted by the independently checked nineteen-wire period-nine witness in
+`verification/idle-height-obstruction-20261202/`. Arbitrary idle colours with
+fixed active middle colours remain possible on this witness. Do not use the
+old sampled six-rule conjecture as an induction premise.
+
 2026-12-02: C13 catalog completion is now kernel-checked. The split CNF
 refutations yielding 17+63=80 passed independent Python premise and RUP
 checks. Both propositional refutations have now also passed Lean, together

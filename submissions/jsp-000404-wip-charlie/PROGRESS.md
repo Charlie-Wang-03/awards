@@ -1,5 +1,12 @@
 # JSP-000404 progress
 
+2026-12-02 general-route correction: a directed exchange search found an exact
+nineteen-wire period-nine counterexample to the all-phase six idle-height
+colouring conjecture. All 54 prescribed rules fail; independent checking also
+verifies arbitrary idle colourings at four phases with active middle colours
+fixed. See `verification/idle-height-obstruction-20261202/`. This excludes the
+height-uniform restriction, not unrestricted collapse or the original problem.
+
 2026-12-02 continuation: `THIRTEEN_PHASE_CAPACITY_WIP.md` records independently
 checked finite C13 split refutations giving row-group bounds 17 and 63.
 The full CNF premises and RUP certificates passed the standard-library

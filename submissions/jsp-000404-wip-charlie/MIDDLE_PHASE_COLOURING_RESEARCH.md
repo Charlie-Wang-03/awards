@@ -1,5 +1,13 @@
 # Middle movements and four idle levels
 
+2026-12-02 update: **the all-phase six-rule selection conjecture is false.**
+The exact nineteen-wire, period-nine witness and independent checker are in
+`verification/idle-height-obstruction-20261202/`. All 54 phase/rule combinations
+fail. Arbitrary idle-vertex colourings with the middle active colours fixed
+still succeed at phases 3, 4, 7, and 8. The four-level reduction below remains
+a correct description of a restricted family, but no longer a viable universal
+selection theorem. Earlier successful finite samples did not justify it.
+
 2026-11-28. Written reduction; selection remains unproved. No new Lean theorem.
 
 Fix a collapse at k and view the five-phase window in the order before k-1.
