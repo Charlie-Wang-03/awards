@@ -1,5 +1,12 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 isolated verified lemma: `CoreDoubleStarCut.double_star` is a
+kernel-checked Boolean counting result, with standard three axioms only.
+Its application requires a separately proved forbidden-core premise. It is
+not imported into the original theorem chain and gives no new interval.
+Complete core-local first/second-moment distributions have only numerical
+target-86 feasibility evidence; no exact capacity or original theorem follows.
+
 2026-12-02 exact semidefinite relaxation exclusion: a rational target-86 point
 passes the specified three-hole C15 linear model and positive semidefiniteness.
 The full matrix is certified by a rational Gram matrix plus an exactly checked

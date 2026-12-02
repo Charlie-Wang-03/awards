@@ -160,3 +160,63 @@ The next finite formulation must retain information omitted by this model,
 such as the actual shared phase chosen by each selected pair and consistency
 with third rows. Alternatively, a general structural proof may bypass moment
 relaxations entirely. No universal profile theorem follows from this exclusion.
+
+## A stronger consequence of the same forbidden cores
+
+Shared-phase inspection found a separating inequality, but no new geometric
+core was needed: it comes from a different degree-two consequence of a core
+already in the list. For a tree T on a forbidden core C, every proper selected
+subset S satisfies
+
+    |S| <= number of edges of T incident to S.
+
+Indeed, root T at an unselected vertex. Assign to each selected vertex its
+edge to its parent; these are distinct incident edges. Expanding the union
+indicator on each edge gives the valid moment inequality
+
+    sum_(uv in E(T)) y_uv <= sum_(v in C) (deg_T(v)-1)*x_v.
+
+The earlier single-row conditionings correspond only to star trees. Trees
+with two centers give additional constraints. In the exact PSD point, 90 of
+the 1,690 known cores violate a minimum-spanning-tree version. For example
+C={24,32,48,62,74} gives
+
+    y_24,74 + y_24,32 + y_24,48 + y_74,62 <= 2*x_24 + x_74.
+
+The exact excess is 12716973045432/300000000000000. The core was already known;
+the stronger consequence was missing. A minimum spanning tree with edge
+weights x_u+x_v-y_uv finds the most violated tree inequality for a fixed core.
+The discovery audit rechecks the saved inequalities on all proper Boolean
+subsets of their small cores. This excludes the displayed point only.
+
+The universal Boolean double-star counting lemma is now Lean-verified in
+`JSP000404Research/CoreDoubleStarCut.lean`, with only the standard three axioms.
+Its premise explicitly says the whole core is forbidden. It does not discharge
+any geometric core premise or prove a new original capacity bound. The finite
+discovery model now adds 2,414 distinct double-star inequalities from the five
+nontrivial core orbits; the known sharp 85-row family satisfies every added
+constraint by exact integer checks. The stronger target-86 model is being
+tested separately from the already certified weaker feasible model.
+
+The double-star SDP run returned AlmostSolved with no measured inequality
+violation, equality error about 7.1e-11 and minimum full-matrix eigenvalue
+about 7.38e-6. This is numerical evidence only. Numerical local feasibility
+tests report that three known core orbits have no Boolean distribution
+matching that point's first and second moments; no exact separator is claimed.
+Consequently the next model introduces an explicit probability for every
+proper subset of each of the 33 core orbit representatives, matching all
+local x and y coordinates. There are 671 additional nonnegative variables;
+the exact 60-fold average of the sharp 85-row family satisfies these new
+local equations. This includes every valid inequality of each individual
+core's first/second-moment polytope, rather than just selected trees.
+
+The resulting cardinality LP, retaining the fixed-N=86 degree identities but
+dropping the total-cardinality equality, reports an optimum 86.7441060967.
+Its SDP version at exactly 86 has 3,251 variables and 323 equality rows;
+Clarabel reports Solved after 30 iterations (about 64 seconds), with maximum
+equality error 7.72e-13, no measured inequality/bound violation, and minimum
+full-matrix eigenvalue 4.56e-6. Neither numerical result is an exact certificate.
+They do not justify more of the unchanged core-local relaxation. Explicit
+shared-phase information, beyond local distributions of row selection, is
+the next formulation to examine. The exact weaker feasible certificate
+remains valid and unchanged.

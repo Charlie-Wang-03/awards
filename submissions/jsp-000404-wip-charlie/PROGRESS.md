@@ -1,5 +1,14 @@
 # JSP-000404 progress
 
+2026-12-02 forbidden-core refinement: `CoreDoubleStarCut.lean` proves the
+universal Boolean double-star counting inequality with only the standard
+three axioms (focused build passed). The geometric core premise is explicit;
+this adds no original capacity theorem. Stronger core-local moment models
+still report numerical target-86 feasibility, including complete proper-subset
+distributions for all 33 known core orbits. These numerical findings are not
+proofs; see `MOMENT_CAPACITY_RESEARCH_20261202.md`. Original coverage and the
+first unresolved N=161 are unchanged.
+
 2026-12-02 stronger exact route exclusion: the same finite three-hole C15
 moment model at N=86 has a rational feasible point whose full 550-by-550 moment
 matrix is positive semidefinite. The independent standard-library replay
