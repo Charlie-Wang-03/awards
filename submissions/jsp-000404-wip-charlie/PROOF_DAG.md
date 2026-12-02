@@ -3,8 +3,11 @@
 2026-12-02: C13 catalog completion is now kernel-checked. The split CNF
 refutations yielding 17+63=80 passed independent Python premise and RUP
 checks. Both propositional refutations have now also passed Lean, together
-with weighted-cover facts and local-time-to-row transport. The row-exclusion
-certificates and full CNF semantic transport remain pending.
+with weighted-cover facts and local-time-to-row transport. All 52 six-row
+exclusions and their coherent-row bridge have now passed. Fixed-pair
+projection soundness, weighted-counter semantics, and C13 input histograms
+also passed; the 26,087 smaller concrete exclusions are checking in batches.
+The complete finite exclusion family and full CNF semantic transport remain pending.
 Thus B(6) and original N=81 remain unresolved in the imported Lean chain.
 See `THIRTEEN_PHASE_CAPACITY_WIP.md` and the preserved finite certificates.
 The supplied Sendov PDF and latest public proof-gap reports are audited in

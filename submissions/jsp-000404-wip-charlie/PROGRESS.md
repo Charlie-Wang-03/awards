@@ -8,6 +8,13 @@ checker; compressed inputs are retained in
 and both propositional refutations have passed (each uses only `propext`).
 The eight-row probe required an 8 GiB process limit. The split weighted-cover
 facts and the direct thirteen-phase local-time/coherence transport also passed.
+All 52 six-row propagation traces and their arbitrary coherent-family bridge
+have now passed. Fixed-pair projection soundness also passed; 26,087 concrete
+certificates are being kernel-checked in finite batches. Canonical weighted
+counter semantics and the two input histograms passed as well.
+The specialized counter budgets and generic semantics for every retained
+clause-reference constructor have passed. Exact full formula alignment is
+generated but awaits the remaining batch builds and importable refutations.
 The capacity theorem/full geometry connection remain pending. Original Lean
 coverage therefore remains N<=80, with B(n>=6) unresolved.
 `SENDOV_PUBLICATION_AUDIT_20261202.md` records the user's original PDF,
