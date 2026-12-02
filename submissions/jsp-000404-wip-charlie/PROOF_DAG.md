@@ -1,5 +1,12 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 relaxation exclusion only: the exact moment certificate passes
+7,550 symmetry-closed base constraints and their degree-two conditionings at
+target 86, while failing an explicit square-nonnegativity constraint. See
+`verification/pair-moment-obstruction-20261202/`. This is not a coherent family,
+not an original counterexample, and not a new Lean dependency. Square-cut
+infeasibility and general binomial profile bounds remain unproved.
+
 2026-12-02 experimental node only: row-constrained insertion has an explicit
 bitset reachability argument, 120 brute-force regression cases, and replayed
 finite clock evidence. It has not been formalized in Lean and proves no

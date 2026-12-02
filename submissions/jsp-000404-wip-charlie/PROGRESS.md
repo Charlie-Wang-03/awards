@@ -1,5 +1,13 @@
 # JSP-000404 progress
 
+2026-12-02 exact relaxation obstruction: a denominator-ten moment assignment
+passes the complete symmetry-closed degree-two model for 86 three-hole C15
+rows, but an integer square evaluates to -4776340/10. The standard-library
+checker in `verification/pair-moment-obstruction-20261202/` passes. This shows
+that the specified linear relaxation is insufficient and that the point is
+not realizable; it proves neither a larger row family nor the desired bound.
+The original Lean theorem chain is unchanged.
+
 2026-12-02 profile falsification follow-up: the row-constrained insertion
 algorithm in `scripts/check_hole_profile_insertion.py` passed 120 exhaustive
 small cases and replayed all retained final clocks. Its finite exchanges found

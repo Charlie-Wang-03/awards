@@ -128,6 +128,18 @@ refutation. Their small wrong-output regression passed 640 cases; that does
 not certify these large instances. Neither encoding improvement currently
 closes a mathematical gap.
 
+A subsequent degree-two relaxation enforces shared orbit moments x_i,y_ij,
+all packing/core inequalities conditioned on selection and nonselection of
+each row, and the exact-cardinality identities. At q=15,h=3,N=86 it has an
+**exact feasible solution with denominator ten**. The independent checker
+`scripts/check_pair_moment_obstruction.py` verifies the entire explicit model
+in `verification/pair-moment-obstruction-20261202/`, including symmetry closure.
+This rules out proving 85 from that particular finite linear relaxation alone.
+The solution is not an actual row family: an explicitly checked integer square
+has purported expectation -4776340/10. Nonnegativity of all squares is therefore
+a genuinely additional necessary condition. Exploratory square-cut iterations
+are not yet an exact capacity certificate and have not entered Lean.
+
 ## Elementary boundary groups: a written general proof
 
 The following two group bounds need only pair separation. They do not require
