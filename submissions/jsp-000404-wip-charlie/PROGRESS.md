@@ -1,5 +1,14 @@
 # JSP-000404 progress
 
+2026-12-02 general-route candidate: `HOLE_PROFILE_RESEARCH_20261202.md` proposes
+the componentwise bound `2*choose(n,h)+choose(n-1,h-1)` for coherent maximal
+rows of period `2n+1` with odd hole count `h`. Summing would give general B,
+but the bound is unproved. The sharp construction's histogram has a direct
+binary-transition count, and 94 retained clocks give no counterexample.
+Independent catalog/premise/RUP checking now certifies the small h=3 bounds
+11 at q=9 and 26 at q=11. These refinements have not entered Lean; the
+verified original ranges below are unchanged. See `verification/hole-profile-20261202/`.
+
 2026-12-02 fifteen-phase positive bound (focused Lean build passed): an
 independently checked rational cover of all 1,366 maximal C15 rows has total
 weight 677/4. Its disjoint occupied-length groups give the integer bound

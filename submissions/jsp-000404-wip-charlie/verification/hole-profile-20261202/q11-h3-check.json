@@ -1,0 +1,27 @@
+{
+  "period": 11,
+  "length": 8,
+  "holes": 3,
+  "excluded_size": 27,
+  "catalog": 198,
+  "active": 154,
+  "unit": 4,
+  "total_weight": 110,
+  "missing_budget": 2,
+  "geometric_clauses": 1496,
+  "variables": 616,
+  "clauses": 2240,
+  "rup": {
+    "status": "passed",
+    "rup_additions": 4324,
+    "deleted_clauses": 1805,
+    "unit_propagation_hints": 239418,
+    "empty_clause_derived": true
+  },
+  "scope": "Independent finite certificate; no general theorem or Lean acceptance",
+  "sha256": {
+    "q11-cover.json": "36298319199f8b48eaa5f66829c9526ecfeeb8197c186e4b57be3a0e88dda4a7",
+    "q11-h3.cnf.gz": "13635b1dbc4d3e4de9e531199fcfc242b00c4eb5cf092dfd3d12c420f3872962",
+    "q11-h3.lrat.gz": "442827f472b848cc9cd275f80ddb81ef8633ee50cf0782f4f9e964e3a12866bb"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "period": 11,
+  "states": 198,
+  "row_orbits": 9,
+  "word_orbits": 94,
+  "exact_value": "253/6",
+  "weights": [
+    {
+      "representative": 293,
+      "size": 22,
+      "weight": "1/4"
+    },
+    {
+      "representative": 307,
+      "size": 22,
+      "weight": "1/6"
+    },
+    {
+      "representative": 331,
+      "size": 22,
+      "weight": "1/4"
+    },
+    {
+      "representative": 333,
+      "size": 22,
+      "weight": "1/4"
+    },
+    {
+      "representative": 339,
+      "size": 22,
+      "weight": "1/2"
+    },
+    {
+      "representative": 341,
+      "size": 22,
+      "weight": "1/2"
+    }
+  ],
+  "dual": [
+    {
+      "row": [
+        137,
+        546
+      ],
+      "weight": "11/3"
+    },
+    {
+      "row": [
+        149,
+        554
+      ],
+      "weight": "33/4"
+    },
+    {
+      "row": [
+        165,
+        586
+      ],
+      "weight": "33/4"
+    },
+    {
+      "row": [
+        165,
+        594
+      ],
+      "weight": "11/4"
+    },
+    {
+      "row": [
+        169,
+        594
+      ],
+      "weight": "11/2"
+    },
+    {
+      "row": [
+        293,
+        594
+      ],
+      "weight": "11/4"
+    },
+    {
+      "row": [
+        341,
+        682
+      ],
+      "weight": "11"
+    }
+  ],
+  "scope": "Exact LP optimum only; no coherent capacity or original bound"
+}

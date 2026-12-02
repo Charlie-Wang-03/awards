@@ -1,0 +1,48 @@
+{
+  "period": 9,
+  "states": 78,
+  "row_orbits": 5,
+  "word_orbits": 30,
+  "exact_value": "21",
+  "weights": [
+    {
+      "representative": 73,
+      "size": 6,
+      "weight": "1/2"
+    },
+    {
+      "representative": 83,
+      "size": 18,
+      "weight": "1/2"
+    },
+    {
+      "representative": 85,
+      "size": 18,
+      "weight": "1/2"
+    }
+  ],
+  "dual": [
+    {
+      "row": [
+        37,
+        138
+      ],
+      "weight": "9"
+    },
+    {
+      "row": [
+        73,
+        146
+      ],
+      "weight": "3"
+    },
+    {
+      "row": [
+        85,
+        170
+      ],
+      "weight": "9"
+    }
+  ],
+  "scope": "Exact LP optimum only; no coherent capacity or original bound"
+}

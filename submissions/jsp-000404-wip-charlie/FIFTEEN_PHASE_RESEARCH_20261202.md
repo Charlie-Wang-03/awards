@@ -64,3 +64,10 @@ Local replay inputs and programs are under ignored `artifacts/`:
 `fifteen_subclock_groups_20261202.py`, and their dated JSON outputs. A future
 certificate approach must certify every added obstruction and actual
 coherence transport, as in C13, before using any solver outcome as a proof.
+
+The subsequent [hole-profile investigation](HOLE_PROFILE_RESEARCH_20261202.md)
+identifies a general binomial candidate explaining the sharp histograms,
+checks 94 retained clocks against it, and preserves independent C9/C11
+three-hole certificates. This remains a possible route to the general theorem,
+not a proved general inequality. The later C15 all-triangle searches are
+recorded there; both stronger middle-group targets remain unresolved.

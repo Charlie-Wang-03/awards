@@ -1,5 +1,13 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 open node: the binomial hole-profile conjecture in
+`HOLE_PROFILE_RESEARCH_20261202.md` would imply the general family-B capacity
+by summing over odd hole counts. It is stronger than the original total bound
+and remains unproved. Independent C9/C11 three-hole certificates are outside
+the Lean chain; they check finite premises and RUP proofs, not a general
+induction. A naive weak-separation identification is explicitly refuted by
+the existing sharp 160-wire clock.
+
 2026-12-02 C15 chain, all modules and original top-level theorems built:
 `FifteenPhaseData` -> `FifteenPhaseMaximal` + `FifteenPhaseSupportData` +
 `FifteenPhaseSparseCover` ->
