@@ -1,5 +1,11 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 experimental node only: row-constrained insertion has an explicit
+bitset reachability argument, 120 brute-force regression cases, and replayed
+finite clock evidence. It has not been formalized in Lean and proves no
+universal binomial profile or new original interval. The general B node is
+still open; no inference from failure to find a counterexample is permitted.
+
 2026-12-02 open node: the binomial hole-profile conjecture in
 `HOLE_PROFILE_RESEARCH_20261202.md` would imply the general family-B capacity
 by summing over odd hole counts. It is stronger than the original total bound

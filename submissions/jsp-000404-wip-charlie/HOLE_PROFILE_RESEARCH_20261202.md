@@ -91,6 +91,84 @@ The length-10 target 58 has accumulated 60,420 clauses of geometric conflict;
 the length-12 target 86 has 1,690. Both latest 180-second CNF runs timed out.
 Neither result establishes the desired bounds 57 or 85.
 
+The later pair-phase-witness encoding also timed out at both targets after
+120 seconds. Its auxiliary variable for a row pair and phase is forbidden
+when any selected third row excludes that phase; a selected pair must retain
+at least one such witness. This is stronger propagation than learning one
+projected core at a time, but did not produce a finite bound. These exploratory
+auxiliary clauses have not entered the independent certificate checker or Lean.
+
+## Row-constrained insertion and a relaxation diagnostic
+
+`verification/hole-profile-insertion-20261202/` preserves a different test:
+remove one to three wires from a sharp homogeneous subgroup and rebuild it
+using exact one-wire insertion, carrying all permitted new maximal-row codes
+as bitsets through the state graph. Its README gives the layer induction and
+the limits of the result. The standard-library implementation matches direct
+exhaustive enumeration in 120 small cases. A separate replay checks the saved
+final clocks, their full event/triangle conditions, and the initial fixed-row
+nonextendibility in every insertion slot.
+
+The finite searches reported 576 distinct clocks at q=13,h=3, 86 at q=15,h=3,
+and 413 at q=15,h=5. No clock exceeded the conjectured component bound. The
+random paths are not uniform, and the full search histories are not replayed
+by the retained verifier. No general inequality follows. These searches differ
+from the earlier unrestricted sparse-core exchanges: row membership in the
+prescribed hole group is maintained during insertion.
+
+A floating conditional-LP diagnostic added all currently learned geometric
+conflicts and fixed one selected row, checking every symmetry-orbit
+representative. For q=15,h=3 the reported relaxation optima remain between
+87.17 and 87.5; for h=5 between 62.02 and 63. These are not exact certificates,
+but show that this particular single-anchor LP computation did not establish
+the desired integer bounds 85 and 57. Merely rerunning that relaxation is not
+a next proof step. Direct capped-totalizer cardinality encodings also timed
+out at both targets after 120 seconds, without producing a first model or
+refutation. Their small wrong-output regression passed 640 cases; that does
+not certify these large instances. Neither encoding improvement currently
+closes a mathematical gap.
+
+## Elementary boundary groups: a written general proof
+
+The following two group bounds need only pair separation. They do not require
+triangle coherence. They are written arguments, not new Lean dependencies.
+
+For any q=2n+1, a maximal proper row with one hole has alternating occupied
+bits on the path obtained by deleting that hole. Each of its two full binary
+extensions has exactly one equal-neighbour edge. Conversely there are exactly
+2q such full words: choose that edge and its common bit, then alternation fixes
+every other bit consistently because q is odd. Thus each row covers two of
+2q words. Separated rows have disjoint extension sets, giving f_1<=q=R(n,1).
+
+Now let n be odd, so q=2n+1 is 3 modulo 4, and consider n-hole rows. There are
+n+1 occupied sites. Independence of the holes implies that, among consecutive
+occupied sites, exactly one gap has length one and all n other gaps have length
+two: their lengths sum to 2n+1. The position of the adjacent occupied pair and
+its first bit determine the row, so there are 2q rows, transitively permuted
+by rotations and bit complementation.
+
+Let W be the 2q full binary words whose cyclic runs have lengths one, two,
+two,...,two: exactly one run of length one and n runs of length two. There are
+n+1 runs, an even number, so these cyclic words exist. The singleton position
+and its bit determine a word uniquely. Each word has n+1 unequal-neighbour
+edges. For each such edge e -> e+1 there is exactly one compatible n-hole row
+whose adjacent occupied pair is that edge: occupy e and e+1,e+3,...,e+2n-1,
+and use the word's bits. To check alternation, rotate the singleton to zero.
+Then the unequal edges have even initial indices, and the only failure of
+w(t+2) != w(t) is t=q-1. The displayed occupied chain contains zero and never
+uses q-1 as the beginning of a length-two step (if e=q-1, its first step has
+length one instead). Hence all its length-two steps alternate, as does its
+initial unequal edge. Conversely a compatible row's adjacent occupied edge
+must be an unequal edge of the word. This proves that each word covers exactly
+n+1 rows.
+
+Rotation and complementation preserve compatibility and act transitively on
+the 2q rows. Double-counting incidences with the 2q words therefore shows that
+each row has exactly n+1 extensions in W. For a separated family of size f_n,
+disjointness gives (n+1)*f_n <= 2q = 4n+2 < 4(n+1), hence f_n<=3=R(n,n).
+The bounds coincide at n=1. For the intended n>=2 range, the second argument
+applies to odd n>=3. These endpoint counts leave all middle hole groups open.
+
 ## One literature comparison already ruled out
 
 The fixed-cardinality weak-separation theorem of Oh, Postnikov and Speyer

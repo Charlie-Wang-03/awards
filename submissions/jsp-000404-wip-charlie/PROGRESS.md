@@ -1,5 +1,12 @@
 # JSP-000404 progress
 
+2026-12-02 profile falsification follow-up: the row-constrained insertion
+algorithm in `scripts/check_hole_profile_insertion.py` passed 120 exhaustive
+small cases and replayed all retained final clocks. Its finite exchanges found
+no counterexample to the proposed h=3/h=5 bounds; this is not a universal
+proof. See `verification/hole-profile-insertion-20261202/`. The original Lean
+ranges and the first unresolved N=161 remain unchanged.
+
 2026-12-02 general-route candidate: `HOLE_PROFILE_RESEARCH_20261202.md` proposes
 the componentwise bound `2*choose(n,h)+choose(n-1,h-1)` for coherent maximal
 rows of period `2n+1` with odd hole count `h`. Summing would give general B,
