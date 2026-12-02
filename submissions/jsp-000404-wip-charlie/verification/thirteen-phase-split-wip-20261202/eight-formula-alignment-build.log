@@ -1,0 +1,586 @@
+ℹ [3092/3125] Replayed JSP000404Research.CyclicGraphPotential
+info: JSP000404Research/CyclicGraphPotential.lean:142:0: 'JSP000404Research.CyclicGraph.pathWeight_comp' depends on axioms: [propext]
+info: JSP000404Research/CyclicGraphPotential.lean:143:0: 'JSP000404Research.CyclicGraph.exists_nodup_path_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicGraphPotential.lean:144:0: 'JSP000404Research.CyclicGraph.closed_walk_nonpos_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicGraphPotential.lean:145:0: 'JSP000404Research.CyclicGraph.exists_potential_of_closed_walk_nonpos' depends on axioms: [propext]
+info: JSP000404Research/CyclicGraphPotential.lean:146:0: 'JSP000404Research.CyclicGraph.exists_potential_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3093/3125] Replayed JSP000404Research.CyclicHalfGrid
+info: JSP000404Research/CyclicHalfGrid.lean:107:0: 'JSP000404Research.CyclicGraph.pathWeight_le_potential_difference' depends on axioms: [propext]
+info: JSP000404Research/CyclicHalfGrid.lean:108:0: 'JSP000404Research.CyclicGraph.pathWeight_lt_potential_difference' depends on axioms: [propext]
+info: JSP000404Research/CyclicHalfGrid.lean:109:0: 'JSP000404Research.CyclicGraph.exists_half_grid_retiming' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3094/3125] Replayed JSP000404Research.WeightedHansel
+info: JSP000404Research/WeightedHansel.lean:92:0: 'JSP000404Research.completeWord_sigma_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:93:0: 'JSP000404Research.card_freeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:94:0: 'JSP000404Research.weighted_hansel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:95:0: 'JSP000404Research.weighted_hansel_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3095/3125] Replayed JSP000404Research.IntegralWireCapacity
+info: JSP000404Research/IntegralWireCapacity.lean:157:0: 'JSP000404Research.IntegralWire.phaseSign_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:158:0: 'JSP000404Research.IntegralWire.exists_integer_retiming' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:159:0: 'JSP000404Research.IntegralWire.phaseSign_eq_of_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:160:0: 'JSP000404Research.IntegralWire.card_le_two_pow_of_integral_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3096/3125] Replayed JSP000404Research.CyclicWireLocalGaps
+info: JSP000404Research/CyclicWireLocalGaps.lean:150:0: 'JSP000404Research.IntegralWire.sign_eq_of_equal_time' depends on axioms: [propext, Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:151:0: 'JSP000404Research.IntegralWire.local_signed_gaps_of_monotone_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:152:0: 'JSP000404Research.IntegralWire.local_signed_gaps_of_cyclic_delays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:153:0: 'JSP000404Research.IntegralWire.card_le_two_pow_of_cyclic_wire_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3097/3125] Replayed JSP000404Research.SmallOddWireCapacity
+info: JSP000404Research/SmallOddWireCapacity.lean:180:0: 'JSP000404Research.OddWire.card_le_small_period_of_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3099/3125] Replayed JSP000404Research.ThirteenPhaseCover
+info: JSP000404Research/ThirteenPhaseCover.lean:63:0: 'JSP000404Research.ThirteenPhase.support_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCover.lean:64:0: 'JSP000404Research.ThirteenPhase.support_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCover.lean:65:0: 'JSP000404Research.ThirteenPhase.missing_group_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3100/3125] Replayed JSP000404Research.ThirteenPhaseOrder
+info: JSP000404Research/ThirteenPhaseOrder.lean:76:0: 'JSP000404Research.ThirteenPhase.ordered_phases_of_integer_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ThirteenPhaseOrder.lean:77:0: 'JSP000404Research.ThirteenPhase.event_bit_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseOrder.lean:78:0: 'JSP000404Research.ThirteenPhase.event_bit_before_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3102/3125] Replayed JSP000404Research.ThirteenPhaseProjectedCore
+info: JSP000404Research/ThirteenPhaseProjectedCore.lean:100:0: 'JSP000404Research.ThirteenPhase.Projected.certificate_not_coherent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3103/3125] Replayed JSP000404Research.ElevenPhaseOrder
+info: JSP000404Research/ElevenPhaseOrder.lean:77:0: 'JSP000404Research.ElevenPhase.ordered_phases_of_integer_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ElevenPhaseOrder.lean:78:0: 'JSP000404Research.ElevenPhase.event_bit_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseOrder.lean:79:0: 'JSP000404Research.ElevenPhase.event_bit_before_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3104/3125] Replayed JSP000404Research.PhaseDomainPropagation
+info: JSP000404Research/PhaseDomainPropagation.lean:123:0: 'JSP000404Research.PhaseDomainPropagation.realizes_erasePhase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/PhaseDomainPropagation.lean:124:0: 'JSP000404Research.PhaseDomainPropagation.false_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3105/3125] Replayed JSP000404Research.PhaseDomainPropagationBounded
+info: JSP000404Research/PhaseDomainPropagationBounded.lean:73:0: 'JSP000404Research.PhaseDomainPropagation.exists_compatible_and_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3106/3125] Replayed JSP000404Research.ThirteenPhasePropagationBounded
+info: JSP000404Research/ThirteenPhasePropagationBounded.lean:165:0: 'JSP000404Research.ThirteenPhase.GACBounded.core_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3107/3125] Replayed JSP000404Research.ThirteenPhaseSixCore
+info: JSP000404Research/ThirteenPhaseSixCore.lean:93:0: 'JSP000404Research.ThirteenPhase.six_core_rows_not_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3125] Replayed JSP000404Research.ElevenPhaseCores
+info: JSP000404Research/ElevenPhaseCores.lean:157:0: 'JSP000404Research.ElevenPhase.core3_impossible' depends on axioms: [propext]
+info: JSP000404Research/ElevenPhaseCores.lean:158:0: 'JSP000404Research.ElevenPhase.core5_impossible' depends on axioms: [propext, Quot.sound]
+ℹ [3110/3125] Replayed JSP000404Research.ElevenPhaseLRAT
+info: JSP000404Research/ElevenPhaseLRAT.lean:42:0: 'JSP000404Research.ElevenPhase.packing_refutation' depends on axioms: [propext]
+ℹ [3111/3125] Replayed JSP000404Research.ElevenPhaseCNFModel
+info: JSP000404Research/ElevenPhaseCNFModel.lean:183:0: 'JSP000404Research.ElevenPhase.modelFormula_eq' depends on axioms: [propext]
+⚠ [3112/3125] Replayed JSP000404Research.ElevenPhaseSATHelpers
+warning: JSP000404Research/ElevenPhaseSATHelpers.lean:47:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3113/3125] Replayed JSP000404Research.ElevenPhaseSequential
+warning: JSP000404Research/ElevenPhaseSequential.lean:26:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:28:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:44:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:56:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:56:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:58:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:58:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: JSP000404Research/ElevenPhaseSequential.lean:89:0: 'JSP000404Research.ElevenPhase.sequentialClauses_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3114/3125] Replayed JSP000404Research.WeightedMissingCounter
+warning: JSP000404Research/WeightedMissingCounter.lean:54:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/WeightedMissingCounter.lean:54:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: JSP000404Research/WeightedMissingCounter.lean:70:0: 'JSP000404Research.WeightedMissing.counter_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3125] Replayed JSP000404Research.ThirteenPhaseCNFSemantics
+info: JSP000404Research/ThirteenPhaseCNFSemantics.lean:82:0: 'JSP000404Research.ThirteenPhase.projected_clause_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCNFSemantics.lean:83:0: 'JSP000404Research.ThirteenPhase.six_clause_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCNFSemantics.lean:84:0: 'JSP000404Research.ThirteenPhase.cover_clause_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3125] Replayed JSP000404Research.ThirteenPhaseProjectedBatch0
+info: JSP000404Research/ThirteenPhaseProjectedBatch0.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3117/3125] Replayed JSP000404Research.ThirteenPhaseProjectedLookup
+warning: JSP000404Research/ThirteenPhaseProjectedLookup.lean:15:15: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.getD_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: JSP000404Research/ThirteenPhaseProjectedLookup.lean:36:0: 'JSP000404Research.ThirteenPhase.Projected.certificateLookup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3118/3125] Replayed JSP000404Research.ThirteenPhaseClauseReferences
+info: JSP000404Research/ThirteenPhaseClauseReferences.lean:88:0: 'JSP000404Research.ThirteenPhase.references_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3119/3125] Replayed JSP000404Research.ThirteenPhaseCounting
+info: JSP000404Research/ThirteenPhaseCounting.lean:37:0: 'JSP000404Research.ThirteenPhase.eight_missing_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCounting.lean:38:0: 'JSP000404Research.ThirteenPhase.other_missing_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3120/3125] Replayed JSP000404Research.WeightedMissingCount
+info: JSP000404Research/WeightedMissingCount.lean:32:0: 'JSP000404Research.WeightedMissing.prefix_eq_missing_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3121/3125] Replayed JSP000404Research.ThirteenPhaseCounterData
+info: JSP000404Research/ThirteenPhaseCounterData.lean:31:0: 'JSP000404Research.ThirteenPhase.eight_counter_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCounterData.lean:65:0: 'JSP000404Research.ThirteenPhase.other_counter_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3122/3125] Replayed JSP000404Research.ThirteenPhaseProjectedBatch128
+info: JSP000404Research/ThirteenPhaseProjectedBatch128.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_128_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3123/3125] Replayed JSP000404Research.ThirteenPhaseProjectedBatch256
+info: JSP000404Research/ThirteenPhaseProjectedBatch256.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_256_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3124/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch384
+info: JSP000404Research/ThirteenPhaseProjectedBatch384.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_384_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3125/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch512
+info: JSP000404Research/ThirteenPhaseProjectedBatch512.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_512_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3126/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch640
+info: JSP000404Research/ThirteenPhaseProjectedBatch640.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_640_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3127/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch768
+info: JSP000404Research/ThirteenPhaseProjectedBatch768.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_768_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3128/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch896
+info: JSP000404Research/ThirteenPhaseProjectedBatch896.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_896_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3129/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1024
+info: JSP000404Research/ThirteenPhaseProjectedBatch1024.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1024_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3130/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1152
+info: JSP000404Research/ThirteenPhaseProjectedBatch1152.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1152_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3131/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1280
+info: JSP000404Research/ThirteenPhaseProjectedBatch1280.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1280_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3132/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1408
+info: JSP000404Research/ThirteenPhaseProjectedBatch1408.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1408_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3133/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1536
+info: JSP000404Research/ThirteenPhaseProjectedBatch1536.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1536_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3134/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1664
+info: JSP000404Research/ThirteenPhaseProjectedBatch1664.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1664_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3135/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1792
+info: JSP000404Research/ThirteenPhaseProjectedBatch1792.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1792_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3136/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1920
+info: JSP000404Research/ThirteenPhaseProjectedBatch1920.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1920_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3137/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2048
+info: JSP000404Research/ThirteenPhaseProjectedBatch2048.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2048_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3138/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2176
+info: JSP000404Research/ThirteenPhaseProjectedBatch2176.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2176_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3139/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2304
+info: JSP000404Research/ThirteenPhaseProjectedBatch2304.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2304_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3140/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2432
+info: JSP000404Research/ThirteenPhaseProjectedBatch2432.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2432_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3141/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2560
+info: JSP000404Research/ThirteenPhaseProjectedBatch2560.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2560_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3142/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2688
+info: JSP000404Research/ThirteenPhaseProjectedBatch2688.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2688_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3143/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2816
+info: JSP000404Research/ThirteenPhaseProjectedBatch2816.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2816_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3144/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2944
+info: JSP000404Research/ThirteenPhaseProjectedBatch2944.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2944_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3145/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3072
+info: JSP000404Research/ThirteenPhaseProjectedBatch3072.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3072_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3146/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3200
+info: JSP000404Research/ThirteenPhaseProjectedBatch3200.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3200_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3147/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3328
+info: JSP000404Research/ThirteenPhaseProjectedBatch3328.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3328_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3148/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3456
+info: JSP000404Research/ThirteenPhaseProjectedBatch3456.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3456_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3149/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3584
+info: JSP000404Research/ThirteenPhaseProjectedBatch3584.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3584_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3150/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3712
+info: JSP000404Research/ThirteenPhaseProjectedBatch3712.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3712_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3151/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3840
+info: JSP000404Research/ThirteenPhaseProjectedBatch3840.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3840_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3152/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3968
+info: JSP000404Research/ThirteenPhaseProjectedBatch3968.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3968_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3153/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4096
+info: JSP000404Research/ThirteenPhaseProjectedBatch4096.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4096_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3154/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4224
+info: JSP000404Research/ThirteenPhaseProjectedBatch4224.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4224_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3155/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4352
+info: JSP000404Research/ThirteenPhaseProjectedBatch4352.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4352_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3156/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4480
+info: JSP000404Research/ThirteenPhaseProjectedBatch4480.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4480_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3157/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4608
+info: JSP000404Research/ThirteenPhaseProjectedBatch4608.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4608_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3158/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4736
+info: JSP000404Research/ThirteenPhaseProjectedBatch4736.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4736_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3159/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4864
+info: JSP000404Research/ThirteenPhaseProjectedBatch4864.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4864_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3160/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4992
+info: JSP000404Research/ThirteenPhaseProjectedBatch4992.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4992_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3161/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5120
+info: JSP000404Research/ThirteenPhaseProjectedBatch5120.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5120_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3162/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5248
+info: JSP000404Research/ThirteenPhaseProjectedBatch5248.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5248_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3163/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5376
+info: JSP000404Research/ThirteenPhaseProjectedBatch5376.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5376_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3164/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5504
+info: JSP000404Research/ThirteenPhaseProjectedBatch5504.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5504_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3165/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5632
+info: JSP000404Research/ThirteenPhaseProjectedBatch5632.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5632_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3166/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5760
+info: JSP000404Research/ThirteenPhaseProjectedBatch5760.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5760_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3167/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5888
+info: JSP000404Research/ThirteenPhaseProjectedBatch5888.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5888_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3168/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6016
+info: JSP000404Research/ThirteenPhaseProjectedBatch6016.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6016_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3169/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6144
+info: JSP000404Research/ThirteenPhaseProjectedBatch6144.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6144_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3170/3173] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6272
+info: JSP000404Research/ThirteenPhaseProjectedBatch6272.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6272_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3171/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6400
+info: JSP000404Research/ThirteenPhaseProjectedBatch6400.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6400_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3172/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6528
+info: JSP000404Research/ThirteenPhaseProjectedBatch6528.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6528_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3173/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6656
+info: JSP000404Research/ThirteenPhaseProjectedBatch6656.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6656_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3174/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6784
+info: JSP000404Research/ThirteenPhaseProjectedBatch6784.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6784_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3175/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6912
+info: JSP000404Research/ThirteenPhaseProjectedBatch6912.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6912_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3176/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7040
+info: JSP000404Research/ThirteenPhaseProjectedBatch7040.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7040_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3177/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7168
+info: JSP000404Research/ThirteenPhaseProjectedBatch7168.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7168_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3178/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7296
+info: JSP000404Research/ThirteenPhaseProjectedBatch7296.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7296_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3179/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7424
+info: JSP000404Research/ThirteenPhaseProjectedBatch7424.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7424_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3180/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7552
+info: JSP000404Research/ThirteenPhaseProjectedBatch7552.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7552_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3181/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7680
+info: JSP000404Research/ThirteenPhaseProjectedBatch7680.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7680_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3182/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7808
+info: JSP000404Research/ThirteenPhaseProjectedBatch7808.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7808_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3183/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7936
+info: JSP000404Research/ThirteenPhaseProjectedBatch7936.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7936_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3184/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8064
+info: JSP000404Research/ThirteenPhaseProjectedBatch8064.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8064_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3185/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8192
+info: JSP000404Research/ThirteenPhaseProjectedBatch8192.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8192_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3186/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8320
+info: JSP000404Research/ThirteenPhaseProjectedBatch8320.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8320_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3187/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8448
+info: JSP000404Research/ThirteenPhaseProjectedBatch8448.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8448_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3188/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8576
+info: JSP000404Research/ThirteenPhaseProjectedBatch8576.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8576_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3189/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8704
+info: JSP000404Research/ThirteenPhaseProjectedBatch8704.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8704_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3190/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8832
+info: JSP000404Research/ThirteenPhaseProjectedBatch8832.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8832_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3191/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8960
+info: JSP000404Research/ThirteenPhaseProjectedBatch8960.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8960_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3192/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9088
+info: JSP000404Research/ThirteenPhaseProjectedBatch9088.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9088_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3193/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9216
+info: JSP000404Research/ThirteenPhaseProjectedBatch9216.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9216_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3194/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9344
+info: JSP000404Research/ThirteenPhaseProjectedBatch9344.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9344_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3195/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9472
+info: JSP000404Research/ThirteenPhaseProjectedBatch9472.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9472_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3196/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9600
+info: JSP000404Research/ThirteenPhaseProjectedBatch9600.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9600_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3197/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9728
+info: JSP000404Research/ThirteenPhaseProjectedBatch9728.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9728_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3198/3201] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9856
+info: JSP000404Research/ThirteenPhaseProjectedBatch9856.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9856_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3199/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9984
+info: JSP000404Research/ThirteenPhaseProjectedBatch9984.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9984_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3200/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10112
+info: JSP000404Research/ThirteenPhaseProjectedBatch10112.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10112_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3201/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10240
+info: JSP000404Research/ThirteenPhaseProjectedBatch10240.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10240_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3202/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10368
+info: JSP000404Research/ThirteenPhaseProjectedBatch10368.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10368_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3203/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10496
+info: JSP000404Research/ThirteenPhaseProjectedBatch10496.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10496_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3204/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10624
+info: JSP000404Research/ThirteenPhaseProjectedBatch10624.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10624_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3205/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10752
+info: JSP000404Research/ThirteenPhaseProjectedBatch10752.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10752_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3206/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10880
+info: JSP000404Research/ThirteenPhaseProjectedBatch10880.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10880_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3207/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11008
+info: JSP000404Research/ThirteenPhaseProjectedBatch11008.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11008_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3208/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11136
+info: JSP000404Research/ThirteenPhaseProjectedBatch11136.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11136_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3209/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11264
+info: JSP000404Research/ThirteenPhaseProjectedBatch11264.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11264_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3210/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11392
+info: JSP000404Research/ThirteenPhaseProjectedBatch11392.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11392_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3211/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11520
+info: JSP000404Research/ThirteenPhaseProjectedBatch11520.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11520_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3212/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11648
+info: JSP000404Research/ThirteenPhaseProjectedBatch11648.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11648_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3213/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11776
+info: JSP000404Research/ThirteenPhaseProjectedBatch11776.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11776_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3214/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11904
+info: JSP000404Research/ThirteenPhaseProjectedBatch11904.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11904_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3215/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12032
+info: JSP000404Research/ThirteenPhaseProjectedBatch12032.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12032_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3216/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12160
+info: JSP000404Research/ThirteenPhaseProjectedBatch12160.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12160_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3217/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12288
+info: JSP000404Research/ThirteenPhaseProjectedBatch12288.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12288_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3218/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12416
+info: JSP000404Research/ThirteenPhaseProjectedBatch12416.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12416_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3219/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12544
+info: JSP000404Research/ThirteenPhaseProjectedBatch12544.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12544_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3220/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12672
+info: JSP000404Research/ThirteenPhaseProjectedBatch12672.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12672_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3221/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12800
+info: JSP000404Research/ThirteenPhaseProjectedBatch12800.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12800_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3222/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12928
+info: JSP000404Research/ThirteenPhaseProjectedBatch12928.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12928_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3223/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13056
+info: JSP000404Research/ThirteenPhaseProjectedBatch13056.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13056_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3224/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13184
+info: JSP000404Research/ThirteenPhaseProjectedBatch13184.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13184_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3225/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13312
+info: JSP000404Research/ThirteenPhaseProjectedBatch13312.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13312_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3226/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13440
+info: JSP000404Research/ThirteenPhaseProjectedBatch13440.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13440_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3227/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13568
+info: JSP000404Research/ThirteenPhaseProjectedBatch13568.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13568_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3228/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13696
+info: JSP000404Research/ThirteenPhaseProjectedBatch13696.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13696_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3229/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13824
+info: JSP000404Research/ThirteenPhaseProjectedBatch13824.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13824_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3230/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13952
+info: JSP000404Research/ThirteenPhaseProjectedBatch13952.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13952_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3231/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14080
+info: JSP000404Research/ThirteenPhaseProjectedBatch14080.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14080_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3232/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14208
+info: JSP000404Research/ThirteenPhaseProjectedBatch14208.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14208_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3233/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14336
+info: JSP000404Research/ThirteenPhaseProjectedBatch14336.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14336_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3234/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14464
+info: JSP000404Research/ThirteenPhaseProjectedBatch14464.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14464_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3235/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14592
+info: JSP000404Research/ThirteenPhaseProjectedBatch14592.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14592_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3236/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14720
+info: JSP000404Research/ThirteenPhaseProjectedBatch14720.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14720_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3237/3240] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14848
+info: JSP000404Research/ThirteenPhaseProjectedBatch14848.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14848_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3238/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14976
+info: JSP000404Research/ThirteenPhaseProjectedBatch14976.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14976_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3239/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15104
+info: JSP000404Research/ThirteenPhaseProjectedBatch15104.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15104_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3240/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15232
+info: JSP000404Research/ThirteenPhaseProjectedBatch15232.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15232_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3241/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15360
+info: JSP000404Research/ThirteenPhaseProjectedBatch15360.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15360_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3242/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15488
+info: JSP000404Research/ThirteenPhaseProjectedBatch15488.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15488_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3243/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15616
+info: JSP000404Research/ThirteenPhaseProjectedBatch15616.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15616_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3244/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15744
+info: JSP000404Research/ThirteenPhaseProjectedBatch15744.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15744_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3245/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15872
+info: JSP000404Research/ThirteenPhaseProjectedBatch15872.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15872_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3246/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16000
+info: JSP000404Research/ThirteenPhaseProjectedBatch16000.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16000_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3247/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16128
+info: JSP000404Research/ThirteenPhaseProjectedBatch16128.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16128_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3248/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16256
+info: JSP000404Research/ThirteenPhaseProjectedBatch16256.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16256_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3249/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16384
+info: JSP000404Research/ThirteenPhaseProjectedBatch16384.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16384_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3250/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16512
+info: JSP000404Research/ThirteenPhaseProjectedBatch16512.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16512_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3251/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16640
+info: JSP000404Research/ThirteenPhaseProjectedBatch16640.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16640_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3252/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16768
+info: JSP000404Research/ThirteenPhaseProjectedBatch16768.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16768_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3253/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16896
+info: JSP000404Research/ThirteenPhaseProjectedBatch16896.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16896_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3254/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17024
+info: JSP000404Research/ThirteenPhaseProjectedBatch17024.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17024_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3255/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17152
+info: JSP000404Research/ThirteenPhaseProjectedBatch17152.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17152_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3256/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17280
+info: JSP000404Research/ThirteenPhaseProjectedBatch17280.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17280_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3257/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17408
+info: JSP000404Research/ThirteenPhaseProjectedBatch17408.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17408_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3258/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17536
+info: JSP000404Research/ThirteenPhaseProjectedBatch17536.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17536_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3259/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17664
+info: JSP000404Research/ThirteenPhaseProjectedBatch17664.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17664_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3260/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17792
+info: JSP000404Research/ThirteenPhaseProjectedBatch17792.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17792_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3261/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17920
+info: JSP000404Research/ThirteenPhaseProjectedBatch17920.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17920_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3262/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18048
+info: JSP000404Research/ThirteenPhaseProjectedBatch18048.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18048_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3263/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18176
+info: JSP000404Research/ThirteenPhaseProjectedBatch18176.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18176_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3264/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18304
+info: JSP000404Research/ThirteenPhaseProjectedBatch18304.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18304_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3265/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18432
+info: JSP000404Research/ThirteenPhaseProjectedBatch18432.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18432_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3266/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18560
+info: JSP000404Research/ThirteenPhaseProjectedBatch18560.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18560_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3267/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18688
+info: JSP000404Research/ThirteenPhaseProjectedBatch18688.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18688_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3268/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18816
+info: JSP000404Research/ThirteenPhaseProjectedBatch18816.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18816_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3269/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18944
+info: JSP000404Research/ThirteenPhaseProjectedBatch18944.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18944_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3270/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19072
+info: JSP000404Research/ThirteenPhaseProjectedBatch19072.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19072_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3271/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19200
+info: JSP000404Research/ThirteenPhaseProjectedBatch19200.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19200_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3272/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19328
+info: JSP000404Research/ThirteenPhaseProjectedBatch19328.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19328_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3273/3276] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19456
+info: JSP000404Research/ThirteenPhaseProjectedBatch19456.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19456_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3274/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19584
+info: JSP000404Research/ThirteenPhaseProjectedBatch19584.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19584_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3275/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19712
+info: JSP000404Research/ThirteenPhaseProjectedBatch19712.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19712_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3276/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19840
+info: JSP000404Research/ThirteenPhaseProjectedBatch19840.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19840_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3277/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19968
+info: JSP000404Research/ThirteenPhaseProjectedBatch19968.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19968_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3278/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20096
+info: JSP000404Research/ThirteenPhaseProjectedBatch20096.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20096_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3279/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20224
+info: JSP000404Research/ThirteenPhaseProjectedBatch20224.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20224_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3280/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20352
+info: JSP000404Research/ThirteenPhaseProjectedBatch20352.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20352_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3281/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20480
+info: JSP000404Research/ThirteenPhaseProjectedBatch20480.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20480_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3282/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20608
+info: JSP000404Research/ThirteenPhaseProjectedBatch20608.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20608_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3283/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20736
+info: JSP000404Research/ThirteenPhaseProjectedBatch20736.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20736_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3284/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20864
+info: JSP000404Research/ThirteenPhaseProjectedBatch20864.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20864_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3285/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20992
+info: JSP000404Research/ThirteenPhaseProjectedBatch20992.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20992_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3286/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21120
+info: JSP000404Research/ThirteenPhaseProjectedBatch21120.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21120_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3287/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21248
+info: JSP000404Research/ThirteenPhaseProjectedBatch21248.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21248_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3288/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21376
+info: JSP000404Research/ThirteenPhaseProjectedBatch21376.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21376_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3289/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21504
+info: JSP000404Research/ThirteenPhaseProjectedBatch21504.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21504_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3290/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21632
+info: JSP000404Research/ThirteenPhaseProjectedBatch21632.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21632_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3291/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21760
+info: JSP000404Research/ThirteenPhaseProjectedBatch21760.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21760_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3292/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21888
+info: JSP000404Research/ThirteenPhaseProjectedBatch21888.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21888_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3293/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22016
+info: JSP000404Research/ThirteenPhaseProjectedBatch22016.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22016_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3294/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22144
+info: JSP000404Research/ThirteenPhaseProjectedBatch22144.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22144_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3295/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22272
+info: JSP000404Research/ThirteenPhaseProjectedBatch22272.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22272_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3296/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22400
+info: JSP000404Research/ThirteenPhaseProjectedBatch22400.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22400_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3297/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22528
+info: JSP000404Research/ThirteenPhaseProjectedBatch22528.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22528_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3298/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22656
+info: JSP000404Research/ThirteenPhaseProjectedBatch22656.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22656_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3299/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22784
+info: JSP000404Research/ThirteenPhaseProjectedBatch22784.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22784_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3300/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22912
+info: JSP000404Research/ThirteenPhaseProjectedBatch22912.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22912_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3301/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23040
+info: JSP000404Research/ThirteenPhaseProjectedBatch23040.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23040_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3302/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23168
+info: JSP000404Research/ThirteenPhaseProjectedBatch23168.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23168_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3303/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23296
+info: JSP000404Research/ThirteenPhaseProjectedBatch23296.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23296_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3304/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23424
+info: JSP000404Research/ThirteenPhaseProjectedBatch23424.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23424_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3305/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23552
+info: JSP000404Research/ThirteenPhaseProjectedBatch23552.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23552_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3306/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23680
+info: JSP000404Research/ThirteenPhaseProjectedBatch23680.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23680_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3307/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23808
+info: JSP000404Research/ThirteenPhaseProjectedBatch23808.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23808_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3308/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23936
+info: JSP000404Research/ThirteenPhaseProjectedBatch23936.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23936_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3309/3312] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24064
+info: JSP000404Research/ThirteenPhaseProjectedBatch24064.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24064_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3311/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24192
+info: JSP000404Research/ThirteenPhaseProjectedBatch24192.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24192_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3312/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24320
+info: JSP000404Research/ThirteenPhaseProjectedBatch24320.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24320_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3313/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24448
+info: JSP000404Research/ThirteenPhaseProjectedBatch24448.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24448_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3314/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24576
+info: JSP000404Research/ThirteenPhaseProjectedBatch24576.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24576_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3315/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24704
+info: JSP000404Research/ThirteenPhaseProjectedBatch24704.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24704_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3316/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24832
+info: JSP000404Research/ThirteenPhaseProjectedBatch24832.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24832_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3317/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24960
+info: JSP000404Research/ThirteenPhaseProjectedBatch24960.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24960_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3318/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25088
+info: JSP000404Research/ThirteenPhaseProjectedBatch25088.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25088_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3319/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25216
+info: JSP000404Research/ThirteenPhaseProjectedBatch25216.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25216_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3320/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25344
+info: JSP000404Research/ThirteenPhaseProjectedBatch25344.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25344_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3321/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25472
+info: JSP000404Research/ThirteenPhaseProjectedBatch25472.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25472_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3322/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25600
+info: JSP000404Research/ThirteenPhaseProjectedBatch25600.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25600_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3323/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25728
+info: JSP000404Research/ThirteenPhaseProjectedBatch25728.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25728_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3324/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25856
+info: JSP000404Research/ThirteenPhaseProjectedBatch25856.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25856_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3325/3329] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25984
+info: JSP000404Research/ThirteenPhaseProjectedBatch25984.lean:118:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25984_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3326/3329] Replayed JSP000404Research.ThirteenPhaseProjectedCertificates
+info: JSP000404Research/ThirteenPhaseProjectedCertificates.lean:1041:0: 'JSP000404Research.ThirteenPhase.Projected.allCertificates_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3328/3329] Replayed JSP000404Research.ThirteenPhaseEightRefutation
+info: JSP000404Research/ThirteenPhaseEightRefutation.lean:12:0: Read certificate files; starting kernel reconstruction
+Synchronous kernel reconstruction
+Parsed 21514 initial clauses
+Declared formula tree
+Parsed 72486 LRAT actions
+Kernel checked initial projections
+Kernel checked 2000 RUP clauses
+Kernel checked 4000 RUP clauses
+Kernel checked 6000 RUP clauses
+Kernel checked 8000 RUP clauses
+Kernel checked 10000 RUP clauses
+Kernel checked 12000 RUP clauses
+Kernel checked 14000 RUP clauses
+Kernel checked 16000 RUP clauses
+Kernel checked 18000 RUP clauses
+Kernel checked 20000 RUP clauses
+Kernel checked 22000 RUP clauses
+Kernel checked 24000 RUP clauses
+Kernel checked 26000 RUP clauses
+Kernel checked 28000 RUP clauses
+Kernel checked 30000 RUP clauses
+Kernel checked 32000 RUP clauses
+Kernel checked 34000 RUP clauses
+Kernel checked 36000 RUP clauses
+Kernel checked 38000 RUP clauses
+Kernel checked 40000 RUP clauses
+Kernel checked 42000 RUP clauses
+Kernel checked 44000 RUP clauses
+Kernel checked 46000 RUP clauses
+Kernel checked 48000 RUP clauses
+Kernel checked 50000 RUP clauses
+Kernel checked 52000 RUP clauses
+Kernel checked 54000 RUP clauses
+Kernel checked 56000 RUP clauses
+Kernel checked 58000 RUP clauses
+Kernel checked 60000 RUP clauses
+Kernel checked 62000 RUP clauses
+Kernel checked 64000 RUP clauses
+Kernel checked 66000 RUP clauses
+Kernel checked 68000 RUP clauses
+Kernel checked 70000 RUP clauses
+Kernel checked 72000 RUP clauses
+info: JSP000404Research/ThirteenPhaseEightRefutation.lean:18:0: 'JSP000404Research.ThirteenPhaseSAT.eight_refutation' depends on axioms: [propext]
+ℹ [3329/3329] Built JSP000404Research.ThirteenPhaseEightCNFModel (332s)
+info: JSP000404Research/ThirteenPhaseEightCNFModel.lean:27416:0: 'JSP000404Research.ThirteenPhase.eightModelFormula_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3329 jobs).

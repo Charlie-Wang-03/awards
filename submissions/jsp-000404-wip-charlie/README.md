@@ -3,11 +3,11 @@
 This directory is a research-only Lean workspace for the still-incomplete
 JSP-000404 / Erdős 504 / Sendov minimax-angle proof.
 
-The 2026-11-10 continuation proves the complete first threshold family and
-every original lower bound for `3 <= N <= 80`, including the unconditional
-five-sixths-pi threshold. See [PROGRESS.md](PROGRESS.md), [PROOF_DAG.md](PROOF_DAG.md),
-and the [eleven-phase verification](verification/eleven-phase-threshold-20261110/README.md).
-General second-branch lower bounds for `n >= 6` remain open, starting at `N=81`.
+The 2026-12-02 continuation proves the complete first threshold family and
+every original lower bound for `3 <= N <= 160`, including the unconditional
+six-sevenths-pi threshold. See [PROGRESS.md](PROGRESS.md), [PROOF_DAG.md](PROOF_DAG.md),
+and the [thirteen-phase verification](verification/thirteen-phase-split-wip-20261202/README.md).
+General second-branch lower bounds for `n >= 7` remain open, starting at `N=161`.
 The older module inventory below is historical; it is not evidence of a current
 full-root build or a completed original proof.
 

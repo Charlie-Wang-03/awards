@@ -1,0 +1,1962 @@
+ℹ [3092/3101] Replayed JSP000404Research.CyclicGraphPotential
+info: JSP000404Research/CyclicGraphPotential.lean:142:0: 'JSP000404Research.CyclicGraph.pathWeight_comp' depends on axioms: [propext]
+info: JSP000404Research/CyclicGraphPotential.lean:143:0: 'JSP000404Research.CyclicGraph.exists_nodup_path_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicGraphPotential.lean:144:0: 'JSP000404Research.CyclicGraph.closed_walk_nonpos_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicGraphPotential.lean:145:0: 'JSP000404Research.CyclicGraph.exists_potential_of_closed_walk_nonpos' depends on axioms: [propext]
+info: JSP000404Research/CyclicGraphPotential.lean:146:0: 'JSP000404Research.CyclicGraph.exists_potential_of_simple_closed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3093/3101] Replayed JSP000404Research.CyclicHalfGrid
+info: JSP000404Research/CyclicHalfGrid.lean:107:0: 'JSP000404Research.CyclicGraph.pathWeight_le_potential_difference' depends on axioms: [propext]
+info: JSP000404Research/CyclicHalfGrid.lean:108:0: 'JSP000404Research.CyclicGraph.pathWeight_lt_potential_difference' depends on axioms: [propext]
+info: JSP000404Research/CyclicHalfGrid.lean:109:0: 'JSP000404Research.CyclicGraph.exists_half_grid_retiming' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3094/3101] Replayed JSP000404Research.WeightedHansel
+info: JSP000404Research/WeightedHansel.lean:92:0: 'JSP000404Research.completeWord_sigma_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:93:0: 'JSP000404Research.card_freeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:94:0: 'JSP000404Research.weighted_hansel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedHansel.lean:95:0: 'JSP000404Research.weighted_hansel_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3095/3101] Replayed JSP000404Research.IntegralWireCapacity
+info: JSP000404Research/IntegralWireCapacity.lean:157:0: 'JSP000404Research.IntegralWire.phaseSign_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:158:0: 'JSP000404Research.IntegralWire.exists_integer_retiming' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:159:0: 'JSP000404Research.IntegralWire.phaseSign_eq_of_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/IntegralWireCapacity.lean:160:0: 'JSP000404Research.IntegralWire.card_le_two_pow_of_integral_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3096/3101] Replayed JSP000404Research.CyclicWireLocalGaps
+info: JSP000404Research/CyclicWireLocalGaps.lean:150:0: 'JSP000404Research.IntegralWire.sign_eq_of_equal_time' depends on axioms: [propext, Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:151:0: 'JSP000404Research.IntegralWire.local_signed_gaps_of_monotone_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:152:0: 'JSP000404Research.IntegralWire.local_signed_gaps_of_cyclic_delays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CyclicWireLocalGaps.lean:153:0: 'JSP000404Research.IntegralWire.card_le_two_pow_of_cyclic_wire_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3097/3101] Replayed JSP000404Research.OrderedDirections
+info: JSP000404Research/OrderedDirections.lean:100:0: 'JSP000404Research.DirectionData.triple_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirections.lean:101:0: 'JSP000404Research.DirectionData.threePoint_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirections.lean:102:0: 'JSP000404Research.DirectionData.fourPoint_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3098/3101] Replayed JSP000404Research.WeightedDefect
+info: JSP000404Research/WeightedDefect.lean:125:0: 'JSP000404Research.weighted_hansel_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedDefect.lean:126:0: 'JSP000404Research.weighted_hansel_one_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/WeightedDefect.lean:127:0: 'JSP000404Research.weighted_hansel_all_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3099/3101] Replayed JSP000404Research.OrderedBandCode
+info: JSP000404Research/OrderedBandCode.lean:149:0: 'JSP000404Research.DirectionData.bandBit_ne_of_edge_mem_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedBandCode.lean:150:0: 'JSP000404Research.DirectionData.unitBand_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedBandCode.lean:151:0: 'JSP000404Research.DirectionData.unitBand_weighted_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedBandCode.lean:152:0: 'JSP000404Research.DirectionData.unitBand_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedBandCode.lean:153:0: 'JSP000404Research.DirectionData.unitBand_one_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3100/3129] Replayed JSP000404Research.CyclicWireGraph
+info: JSP000404Research/CyclicWireGraph.lean:123:0: 'JSP000404Research.WireGraph.path_on_wire' depends on axioms: [propext, Quot.sound]
+info: JSP000404Research/CyclicWireGraph.lean:124:0: 'JSP000404Research.WireGraph.strongly_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CyclicWireGraph.lean:125:0: 'JSP000404Research.WireGraph.card_le_two_pow_of_simple_cycle_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3211/3243] Replayed JSP000404Research.SharpCentre
+info: JSP000404Research/SharpCentre.lean:171:0: 'JSP000404Research.two_delta_lam_lt_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SharpCentre.lean:172:0: 'JSP000404Research.three_delta_lam_lt_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SharpCentre.lean:173:0: 'JSP000404Research.no_three_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SharpCentre.lean:174:0: 'JSP000404Research.no_three_sharp_sendov' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SharpCentre.lean:175:0: 'JSP000404Research.two_sharp_no_third_small_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3212/3243] Replayed JSP000404Research.ProjectiveInterval
+warning: JSP000404Research/ProjectiveInterval.lean:58:5: Variable name `hwidth0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hwidth0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: JSP000404Research/ProjectiveInterval.lean:146:0: 'JSP000404Research.norm_rayDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectiveInterval.lean:147:0: 'JSP000404Research.inner_rayDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectiveInterval.lean:148:0: 'JSP000404Research.angle_rayDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectiveInterval.lean:149:0: 'JSP000404Research.signedRay_projective_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectiveInterval.lean:150:0: 'JSP000404Research.projectiveCloseAt_of_signed_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectiveInterval.lean:151:0: 'JSP000404Research.sharpAt_of_signed_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3213/3243] Replayed JSP000404Research.PlanarComplexCoordinates
+info: JSP000404Research/PlanarComplexCoordinates.lean:49:0: 'JSP000404Research.planeToComplex_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarComplexCoordinates.lean:50:0: 'JSP000404Research.planeToComplex_rayDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarComplexCoordinates.lean:51:0: 'JSP000404Research.planeToComplex_signedRayDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3214/3243] Replayed JSP000404Research.CanonicalProjectiveRay
+warning: JSP000404Research/CanonicalProjectiveRay.lean:47:17: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: JSP000404Research/CanonicalProjectiveRay.lean:84:37: `if_false` has been deprecated: Use `ite_false` instead
+warning: JSP000404Research/CanonicalProjectiveRay.lean:94:37: `if_false` has been deprecated: Use `ite_false` instead
+info: JSP000404Research/CanonicalProjectiveRay.lean:117:0: 'JSP000404Research.planeToComplex_rayDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CanonicalProjectiveRay.lean:118:0: 'JSP000404Research.norm_smul_rayDirection_arg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CanonicalProjectiveRay.lean:119:0: 'JSP000404Research.exists_canonical_projective_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/CanonicalProjectiveRay.lean:120:0: 'JSP000404Research.exists_canonical_projective_representation_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3215/3243] Replayed JSP000404Research.FiniteProjectiveRays
+info: JSP000404Research/FiniteProjectiveRays.lean:120:0: 'JSP000404Research.canonicalRayRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/FiniteProjectiveRays.lean:121:0: 'JSP000404Research.displacement_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/FiniteProjectiveRays.lean:122:0: 'JSP000404Research.rayRhoAt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/FiniteProjectiveRays.lean:123:0: 'JSP000404Research.rayThetaAt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/FiniteProjectiveRays.lean:124:0: 'JSP000404Research.rayThetaAt_lt_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/FiniteProjectiveRays.lean:125:0: 'JSP000404Research.rayRepAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3216/3243] Replayed JSP000404Research.LocalDirectionValueCore
+warning: JSP000404Research/LocalDirectionValueCore.lean:21:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: JSP000404Research/LocalDirectionValueCore.lean:54:0: 'JSP000404Research.DirectionData.localDirectionValue_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/LocalDirectionValueCore.lean:55:0: 'JSP000404Research.DirectionData.localDirectionValue_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3217/3243] Replayed JSP000404Research.OrderedDirectionWires
+info: JSP000404Research/OrderedDirectionWires.lean:223:0: 'JSP000404Research.OrderedWires.different_sign_local_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirectionWires.lean:224:0: 'JSP000404Research.OrderedWires.same_sign_local_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirectionWires.lean:225:0: 'JSP000404Research.OrderedWires.value_wire_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirectionWires.lean:226:0: 'JSP000404Research.OrderedWires.wire_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirectionWires.lean:227:0: 'JSP000404Research.OrderedWires.wire_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirectionWires.lean:228:0: 'JSP000404Research.OrderedWires.scaled_wire_delays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OrderedDirectionWires.lean:229:0: 'JSP000404Research.OrderedWires.card_le_two_pow_of_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3218/3243] Replayed JSP000404Research.PlanarDirectionBridge
+warning: JSP000404Research/PlanarDirectionBridge.lean:206:5: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: JSP000404Research/PlanarDirectionBridge.lean:303:0: 'JSP000404Research.ForwardAngleLift.angle_middle_eq_pi_sub_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/PlanarDirectionBridge.lean:304:0: 'JSP000404Research.ForwardAngleLift.angle_first_eq_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarDirectionBridge.lean:305:0: 'JSP000404Research.ForwardAngleLift.angle_last_eq_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarDirectionBridge.lean:306:0: 'JSP000404Research.ForwardAngleLift.toDirectionData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarDirectionBridge.lean:307:0: 'JSP000404Research.ForwardAngleLift.toDirectionData_sendov' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3219/3243] Replayed JSP000404Research.ProjectionWireCurves
+info: JSP000404Research/ProjectionWireCurves.lean:72:0: 'JSP000404Research.ForwardAngleLift.projectionWireCurve_at_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionWireCurves.lean:73:0: 'JSP000404Research.ForwardAngleLift.projectionWireCurve_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3221/3243] Replayed JSP000404Research.WireCurveTrace
+info: JSP000404Research/WireCurveTrace.lean:175:0: 'JSP000404Research.WireGraph.CurveData.exists_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3224/3243] Replayed JSP000404Research.MobiusReturnOrder
+info: JSP000404Research/MobiusReturnOrder.lean:82:0: 'JSP000404Research.disjoint_graphs_preserve_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/MobiusReturnOrder.lean:83:0: 'JSP000404Research.finite_strictAnti_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/MobiusReturnOrder.lean:84:0: 'JSP000404Research.finite_strictAnti_orbit_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/MobiusReturnOrder.lean:85:0: 'JSP000404Research.reflected_strip_return_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/MobiusReturnOrder.lean:86:0: 'JSP000404Research.reflected_strip_single_orbit_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3225/3243] Replayed JSP000404Research.PeriodicCycleOrder
+info: JSP000404Research/PeriodicCycleOrder.lean:82:0: 'JSP000404Research.winding_le_two_of_disjoint_period_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3226/3243] Replayed JSP000404Research.SimpleWireCycle
+info: JSP000404Research/SimpleWireCycle.lean:150:0: 'JSP000404Research.WireGraph.CurveData.simple_cycle_turns_one_or_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3227/3243] Replayed JSP000404Research.WireCurveEmbedding
+info: JSP000404Research/WireCurveEmbedding.lean:122:0: 'JSP000404Research.WireGraph.CurveData.sourceSeparated_of_crossingsComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/WireCurveEmbedding.lean:123:0: 'JSP000404Research.WireGraph.CurveData.simple_cycle_winding_of_crossingsComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3228/3243] Replayed JSP000404Research.OrderedDirectionCurves
+info: JSP000404Research/OrderedDirectionCurves.lean:88:0: 'JSP000404Research.OrderedWires.forwardCurveData_crossingsComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OrderedDirectionCurves.lean:89:0: 'JSP000404Research.OrderedWires.simple_cycle_winding_of_forward_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OrderedDirectionCurves.lean:90:0: 'JSP000404Research.OrderedWires.card_le_two_pow_of_forward_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3229/3243] Replayed JSP000404Research.GenericProjectionOrder
+info: JSP000404Research/GenericProjectionOrder.lean:158:0: 'JSP000404Research.genericProjectionSlope_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/GenericProjectionOrder.lean:159:0: 'JSP000404Research.projectionValue_ne_of_slope_ne_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/GenericProjectionOrder.lean:160:0: 'JSP000404Research.genericProjectionValue_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/GenericProjectionOrder.lean:161:0: 'JSP000404Research.projection_difference_pos_of_value_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3230/3243] Replayed JSP000404Research.ProjectionOrderedVertices
+warning: JSP000404Research/ProjectionOrderedVertices.lean:71:0: Definition `JSP000404Research.ProjectionOrdered.projectionLinearOrder` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: JSP000404Research/ProjectionOrderedVertices.lean:108:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: JSP000404Research/ProjectionOrderedVertices.lean:129:0: 'JSP000404Research.ProjectionOrdered.projectionCoord_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionOrderedVertices.lean:130:0: 'JSP000404Research.ProjectionOrdered.projectionLinearOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionOrderedVertices.lean:131:0: 'JSP000404Research.ProjectionOrdered.projection_increment_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionOrderedVertices.lean:132:0: 'JSP000404Research.ProjectionOrdered.reindexedPoint_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3231/3243] Replayed JSP000404Research.ProjectionHalfPlaneAngle
+warning: JSP000404Research/ProjectionHalfPlaneAngle.lean:147:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: JSP000404Research/ProjectionHalfPlaneAngle.lean:170:0: 'JSP000404Research.planeToComplex_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionHalfPlaneAngle.lean:171:0: 'JSP000404Research.rotatedPlane_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionHalfPlaneAngle.lean:172:0: 'JSP000404Research.rotatedPlane_arg_mem_right_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionHalfPlaneAngle.lean:173:0: 'JSP000404Research.generic_edge_liftedAngle_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionHalfPlaneAngle.lean:174:0: 'JSP000404Research.rotatedPlane_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3234/3243] Replayed JSP000404Research.RightHalfPlaneArg
+warning: JSP000404Research/RightHalfPlaneArg.lean:78:15: This simp argument is unused:
+  complexSlope
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/RightHalfPlaneArg.lean:81:15: This simp argument is unused:
+  complexSlope
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: JSP000404Research/RightHalfPlaneArg.lean:130:0: 'JSP000404Research.arg_eq_arctan_complexSlope_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/RightHalfPlaneArg.lean:131:0: 'JSP000404Research.complexSlope_add_between_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/RightHalfPlaneArg.lean:132:0: 'JSP000404Research.complexSlope_add_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/RightHalfPlaneArg.lean:133:0: 'JSP000404Research.arg_add_between_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3235/3243] Replayed JSP000404Research.ProjectionAngleBetweenness
+warning: JSP000404Research/ProjectionAngleBetweenness.lean:120:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionAngleBetweenness.lean:141:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: JSP000404Research/ProjectionAngleBetweenness.lean:147:0: 'JSP000404Research.rotatedPlane_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionAngleBetweenness.lean:148:0: 'JSP000404Research.projectionLiftedAngle_add_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionAngleBetweenness.lean:149:0: 'JSP000404Research.generic_projection_liftedAngle_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3236/3243] Replayed JSP000404Research.ProjectionPolarReconstruction
+warning: JSP000404Research/ProjectionPolarReconstruction.lean:73:12: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: JSP000404Research/ProjectionPolarReconstruction.lean:143:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: JSP000404Research/ProjectionPolarReconstruction.lean:151:0: 'JSP000404Research.complex_div_eq_norm_div_mul_exp_arg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionPolarReconstruction.lean:152:0: 'JSP000404Research.projectionLiftedRho_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionPolarReconstruction.lean:153:0: 'JSP000404Research.planeToComplex_eq_projection_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionPolarReconstruction.lean:154:0: 'JSP000404Research.projection_polar_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionPolarReconstruction.lean:155:0: 'JSP000404Research.generic_edge_liftedRho_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3237/3243] Replayed JSP000404Research.SignedRayAngle
+info: JSP000404Research/SignedRayAngle.lean:219:0: 'JSP000404Research.angle_signedRayDirection_eq_of_sign_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SignedRayAngle.lean:220:0: 'JSP000404Research.angle_signedRayDirection_eq_pi_sub_of_sign_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/SignedRayAngle.lean:221:0: 'JSP000404Research.lam_le_parameter_gap_of_opposite_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SignedRayAngle.lean:222:0: 'JSP000404Research.one_le_t_mul_normalized_gap_of_opposite_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3238/3243] Replayed JSP000404Research.CanonicalRayReversal
+info: JSP000404Research/CanonicalRayReversal.lean:163:0: 'JSP000404Research.canonical_signed_projective_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CanonicalRayReversal.lean:164:0: 'JSP000404Research.canonical_signed_projective_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CanonicalRayReversal.lean:165:0: 'JSP000404Research.rayThetaAt_reverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CanonicalRayReversal.lean:166:0: 'JSP000404Research.raySignAt_reverse_eq_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3239/3243] Replayed JSP000404Research.AngleCapNoncollinear
+info: JSP000404Research/AngleCapNoncollinear.lean:57:0: 'JSP000404Research.angleCap_not_collinear_of_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/AngleCapNoncollinear.lean:58:0: 'JSP000404Research.angleCap_actual_angle_pos_of_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3240/3274] Replayed JSP000404Research.GenericForwardAngleLift
+warning: JSP000404Research/GenericForwardAngleLift.lean:140:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: JSP000404Research/GenericForwardAngleLift.lean:144:0: 'JSP000404Research.ProjectionOrdered.angleCap_reindexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/GenericForwardAngleLift.lean:145:0: 'JSP000404Research.ProjectionOrdered.genericForwardAngleLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/GenericForwardAngleLift.lean:146:0: 'JSP000404Research.ProjectionOrdered.genericDirectionData_sendov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/GenericForwardAngleLift.lean:147:0: 'JSP000404Research.ProjectionOrdered.genericDirectionData_sendov_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3241/3274] Replayed JSP000404Research.ProjectionCanonicalRayBridge
+warning: JSP000404Research/ProjectionCanonicalRayBridge.lean:91:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionCanonicalRayBridge.lean:149:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ProjectionCanonicalRayBridge.lean:150:28: `if_false` has been deprecated: Use `ite_false` instead
+warning: JSP000404Research/ProjectionCanonicalRayBridge.lean:208:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionCanonicalRayBridge.lean:232:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionCanonicalRayBridge.lean:344:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:480:0: 'JSP000404Research.ProjectionOrdered.centreForwardLiftedAngle_mem_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:481:0: 'JSP000404Research.ProjectionOrdered.rayTheta_lt_projectionCut_iff_forward_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:482:0: 'JSP000404Research.ProjectionOrdered.projectionCut_le_rayTheta_iff_forward_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:483:0: 'JSP000404Research.ProjectionOrdered.centreForwardLiftedAngle_eq_rayTheta_of_below_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:484:0: 'JSP000404Research.ProjectionOrdered.centreForwardLiftedAngle_eq_rayTheta_sub_pi_of_above_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:486:0: 'JSP000404Research.projectionAngleBase_gt_neg_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:487:0: 'JSP000404Research.projectionAngleBase_lt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:488:0: 'JSP000404Research.generic_edge_liftedAngle_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:489:0: 'JSP000404Research.canonicalRayRep_theta_eq_canonicalize_of_polar_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionCanonicalRayBridge.lean:490:0: 'JSP000404Research.ProjectionOrdered.rayThetaAt_eq_canonicalize_centreForwardLiftedAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3242/3274] Replayed JSP000404Research.ProjectionLocalDirectionValue
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:52:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:59:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:61:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:65:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:67:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:90:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:122:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:155:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:160:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ProjectionLocalDirectionValue.lean:163:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: JSP000404Research/ProjectionLocalDirectionValue.lean:176:0: 'JSP000404Research.ProjectionOrdered.genericLocalDirectionValue_eq_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionLocalDirectionValue.lean:177:0: 'JSP000404Research.ProjectionOrdered.genericLocalDirectionValue_eq_below_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionLocalDirectionValue.lean:178:0: 'JSP000404Research.ProjectionOrdered.genericLocalDirectionValue_eq_above_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionLocalDirectionValue.lean:179:0: 'JSP000404Research.ProjectionOrdered.genericLocalDirectionValue_eq_cutRotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionLocalDirectionValue.lean:180:0: 'JSP000404Research.ProjectionOrdered.pi_div_lam_eq_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3243/3274] Replayed JSP000404Research.SortedProjectiveRays
+warning: JSP000404Research/SortedProjectiveRays.lean:44:0: Definition `JSP000404Research.otherVertexRayOrder` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: JSP000404Research/SortedProjectiveRays.lean:86:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: JSP000404Research/SortedProjectiveRays.lean:87:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: JSP000404Research/SortedProjectiveRays.lean:121:0: 'JSP000404Research.rayOrderKey_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SortedProjectiveRays.lean:122:0: 'JSP000404Research.rayTheta_le_of_rayOrder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SortedProjectiveRays.lean:123:0: 'JSP000404Research.exists_theta_sorted_other_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SortedProjectiveRays.lean:124:0: 'JSP000404Research.theta_sorted_other_vertices_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3244/3274] Replayed JSP000404Research.CyclicProjectiveGaps
+info: JSP000404Research/CyclicProjectiveGaps.lean:159:0: 'JSP000404Research.successiveDiffsFrom_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CyclicProjectiveGaps.lean:160:0: 'JSP000404Research.projectiveGaps_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CyclicProjectiveGaps.lean:161:0: 'JSP000404Research.projectiveGaps_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CyclicProjectiveGaps.lean:162:0: 'JSP000404Research.normalizedProjectiveGaps_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CyclicProjectiveGaps.lean:163:0: 'JSP000404Research.normalizedProjectiveGaps_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3245/3274] Replayed JSP000404Research.CentreProjectiveCycle
+warning: JSP000404Research/CentreProjectiveCycle.lean:127:25: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: JSP000404Research/CentreProjectiveCycle.lean:205:0: 'JSP000404Research.CentreProjectiveCycle.gaps_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CentreProjectiveCycle.lean:206:0: 'JSP000404Research.CentreProjectiveCycle.gaps_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/CentreProjectiveCycle.lean:207:0: 'JSP000404Research.exists_centreProjectiveCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3246/3274] Replayed JSP000404Research.AngleCapStrictProjectiveTheta
+warning: JSP000404Research/AngleCapStrictProjectiveTheta.lean:80:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: JSP000404Research/AngleCapStrictProjectiveTheta.lean:126:0: 'JSP000404Research.successiveDiffsFrom_pos_of_sorted_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/AngleCapStrictProjectiveTheta.lean:127:0: 'JSP000404Research.centreProjectiveCycle_gaps_pos_of_AngleCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/AngleCapStrictProjectiveTheta.lean:129:0: 'JSP000404Research.rayThetaAt_injective_of_AngleCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/AngleCapStrictProjectiveTheta.lean:130:0: 'JSP000404Research.centreProjectiveCycle_angles_nodup_of_AngleCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3247/3274] Replayed JSP000404Research.ProjectionStrictWireDirections
+info: JSP000404Research/ProjectionStrictWireDirections.lean:67:0: 'JSP000404Research.ProjectionOrdered.generic_localDirectionValue_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ProjectionStrictWireDirections.lean:71:0: 'JSP000404Research.DirectionData.strict_between_of_local_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3248/3274] Replayed JSP000404Research.PlanarFirstThreshold
+info: JSP000404Research/PlanarFirstThreshold.lean:106:0: 'JSP000404Research.planar_card_le_two_pow_of_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarFirstThreshold.lean:107:0: 'JSP000404Research.exists_stronger_angleCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarFirstThreshold.lean:108:0: 'JSP000404Research.planar_card_le_two_pow_of_strict_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarFirstThreshold.lean:109:0: 'JSP000404Research.planar_first_threshold_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3251/3274] Replayed Jsp000404.GC
+warning: Jsp000404/GC.lean:60:10: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3252/3274] Replayed Jsp000404.Statement
+warning: Jsp000404/Statement.lean:79:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Jsp000404/Statement.lean:87:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+ℹ [3254/3274] Replayed JSP000404Research.OriginalFirstBranch
+info: JSP000404Research/OriginalFirstBranch.lean:47:0: 'JSP000404Research.original_lower_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OriginalFirstBranch.lean:48:0: 'JSP000404Research.original_lower_first_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3255/3274] Replayed JSP000404Research.SmallOddWireCapacity
+info: JSP000404Research/SmallOddWireCapacity.lean:180:0: 'JSP000404Research.OddWire.card_le_small_period_of_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3256/3274] Replayed JSP000404Research.OddWireSchedule
+info: JSP000404Research/OddWireSchedule.lean:208:0: 'JSP000404Research.OddWire.local_signed_gaps_of_doubled_delays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OddWireSchedule.lean:209:0: 'JSP000404Research.WireGraph.card_le_small_period_of_simple_cycle_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3257/3274] Replayed JSP000404Research.PlanarSmallOddThresholds
+info: JSP000404Research/PlanarSmallOddThresholds.lean:110:0: 'JSP000404Research.planar_card_le_small_period_of_strict_angles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/PlanarSmallOddThresholds.lean:111:0: 'JSP000404Research.planar_right_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarSmallOddThresholds.lean:112:0: 'JSP000404Research.planar_two_thirds_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3258/3274] Replayed JSP000404Research.SevenPhaseCapacity
+info: JSP000404Research/SevenPhaseCapacity.lean:63:0: 'JSP000404Research.OddWire.seven_slot_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/SevenPhaseCapacity.lean:64:0: 'JSP000404Research.OddWire.card_le_ten_of_seven_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3259/3274] Replayed JSP000404Research.PlanarSevenPhaseThreshold
+info: JSP000404Research/PlanarSevenPhaseThreshold.lean:44:0: 'JSP000404Research.planar_card_le_ten_of_strict_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarSevenPhaseThreshold.lean:45:0: 'JSP000404Research.planar_three_quarters_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3260/3274] Replayed JSP000404Research.OriginalSmallCases
+info: JSP000404Research/OriginalSmallCases.lean:72:0: 'JSP000404Research.original_lower_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OriginalSmallCases.lean:73:0: 'JSP000404Research.original_lower_six_through_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OriginalSmallCases.lean:74:0: 'JSP000404Research.original_lower_three_through_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OriginalSmallCases.lean:75:0: 'JSP000404Research.original_lower_eleven_through_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/OriginalSmallCases.lean:76:0: 'JSP000404Research.original_lower_three_through_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3261/3274] Replayed JSP000404Research.NinePhaseData
+info: JSP000404Research/NinePhaseData.lean:86:0: 'JSP000404Research.NinePhase.catalog_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/NinePhaseData.lean:87:0: 'JSP000404Research.NinePhase.catalog_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/NinePhaseData.lean:88:0: 'JSP000404Research.NinePhase.separated_iff_rows' depends on axioms: [propext, Quot.sound]
+info: JSP000404Research/NinePhaseData.lean:89:0: 'JSP000404Research.NinePhase.separated_disjoint_covers' depends on axioms: [propext]
+⚠ [3262/3274] Replayed JSP000404Research.NinePhaseBooleanCertificate
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:448:45: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx69, Bool.true_eq_false, false_or, or_false] at h362
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:449:24: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx69, Bool.false_eq_true, Bool.true_eq_false, or_false] at h362
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:469:45: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx67, Bool.true_eq_false, false_or, or_false] at h361
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:470:24: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx67, Bool.false_eq_true, Bool.true_eq_false, or_false] at h361
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:499:43: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx44, hx58, Bool.true_eq_false, false_or, or_false] at h280
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:500:22: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx44, hx58, Bool.false_eq_true, Bool.true_eq_false, or_false] at h280
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:523:41: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx40, hx62, Bool.true_eq_false, false_or, or_false] at h253
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:523:81: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx40, hx62, Bool.false_eq_true, Bool.true_eq_false, or_false] at h253
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:589:39: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx62, Bool.true_eq_false, false_or, or_false] at h354
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:589:79: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx62, Bool.false_eq_true, Bool.true_eq_false, or_false] at h354
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:727:51: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx65, hx73, Bool.true_eq_false, false_or, or_false] at h387
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:728:30: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx65, hx73, Bool.false_eq_true, Bool.true_eq_false, or_false] at h387
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:736:51: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx67, hx71, Bool.true_eq_false, false_or, or_false] at h393
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:737:30: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx67, hx71, Bool.false_eq_true, Bool.true_eq_false, or_false] at h393
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:772:49: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx44, hx50, Bool.true_eq_false, false_or, or_false] at h278
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:773:28: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx44, hx50, Bool.false_eq_true, Bool.true_eq_false, or_false] at h278
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:802:47: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx39, hx74, Bool.true_eq_false, false_or, or_false] at h246
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:803:26: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx39, hx74, Bool.false_eq_true, Bool.true_eq_false, or_false] at h246
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:829:45: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx37, hx74, Bool.true_eq_false, false_or, or_false] at h231
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:830:24: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx37, hx74, Bool.false_eq_true, Bool.true_eq_false, or_false] at h231
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:937:43: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx75, Bool.true_eq_false, false_or, or_false] at h364
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:938:22: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx75, Bool.false_eq_true, Bool.true_eq_false, or_false] at h364
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1051:47: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx53, hx69, Bool.true_eq_false, false_or, or_false] at h350
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1052:26: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx53, hx69, Bool.false_eq_true, Bool.true_eq_false, or_false] at h350
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1060:47: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx67, Bool.true_eq_false, false_or, or_false] at h361
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1061:26: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx67, Bool.false_eq_true, Bool.true_eq_false, or_false] at h361
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1075:45: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx38, hx73, Bool.true_eq_false, false_or, or_false] at h237
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1076:24: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx38, hx73, Bool.false_eq_true, Bool.true_eq_false, or_false] at h237
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1147:43: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx69, Bool.true_eq_false, false_or, or_false] at h362
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1148:22: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx55, hx69, Bool.false_eq_true, Bool.true_eq_false, or_false] at h362
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1267:57: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx25, hx54, hx70, hx11, hx44, Bool.true_eq_false, false_or, or_false] at h408
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1268:38: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx25, hx54, hx70, hx11, hx44, Bool.false_eq_true, Bool.true_eq_false, or_false] at h408
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1409:39: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx36, hx75, Bool.true_eq_false, false_or, or_false] at h225
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1409:79: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx36, hx75, Bool.false_eq_true, Bool.true_eq_false, or_false] at h225
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1439:39: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx36, hx75, Bool.true_eq_false, false_or, or_false] at h225
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1439:79: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx36, hx75, Bool.false_eq_true, Bool.true_eq_false, or_false] at h225
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1508:37: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx40, hx60, Bool.true_eq_false, false_or, or_false] at h252
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1508:77: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx40, hx60, Bool.false_eq_true, Bool.true_eq_false, or_false] at h252
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1572:33: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx44, hx50, Bool.true_eq_false, false_or, or_false] at h278
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1572:73: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx44, hx50, Bool.false_eq_true, Bool.true_eq_false, or_false] at h278
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1726:51: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx45, hx49, Bool.true_eq_false, false_or, or_false] at h286
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1727:30: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx45, hx49, Bool.false_eq_true, Bool.true_eq_false, or_false] at h286
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1739:51: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx43, hx51, Bool.true_eq_false, false_or, or_false] at h270
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1740:30: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx43, hx51, Bool.false_eq_true, Bool.true_eq_false, or_false] at h270
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1754:49: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx66, hx70, Bool.true_eq_false, false_or, or_false] at h389
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1755:28: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx66, hx70, Bool.false_eq_true, Bool.true_eq_false, or_false] at h389
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1784:47: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx38, hx75, Bool.true_eq_false, false_or, or_false] at h238
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1785:26: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx38, hx75, Bool.false_eq_true, Bool.true_eq_false, or_false] at h238
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1811:45: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx36, hx75, Bool.true_eq_false, false_or, or_false] at h225
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1812:24: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx36, hx75, Bool.false_eq_true, Bool.true_eq_false, or_false] at h225
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1886:43: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx74, Bool.true_eq_false, false_or, or_false] at h358
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1887:22: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx74, Bool.false_eq_true, Bool.true_eq_false, or_false] at h358
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1980:45: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx66, Bool.true_eq_false, false_or, or_false] at h355
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:1981:24: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx66, Bool.false_eq_true, Bool.true_eq_false, or_false] at h355
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2007:45: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx37, hx74, Bool.true_eq_false, false_or, or_false] at h231
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2008:24: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx37, hx74, Bool.false_eq_true, Bool.true_eq_false, or_false] at h231
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2079:43: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx68, Bool.true_eq_false, false_or, or_false] at h356
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2080:22: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx54, hx68, Bool.false_eq_true, Bool.true_eq_false, or_false] at h356
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2199:57: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx24, hx55, hx71, hx10, hx45, Bool.true_eq_false, false_or, or_false] at h409
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2200:38: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx24, hx55, hx71, hx10, hx45, Bool.false_eq_true, Bool.true_eq_false, or_false] at h409
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2247:43: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx32, hx52, Bool.true_eq_false, false_or, or_false] at h212
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2248:22: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx32, hx52, Bool.false_eq_true, Bool.true_eq_false, or_false] at h212
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2295:43: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx30, hx52, Bool.true_eq_false, false_or, or_false] at h198
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2296:22: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx30, hx52, Bool.false_eq_true, Bool.true_eq_false, or_false] at h198
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2319:41: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx26, hx40, Bool.true_eq_false, false_or, or_false] at h157
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2319:81: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx26, hx40, Bool.false_eq_true, Bool.true_eq_false, or_false] at h157
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2346:39: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx24, hx40, Bool.true_eq_false, false_or, or_false] at h131
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2346:79: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx24, hx40, Bool.false_eq_true, Bool.true_eq_false, or_false] at h131
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2412:35: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx33, hx53, Bool.true_eq_false, false_or, or_false] at h218
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2412:75: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx33, hx53, Bool.false_eq_true, Bool.true_eq_false, or_false] at h218
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2534:39: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx33, hx45, Bool.true_eq_false, false_or, or_false] at h215
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2534:79: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx33, hx45, Bool.false_eq_true, Bool.true_eq_false, or_false] at h215
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2546:39: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx31, hx47, Bool.true_eq_false, false_or, or_false] at h204
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2546:79: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx31, hx47, Bool.false_eq_true, Bool.true_eq_false, or_false] at h204
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2564:37: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx71, hx73, Bool.true_eq_false, false_or, or_false] at h403
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2564:77: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx71, hx73, Bool.false_eq_true, Bool.true_eq_false, or_false] at h403
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2639:35: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx33, hx47, Bool.true_eq_false, false_or, or_false] at h216
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2639:75: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx33, hx47, Bool.false_eq_true, Bool.true_eq_false, or_false] at h216
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2735:33: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx65, hx71, Bool.true_eq_false, false_or, or_false] at h386
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2735:73: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx65, hx71, Bool.false_eq_true, Bool.true_eq_false, or_false] at h386
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2780:33: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx19, hx31, Bool.true_eq_false, false_or, or_false] at h102
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2780:73: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx19, hx31, Bool.false_eq_true, Bool.true_eq_false, or_false] at h102
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2852:35: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx11, hx66, Bool.true_eq_false, false_or, or_false] at h40
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2852:75: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx11, hx66, Bool.false_eq_true, Bool.true_eq_false, or_false] at h40
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2876:35: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx19, hx31, Bool.true_eq_false, false_or, or_false] at h102
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2876:75: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx19, hx31, Bool.false_eq_true, Bool.true_eq_false, or_false] at h102
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2893:33: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx42, hx58, Bool.true_eq_false, false_or, or_false] at h263
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:2893:73: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx42, hx58, Bool.false_eq_true, Bool.true_eq_false, or_false] at h263
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3016:31: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx11, hx66, Bool.true_eq_false, false_or, or_false] at h40
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3016:71: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx11, hx66, Bool.false_eq_true, Bool.true_eq_false, or_false] at h40
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3071:31: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx11, hx66, Bool.true_eq_false, false_or, or_false] at h40
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3071:71: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx11, hx66, Bool.false_eq_true, Bool.true_eq_false, or_false] at h40
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3148:35: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx17, hx27, Bool.true_eq_false, false_or, or_false] at h83
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3148:75: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx17, hx27, Bool.false_eq_true, Bool.true_eq_false, or_false] at h83
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3157:35: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx19, hx25, Bool.true_eq_false, false_or, or_false] at h99
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3157:75: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx19, hx25, Bool.false_eq_true, Bool.true_eq_false, or_false] at h99
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3177:33: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx17, hx31, Bool.true_eq_false, false_or, or_false] at h85
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3177:73: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx17, hx31, Bool.false_eq_true, Bool.true_eq_false, or_false] at h85
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3191:31: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx60, hx64, Bool.true_eq_false, false_or, or_false] at h371
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JSP000404Research/NinePhaseBooleanCertificate.lean:3191:71: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx60, hx64, Bool.false_eq_true, Bool.true_eq_false, or_false] at h371
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: JSP000404Research/NinePhaseBooleanCertificate.lean:3193:0: 'JSP000404Research.NinePhase.BooleanCertificate.clauses_impossible' depends on axioms: [propext]
+ℹ [3263/3274] Replayed JSP000404Research.NinePhaseMatching
+info: JSP000404Research/NinePhaseMatching.lean:442:0: 'JSP000404Research.NinePhase.no_full_cover_avoiding_cores' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3264/3274] Replayed JSP000404Research.NinePhaseOrder
+info: JSP000404Research/NinePhaseOrder.lean:77:0: 'JSP000404Research.NinePhase.ordered_phases_of_integer_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/NinePhaseOrder.lean:78:0: 'JSP000404Research.NinePhase.event_bit_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/NinePhaseOrder.lean:79:0: 'JSP000404Research.NinePhase.event_bit_before_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3265/3274] Replayed JSP000404Research.NinePhaseFiveRowObstruction
+info: JSP000404Research/NinePhaseFiveRowObstruction.lean:89:0: 'JSP000404Research.NinePhase.core_not_coherent' depends on axioms: [propext]
+ℹ [3266/3274] Replayed JSP000404Research.NinePhaseCapacity
+info: JSP000404Research/NinePhaseCapacity.lean:129:0: 'JSP000404Research.NinePhase.card_le_twenty_of_coherent_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3267/3274] Replayed JSP000404Research.NinePhaseRows
+info: JSP000404Research/NinePhaseRows.lean:94:0: 'JSP000404Research.NinePhase.exists_rows_of_local_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3268/3274] Replayed JSP000404Research.NinePhaseSchedule
+info: JSP000404Research/NinePhaseSchedule.lean:114:0: 'JSP000404Research.NinePhase.coherent_order_of_symmetric_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/NinePhaseSchedule.lean:115:0: 'JSP000404Research.NinePhase.card_le_twenty_of_ordered_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3269/3274] Replayed JSP000404Research.OrderedNinePhase
+info: JSP000404Research/OrderedNinePhase.lean:130:0: 'JSP000404Research.OrderedWires.card_le_twenty_of_doubled_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OrderedNinePhase.lean:131:0: 'JSP000404Research.OrderedWires.card_le_twenty_of_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3270/3274] Replayed JSP000404Research.PlanarNinePhaseThreshold
+info: JSP000404Research/PlanarNinePhaseThreshold.lean:60:0: 'JSP000404Research.planar_card_le_twenty_of_strict_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarNinePhaseThreshold.lean:61:0: 'JSP000404Research.planar_four_fifths_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3271/3274] Replayed JSP000404Research.OriginalFortyCases
+info: JSP000404Research/OriginalFortyCases.lean:37:0: 'JSP000404Research.original_lower_twenty_one_through_thirty_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OriginalFortyCases.lean:38:0: 'JSP000404Research.original_lower_three_through_forty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3273/3274] Replayed JSP000404Research.ElevenPhaseMaximal
+info: JSP000404Research/ElevenPhaseMaximal.lean:148:0: 'JSP000404Research.ElevenPhase.exists_locally_maximal_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ElevenPhaseMaximal.lean:149:0: 'JSP000404Research.ElevenPhase.catalog_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3274/3301] Replayed JSP000404Research.ElevenPhaseOrder
+info: JSP000404Research/ElevenPhaseOrder.lean:77:0: 'JSP000404Research.ElevenPhase.ordered_phases_of_integer_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ElevenPhaseOrder.lean:78:0: 'JSP000404Research.ElevenPhase.event_bit_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseOrder.lean:79:0: 'JSP000404Research.ElevenPhase.event_bit_before_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3275/3301] Replayed JSP000404Research.ElevenPhaseCores
+info: JSP000404Research/ElevenPhaseCores.lean:157:0: 'JSP000404Research.ElevenPhase.core3_impossible' depends on axioms: [propext]
+info: JSP000404Research/ElevenPhaseCores.lean:158:0: 'JSP000404Research.ElevenPhase.core5_impossible' depends on axioms: [propext, Quot.sound]
+ℹ [3276/3301] Replayed JSP000404Research.ElevenPhaseLRAT
+info: JSP000404Research/ElevenPhaseLRAT.lean:42:0: 'JSP000404Research.ElevenPhase.packing_refutation' depends on axioms: [propext]
+ℹ [3277/3301] Replayed JSP000404Research.ElevenPhaseCNFModel
+info: JSP000404Research/ElevenPhaseCNFModel.lean:183:0: 'JSP000404Research.ElevenPhase.modelFormula_eq' depends on axioms: [propext]
+ℹ [3278/3301] Replayed JSP000404Research.ElevenPhaseCoverData
+info: JSP000404Research/ElevenPhaseCoverData.lean:81:0: 'JSP000404Research.ElevenPhase.group_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCoverData.lean:82:0: 'JSP000404Research.ElevenPhase.support_low_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCoverData.lean:83:0: 'JSP000404Research.ElevenPhase.support_special_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCoverData.lean:84:0: 'JSP000404Research.ElevenPhase.support_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3279/3301] Replayed JSP000404Research.ElevenPhaseCatalog
+info: JSP000404Research/ElevenPhaseCatalog.lean:84:0: 'JSP000404Research.ElevenPhase.catalog_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCatalog.lean:85:0: 'JSP000404Research.ElevenPhase.catalog_weighted_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCatalog.lean:86:0: 'JSP000404Research.ElevenPhase.separated_iff_rows' depends on axioms: [propext, Quot.sound]
+info: JSP000404Research/ElevenPhaseCatalog.lean:87:0: 'JSP000404Research.ElevenPhase.separated_disjoint_covers' depends on axioms: [propext, Quot.sound]
+⚠ [3280/3301] Replayed JSP000404Research.ElevenPhaseSATHelpers
+warning: JSP000404Research/ElevenPhaseSATHelpers.lean:47:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3281/3301] Replayed JSP000404Research.ElevenPhaseCNFSemantics
+warning: JSP000404Research/ElevenPhaseCNFSemantics.lean:69:22: This simp argument is unused:
+  positive
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hk, hki, hkj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: JSP000404Research/ElevenPhaseCNFSemantics.lean:127:0: 'JSP000404Research.ElevenPhase.packing_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3282/3301] Replayed JSP000404Research.ElevenPhaseSequential
+warning: JSP000404Research/ElevenPhaseSequential.lean:26:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:28:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:44:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:56:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:56:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:58:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/ElevenPhaseSequential.lean:58:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: JSP000404Research/ElevenPhaseSequential.lean:89:0: 'JSP000404Research.ElevenPhase.sequentialClauses_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3283/3301] Replayed JSP000404Research.ElevenPhaseValuation
+info: JSP000404Research/ElevenPhaseValuation.lean:71:0: 'JSP000404Research.ElevenPhase.packingValuation_long_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseValuation.lean:72:0: 'JSP000404Research.ElevenPhase.packingValuation_medium_counter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ElevenPhaseValuation.lean:73:0: 'JSP000404Research.ElevenPhase.packingValuation_high_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3284/3301] Replayed JSP000404Research.ElevenPhasePackingLogic
+warning: JSP000404Research/ElevenPhasePackingLogic.lean:41:15: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: JSP000404Research/ElevenPhasePackingLogic.lean:41:29: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: JSP000404Research/ElevenPhasePackingLogic.lean:154:0: 'JSP000404Research.ElevenPhase.packing_contradiction_of_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3285/3301] Replayed JSP000404Research.ElevenPhaseCounting
+info: JSP000404Research/ElevenPhaseCounting.lean:150:0: 'JSP000404Research.ElevenPhase.saturation_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3286/3301] Replayed JSP000404Research.ElevenPhaseCountTransport
+info: JSP000404Research/ElevenPhaseCountTransport.lean:109:0: 'JSP000404Research.ElevenPhase.long_prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCountTransport.lean:110:0: 'JSP000404Research.ElevenPhase.medium_prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCountTransport.lean:111:0: 'JSP000404Research.ElevenPhase.high_prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ElevenPhaseCountTransport.lean:112:0: 'JSP000404Research.ElevenPhase.missing_cross_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3287/3301] Replayed JSP000404Research.ElevenPhaseCoreLemmas
+info: JSP000404Research/ElevenPhaseCoreLemmas.lean:51:0: 'JSP000404Research.ElevenPhase.core3_not_coherent' depends on axioms: [propext]
+info: JSP000404Research/ElevenPhaseCoreLemmas.lean:52:0: 'JSP000404Research.ElevenPhase.core5_not_coherent' depends on axioms: [propext, Quot.sound]
+ℹ [3288/3301] Replayed JSP000404Research.ElevenPhaseObstructionSets
+info: JSP000404Research/ElevenPhaseObstructionSets.lean:79:0: 'JSP000404Research.ElevenPhase.selected_avoids_obstructionSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3289/3301] Replayed JSP000404Research.ElevenPhaseCapacity
+info: JSP000404Research/ElevenPhaseCapacity.lean:105:0: 'JSP000404Research.ElevenPhase.card_le_forty_of_coherent_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3290/3301] Replayed JSP000404Research.ElevenPhaseRows
+info: JSP000404Research/ElevenPhaseRows.lean:94:0: 'JSP000404Research.ElevenPhase.exists_rows_of_local_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3291/3301] Replayed JSP000404Research.ElevenPhaseSchedule
+info: JSP000404Research/ElevenPhaseSchedule.lean:114:0: 'JSP000404Research.ElevenPhase.coherent_order_of_symmetric_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ElevenPhaseSchedule.lean:115:0: 'JSP000404Research.ElevenPhase.card_le_forty_of_ordered_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3292/3301] Replayed JSP000404Research.OrderedElevenPhase
+info: JSP000404Research/OrderedElevenPhase.lean:130:0: 'JSP000404Research.OrderedWires.card_le_forty_of_doubled_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OrderedElevenPhase.lean:131:0: 'JSP000404Research.OrderedWires.card_le_forty_of_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3293/3301] Replayed JSP000404Research.PlanarElevenPhaseThreshold
+info: JSP000404Research/PlanarElevenPhaseThreshold.lean:60:0: 'JSP000404Research.planar_card_le_forty_of_strict_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarElevenPhaseThreshold.lean:61:0: 'JSP000404Research.planar_five_sixths_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3294/3301] Replayed JSP000404Research.OriginalEightyCases
+info: JSP000404Research/OriginalEightyCases.lean:38:0: 'JSP000404Research.original_lower_forty_one_through_sixty_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OriginalEightyCases.lean:39:0: 'JSP000404Research.original_lower_three_through_eighty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3296/3301] Replayed JSP000404Research.ThirteenPhaseRows
+info: JSP000404Research/ThirteenPhaseRows.lean:94:0: 'JSP000404Research.ThirteenPhase.exists_rows_of_local_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3297/3301] Replayed JSP000404Research.ThirteenPhaseOrder
+info: JSP000404Research/ThirteenPhaseOrder.lean:76:0: 'JSP000404Research.ThirteenPhase.ordered_phases_of_integer_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ThirteenPhaseOrder.lean:77:0: 'JSP000404Research.ThirteenPhase.event_bit_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseOrder.lean:78:0: 'JSP000404Research.ThirteenPhase.event_bit_before_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3299/3327] Replayed JSP000404Research.ThirteenPhaseSchedule
+info: JSP000404Research/ThirteenPhaseSchedule.lean:116:0: 'JSP000404Research.ThirteenPhase.coherent_order_of_symmetric_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ThirteenPhaseSchedule.lean:117:0: 'JSP000404Research.ThirteenPhase.exists_coherent_rows_of_ordered_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3300/3327] Replayed JSP000404Research.ThirteenPhaseMaximal
+info: JSP000404Research/ThirteenPhaseMaximal.lean:151:0: 'JSP000404Research.ThirteenPhase.exists_locally_maximal_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/ThirteenPhaseMaximal.lean:152:0: 'JSP000404Research.ThirteenPhase.catalog_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3301/3327] Replayed JSP000404Research.ThirteenPhaseCover
+info: JSP000404Research/ThirteenPhaseCover.lean:63:0: 'JSP000404Research.ThirteenPhase.support_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCover.lean:64:0: 'JSP000404Research.ThirteenPhase.support_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCover.lean:65:0: 'JSP000404Research.ThirteenPhase.missing_group_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3302/3327] Replayed JSP000404Research.ThirteenPhaseCatalog
+info: JSP000404Research/ThirteenPhaseCatalog.lean:84:0: 'JSP000404Research.ThirteenPhase.catalog_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCatalog.lean:85:0: 'JSP000404Research.ThirteenPhase.catalog_weighted_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCatalog.lean:86:0: 'JSP000404Research.ThirteenPhase.separated_iff_rows' depends on axioms: [propext, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCatalog.lean:87:0: 'JSP000404Research.ThirteenPhase.separated_disjoint_covers' depends on axioms: [propext, Quot.sound]
+ℹ [3303/3327] Replayed JSP000404Research.ThirteenPhaseExtension
+info: JSP000404Research/ThirteenPhaseExtension.lean:73:0: 'JSP000404Research.ThirteenPhase.exists_coherent_catalog_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3304/3327] Replayed JSP000404Research.ThirteenPhaseProjectedCore
+info: JSP000404Research/ThirteenPhaseProjectedCore.lean:100:0: 'JSP000404Research.ThirteenPhase.Projected.certificate_not_coherent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3305/3327] Replayed JSP000404Research.PhaseDomainPropagation
+info: JSP000404Research/PhaseDomainPropagation.lean:123:0: 'JSP000404Research.PhaseDomainPropagation.realizes_erasePhase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/PhaseDomainPropagation.lean:124:0: 'JSP000404Research.PhaseDomainPropagation.false_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3306/3327] Replayed JSP000404Research.PhaseDomainPropagationBounded
+info: JSP000404Research/PhaseDomainPropagationBounded.lean:73:0: 'JSP000404Research.PhaseDomainPropagation.exists_compatible_and_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3307/3327] Replayed JSP000404Research.ThirteenPhasePropagationBounded
+info: JSP000404Research/ThirteenPhasePropagationBounded.lean:165:0: 'JSP000404Research.ThirteenPhase.GACBounded.core_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3308/3327] Replayed JSP000404Research.ThirteenPhaseSixCore
+info: JSP000404Research/ThirteenPhaseSixCore.lean:93:0: 'JSP000404Research.ThirteenPhase.six_core_rows_not_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3309/3327] Replayed JSP000404Research.WeightedMissingCounter
+warning: JSP000404Research/WeightedMissingCounter.lean:54:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: JSP000404Research/WeightedMissingCounter.lean:54:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: JSP000404Research/WeightedMissingCounter.lean:70:0: 'JSP000404Research.WeightedMissing.counter_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3310/3327] Replayed JSP000404Research.ThirteenPhaseCNFSemantics
+info: JSP000404Research/ThirteenPhaseCNFSemantics.lean:82:0: 'JSP000404Research.ThirteenPhase.projected_clause_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCNFSemantics.lean:83:0: 'JSP000404Research.ThirteenPhase.six_clause_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCNFSemantics.lean:84:0: 'JSP000404Research.ThirteenPhase.cover_clause_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3311/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch0
+info: JSP000404Research/ThirteenPhaseProjectedBatch0.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3312/3327] Replayed JSP000404Research.ThirteenPhaseProjectedLookup
+warning: JSP000404Research/ThirteenPhaseProjectedLookup.lean:15:15: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.getD_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: JSP000404Research/ThirteenPhaseProjectedLookup.lean:36:0: 'JSP000404Research.ThirteenPhase.Projected.certificateLookup_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3313/3327] Replayed JSP000404Research.ThirteenPhaseClauseReferences
+info: JSP000404Research/ThirteenPhaseClauseReferences.lean:88:0: 'JSP000404Research.ThirteenPhase.references_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3314/3327] Replayed JSP000404Research.ThirteenPhaseCounting
+info: JSP000404Research/ThirteenPhaseCounting.lean:37:0: 'JSP000404Research.ThirteenPhase.eight_missing_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCounting.lean:38:0: 'JSP000404Research.ThirteenPhase.other_missing_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3315/3327] Replayed JSP000404Research.WeightedMissingCount
+info: JSP000404Research/WeightedMissingCount.lean:32:0: 'JSP000404Research.WeightedMissing.prefix_eq_missing_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3316/3327] Replayed JSP000404Research.ThirteenPhaseCounterData
+info: JSP000404Research/ThirteenPhaseCounterData.lean:31:0: 'JSP000404Research.ThirteenPhase.eight_counter_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCounterData.lean:65:0: 'JSP000404Research.ThirteenPhase.other_counter_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3317/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch128
+info: JSP000404Research/ThirteenPhaseProjectedBatch128.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_128_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3318/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch256
+info: JSP000404Research/ThirteenPhaseProjectedBatch256.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_256_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3319/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch384
+info: JSP000404Research/ThirteenPhaseProjectedBatch384.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_384_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3320/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch512
+info: JSP000404Research/ThirteenPhaseProjectedBatch512.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_512_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3321/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch640
+info: JSP000404Research/ThirteenPhaseProjectedBatch640.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_640_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3322/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch768
+info: JSP000404Research/ThirteenPhaseProjectedBatch768.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_768_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3323/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch896
+info: JSP000404Research/ThirteenPhaseProjectedBatch896.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_896_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3324/3327] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1024
+info: JSP000404Research/ThirteenPhaseProjectedBatch1024.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1024_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3325/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1152
+info: JSP000404Research/ThirteenPhaseProjectedBatch1152.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1152_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3326/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1280
+info: JSP000404Research/ThirteenPhaseProjectedBatch1280.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1280_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3327/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1408
+info: JSP000404Research/ThirteenPhaseProjectedBatch1408.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1408_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3328/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1536
+info: JSP000404Research/ThirteenPhaseProjectedBatch1536.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1536_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3329/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1664
+info: JSP000404Research/ThirteenPhaseProjectedBatch1664.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1664_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3330/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1792
+info: JSP000404Research/ThirteenPhaseProjectedBatch1792.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1792_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3331/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch1920
+info: JSP000404Research/ThirteenPhaseProjectedBatch1920.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_1920_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3332/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2048
+info: JSP000404Research/ThirteenPhaseProjectedBatch2048.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2048_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3333/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2176
+info: JSP000404Research/ThirteenPhaseProjectedBatch2176.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2176_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3334/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2304
+info: JSP000404Research/ThirteenPhaseProjectedBatch2304.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2304_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3335/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2432
+info: JSP000404Research/ThirteenPhaseProjectedBatch2432.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2432_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3336/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2560
+info: JSP000404Research/ThirteenPhaseProjectedBatch2560.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2560_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3337/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2688
+info: JSP000404Research/ThirteenPhaseProjectedBatch2688.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2688_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3338/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2816
+info: JSP000404Research/ThirteenPhaseProjectedBatch2816.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2816_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3339/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch2944
+info: JSP000404Research/ThirteenPhaseProjectedBatch2944.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_2944_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3340/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3072
+info: JSP000404Research/ThirteenPhaseProjectedBatch3072.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3072_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3341/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3200
+info: JSP000404Research/ThirteenPhaseProjectedBatch3200.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3200_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3342/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3328
+info: JSP000404Research/ThirteenPhaseProjectedBatch3328.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3328_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3343/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3456
+info: JSP000404Research/ThirteenPhaseProjectedBatch3456.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3456_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3344/3347] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3584
+info: JSP000404Research/ThirteenPhaseProjectedBatch3584.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3584_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3345/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3712
+info: JSP000404Research/ThirteenPhaseProjectedBatch3712.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3712_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3346/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3840
+info: JSP000404Research/ThirteenPhaseProjectedBatch3840.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3840_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3347/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch3968
+info: JSP000404Research/ThirteenPhaseProjectedBatch3968.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_3968_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3348/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4096
+info: JSP000404Research/ThirteenPhaseProjectedBatch4096.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4096_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3349/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4224
+info: JSP000404Research/ThirteenPhaseProjectedBatch4224.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4224_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3350/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4352
+info: JSP000404Research/ThirteenPhaseProjectedBatch4352.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4352_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3351/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4480
+info: JSP000404Research/ThirteenPhaseProjectedBatch4480.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4480_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3352/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4608
+info: JSP000404Research/ThirteenPhaseProjectedBatch4608.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4608_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3353/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4736
+info: JSP000404Research/ThirteenPhaseProjectedBatch4736.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4736_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3354/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4864
+info: JSP000404Research/ThirteenPhaseProjectedBatch4864.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4864_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3355/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch4992
+info: JSP000404Research/ThirteenPhaseProjectedBatch4992.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_4992_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3356/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5120
+info: JSP000404Research/ThirteenPhaseProjectedBatch5120.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5120_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3357/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5248
+info: JSP000404Research/ThirteenPhaseProjectedBatch5248.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5248_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3358/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5376
+info: JSP000404Research/ThirteenPhaseProjectedBatch5376.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5376_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3359/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5504
+info: JSP000404Research/ThirteenPhaseProjectedBatch5504.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5504_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3360/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5632
+info: JSP000404Research/ThirteenPhaseProjectedBatch5632.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5632_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3361/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5760
+info: JSP000404Research/ThirteenPhaseProjectedBatch5760.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5760_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3362/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch5888
+info: JSP000404Research/ThirteenPhaseProjectedBatch5888.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_5888_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3363/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6016
+info: JSP000404Research/ThirteenPhaseProjectedBatch6016.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6016_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3364/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6144
+info: JSP000404Research/ThirteenPhaseProjectedBatch6144.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6144_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3365/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6272
+info: JSP000404Research/ThirteenPhaseProjectedBatch6272.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6272_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3366/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6400
+info: JSP000404Research/ThirteenPhaseProjectedBatch6400.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6400_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3367/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6528
+info: JSP000404Research/ThirteenPhaseProjectedBatch6528.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6528_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3368/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6656
+info: JSP000404Research/ThirteenPhaseProjectedBatch6656.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6656_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3369/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6784
+info: JSP000404Research/ThirteenPhaseProjectedBatch6784.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6784_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3370/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch6912
+info: JSP000404Research/ThirteenPhaseProjectedBatch6912.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_6912_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3371/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7040
+info: JSP000404Research/ThirteenPhaseProjectedBatch7040.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7040_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3372/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7168
+info: JSP000404Research/ThirteenPhaseProjectedBatch7168.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7168_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3373/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7296
+info: JSP000404Research/ThirteenPhaseProjectedBatch7296.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7296_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3374/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7424
+info: JSP000404Research/ThirteenPhaseProjectedBatch7424.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7424_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3375/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7552
+info: JSP000404Research/ThirteenPhaseProjectedBatch7552.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7552_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3376/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7680
+info: JSP000404Research/ThirteenPhaseProjectedBatch7680.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7680_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3377/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7808
+info: JSP000404Research/ThirteenPhaseProjectedBatch7808.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7808_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3378/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch7936
+info: JSP000404Research/ThirteenPhaseProjectedBatch7936.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_7936_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3379/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8064
+info: JSP000404Research/ThirteenPhaseProjectedBatch8064.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8064_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3380/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8192
+info: JSP000404Research/ThirteenPhaseProjectedBatch8192.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8192_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3381/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8320
+info: JSP000404Research/ThirteenPhaseProjectedBatch8320.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8320_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3382/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8448
+info: JSP000404Research/ThirteenPhaseProjectedBatch8448.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8448_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3383/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8576
+info: JSP000404Research/ThirteenPhaseProjectedBatch8576.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8576_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3384/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8704
+info: JSP000404Research/ThirteenPhaseProjectedBatch8704.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8704_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3385/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8832
+info: JSP000404Research/ThirteenPhaseProjectedBatch8832.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8832_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3386/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch8960
+info: JSP000404Research/ThirteenPhaseProjectedBatch8960.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_8960_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3387/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9088
+info: JSP000404Research/ThirteenPhaseProjectedBatch9088.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9088_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3388/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9216
+info: JSP000404Research/ThirteenPhaseProjectedBatch9216.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9216_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3389/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9344
+info: JSP000404Research/ThirteenPhaseProjectedBatch9344.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9344_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3390/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9472
+info: JSP000404Research/ThirteenPhaseProjectedBatch9472.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9472_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3391/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9600
+info: JSP000404Research/ThirteenPhaseProjectedBatch9600.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9600_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3392/3395] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9728
+info: JSP000404Research/ThirteenPhaseProjectedBatch9728.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9728_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3393/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9856
+info: JSP000404Research/ThirteenPhaseProjectedBatch9856.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9856_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3394/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch9984
+info: JSP000404Research/ThirteenPhaseProjectedBatch9984.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_9984_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3395/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10112
+info: JSP000404Research/ThirteenPhaseProjectedBatch10112.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10112_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3396/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10240
+info: JSP000404Research/ThirteenPhaseProjectedBatch10240.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10240_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3397/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10368
+info: JSP000404Research/ThirteenPhaseProjectedBatch10368.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10368_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3398/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10496
+info: JSP000404Research/ThirteenPhaseProjectedBatch10496.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10496_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3399/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10624
+info: JSP000404Research/ThirteenPhaseProjectedBatch10624.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10624_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3400/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10752
+info: JSP000404Research/ThirteenPhaseProjectedBatch10752.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10752_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3401/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch10880
+info: JSP000404Research/ThirteenPhaseProjectedBatch10880.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_10880_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3402/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11008
+info: JSP000404Research/ThirteenPhaseProjectedBatch11008.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11008_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3403/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11136
+info: JSP000404Research/ThirteenPhaseProjectedBatch11136.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11136_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3404/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11264
+info: JSP000404Research/ThirteenPhaseProjectedBatch11264.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11264_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3405/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11392
+info: JSP000404Research/ThirteenPhaseProjectedBatch11392.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11392_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3406/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11520
+info: JSP000404Research/ThirteenPhaseProjectedBatch11520.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11520_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3407/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11648
+info: JSP000404Research/ThirteenPhaseProjectedBatch11648.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11648_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3408/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11776
+info: JSP000404Research/ThirteenPhaseProjectedBatch11776.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11776_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3409/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch11904
+info: JSP000404Research/ThirteenPhaseProjectedBatch11904.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_11904_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3410/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12032
+info: JSP000404Research/ThirteenPhaseProjectedBatch12032.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12032_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3411/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12160
+info: JSP000404Research/ThirteenPhaseProjectedBatch12160.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12160_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3412/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12288
+info: JSP000404Research/ThirteenPhaseProjectedBatch12288.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12288_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3413/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12416
+info: JSP000404Research/ThirteenPhaseProjectedBatch12416.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12416_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3414/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12544
+info: JSP000404Research/ThirteenPhaseProjectedBatch12544.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12544_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3415/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12672
+info: JSP000404Research/ThirteenPhaseProjectedBatch12672.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12672_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3416/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12800
+info: JSP000404Research/ThirteenPhaseProjectedBatch12800.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12800_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3417/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch12928
+info: JSP000404Research/ThirteenPhaseProjectedBatch12928.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_12928_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3418/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13056
+info: JSP000404Research/ThirteenPhaseProjectedBatch13056.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13056_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3419/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13184
+info: JSP000404Research/ThirteenPhaseProjectedBatch13184.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13184_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3420/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13312
+info: JSP000404Research/ThirteenPhaseProjectedBatch13312.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13312_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3421/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13440
+info: JSP000404Research/ThirteenPhaseProjectedBatch13440.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13440_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3422/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13568
+info: JSP000404Research/ThirteenPhaseProjectedBatch13568.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13568_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3423/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13696
+info: JSP000404Research/ThirteenPhaseProjectedBatch13696.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13696_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3424/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13824
+info: JSP000404Research/ThirteenPhaseProjectedBatch13824.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13824_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3425/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch13952
+info: JSP000404Research/ThirteenPhaseProjectedBatch13952.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_13952_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3426/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14080
+info: JSP000404Research/ThirteenPhaseProjectedBatch14080.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14080_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3427/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14208
+info: JSP000404Research/ThirteenPhaseProjectedBatch14208.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14208_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3428/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14336
+info: JSP000404Research/ThirteenPhaseProjectedBatch14336.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14336_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3429/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14464
+info: JSP000404Research/ThirteenPhaseProjectedBatch14464.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14464_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3430/3432] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14592
+info: JSP000404Research/ThirteenPhaseProjectedBatch14592.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14592_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3431/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14720
+info: JSP000404Research/ThirteenPhaseProjectedBatch14720.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14720_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3432/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14848
+info: JSP000404Research/ThirteenPhaseProjectedBatch14848.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14848_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3433/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch14976
+info: JSP000404Research/ThirteenPhaseProjectedBatch14976.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_14976_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3434/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15104
+info: JSP000404Research/ThirteenPhaseProjectedBatch15104.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15104_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3435/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15232
+info: JSP000404Research/ThirteenPhaseProjectedBatch15232.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15232_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3436/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15360
+info: JSP000404Research/ThirteenPhaseProjectedBatch15360.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15360_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3437/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15488
+info: JSP000404Research/ThirteenPhaseProjectedBatch15488.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15488_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3438/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15616
+info: JSP000404Research/ThirteenPhaseProjectedBatch15616.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15616_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3439/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15744
+info: JSP000404Research/ThirteenPhaseProjectedBatch15744.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15744_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3440/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch15872
+info: JSP000404Research/ThirteenPhaseProjectedBatch15872.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_15872_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3441/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16000
+info: JSP000404Research/ThirteenPhaseProjectedBatch16000.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16000_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3442/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16128
+info: JSP000404Research/ThirteenPhaseProjectedBatch16128.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16128_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3443/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16256
+info: JSP000404Research/ThirteenPhaseProjectedBatch16256.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16256_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3444/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16384
+info: JSP000404Research/ThirteenPhaseProjectedBatch16384.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16384_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3445/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16512
+info: JSP000404Research/ThirteenPhaseProjectedBatch16512.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16512_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3446/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16640
+info: JSP000404Research/ThirteenPhaseProjectedBatch16640.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16640_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3447/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16768
+info: JSP000404Research/ThirteenPhaseProjectedBatch16768.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16768_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3448/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch16896
+info: JSP000404Research/ThirteenPhaseProjectedBatch16896.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_16896_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3449/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17024
+info: JSP000404Research/ThirteenPhaseProjectedBatch17024.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17024_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3450/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17152
+info: JSP000404Research/ThirteenPhaseProjectedBatch17152.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17152_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3451/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17280
+info: JSP000404Research/ThirteenPhaseProjectedBatch17280.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17280_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3452/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17408
+info: JSP000404Research/ThirteenPhaseProjectedBatch17408.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17408_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3453/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17536
+info: JSP000404Research/ThirteenPhaseProjectedBatch17536.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17536_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3454/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17664
+info: JSP000404Research/ThirteenPhaseProjectedBatch17664.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17664_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3455/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17792
+info: JSP000404Research/ThirteenPhaseProjectedBatch17792.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17792_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3456/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch17920
+info: JSP000404Research/ThirteenPhaseProjectedBatch17920.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_17920_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3457/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18048
+info: JSP000404Research/ThirteenPhaseProjectedBatch18048.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18048_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3458/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18176
+info: JSP000404Research/ThirteenPhaseProjectedBatch18176.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18176_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3459/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18304
+info: JSP000404Research/ThirteenPhaseProjectedBatch18304.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18304_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3460/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18432
+info: JSP000404Research/ThirteenPhaseProjectedBatch18432.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18432_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3461/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18560
+info: JSP000404Research/ThirteenPhaseProjectedBatch18560.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18560_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3462/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18688
+info: JSP000404Research/ThirteenPhaseProjectedBatch18688.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18688_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3463/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18816
+info: JSP000404Research/ThirteenPhaseProjectedBatch18816.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18816_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3464/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch18944
+info: JSP000404Research/ThirteenPhaseProjectedBatch18944.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_18944_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3465/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19072
+info: JSP000404Research/ThirteenPhaseProjectedBatch19072.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19072_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3466/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19200
+info: JSP000404Research/ThirteenPhaseProjectedBatch19200.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19200_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3467/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19328
+info: JSP000404Research/ThirteenPhaseProjectedBatch19328.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19328_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3468/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19456
+info: JSP000404Research/ThirteenPhaseProjectedBatch19456.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19456_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3469/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19584
+info: JSP000404Research/ThirteenPhaseProjectedBatch19584.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19584_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3470/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19712
+info: JSP000404Research/ThirteenPhaseProjectedBatch19712.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19712_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3471/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19840
+info: JSP000404Research/ThirteenPhaseProjectedBatch19840.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19840_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3472/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch19968
+info: JSP000404Research/ThirteenPhaseProjectedBatch19968.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_19968_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3473/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20096
+info: JSP000404Research/ThirteenPhaseProjectedBatch20096.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20096_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3474/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20224
+info: JSP000404Research/ThirteenPhaseProjectedBatch20224.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20224_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3475/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20352
+info: JSP000404Research/ThirteenPhaseProjectedBatch20352.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20352_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3476/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20480
+info: JSP000404Research/ThirteenPhaseProjectedBatch20480.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20480_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3477/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20608
+info: JSP000404Research/ThirteenPhaseProjectedBatch20608.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20608_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3478/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20736
+info: JSP000404Research/ThirteenPhaseProjectedBatch20736.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20736_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3479/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20864
+info: JSP000404Research/ThirteenPhaseProjectedBatch20864.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20864_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3480/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch20992
+info: JSP000404Research/ThirteenPhaseProjectedBatch20992.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_20992_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3481/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21120
+info: JSP000404Research/ThirteenPhaseProjectedBatch21120.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21120_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3482/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21248
+info: JSP000404Research/ThirteenPhaseProjectedBatch21248.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21248_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3483/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21376
+info: JSP000404Research/ThirteenPhaseProjectedBatch21376.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21376_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3484/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21504
+info: JSP000404Research/ThirteenPhaseProjectedBatch21504.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21504_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3485/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21632
+info: JSP000404Research/ThirteenPhaseProjectedBatch21632.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21632_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3486/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21760
+info: JSP000404Research/ThirteenPhaseProjectedBatch21760.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21760_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3487/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch21888
+info: JSP000404Research/ThirteenPhaseProjectedBatch21888.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_21888_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3488/3490] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22016
+info: JSP000404Research/ThirteenPhaseProjectedBatch22016.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22016_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3489/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22144
+info: JSP000404Research/ThirteenPhaseProjectedBatch22144.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22144_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3490/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22272
+info: JSP000404Research/ThirteenPhaseProjectedBatch22272.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22272_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3491/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22400
+info: JSP000404Research/ThirteenPhaseProjectedBatch22400.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22400_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3492/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22528
+info: JSP000404Research/ThirteenPhaseProjectedBatch22528.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22528_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3493/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22656
+info: JSP000404Research/ThirteenPhaseProjectedBatch22656.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22656_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3494/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22784
+info: JSP000404Research/ThirteenPhaseProjectedBatch22784.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22784_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3495/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch22912
+info: JSP000404Research/ThirteenPhaseProjectedBatch22912.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_22912_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3496/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23040
+info: JSP000404Research/ThirteenPhaseProjectedBatch23040.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23040_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3497/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23168
+info: JSP000404Research/ThirteenPhaseProjectedBatch23168.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23168_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3498/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23296
+info: JSP000404Research/ThirteenPhaseProjectedBatch23296.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23296_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3499/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23424
+info: JSP000404Research/ThirteenPhaseProjectedBatch23424.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23424_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3500/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23552
+info: JSP000404Research/ThirteenPhaseProjectedBatch23552.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23552_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3501/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23680
+info: JSP000404Research/ThirteenPhaseProjectedBatch23680.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23680_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3502/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23808
+info: JSP000404Research/ThirteenPhaseProjectedBatch23808.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23808_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3503/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch23936
+info: JSP000404Research/ThirteenPhaseProjectedBatch23936.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_23936_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3504/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24064
+info: JSP000404Research/ThirteenPhaseProjectedBatch24064.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24064_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3505/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24192
+info: JSP000404Research/ThirteenPhaseProjectedBatch24192.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24192_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3506/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24320
+info: JSP000404Research/ThirteenPhaseProjectedBatch24320.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24320_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3507/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24448
+info: JSP000404Research/ThirteenPhaseProjectedBatch24448.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24448_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3508/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24576
+info: JSP000404Research/ThirteenPhaseProjectedBatch24576.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24576_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3509/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24704
+info: JSP000404Research/ThirteenPhaseProjectedBatch24704.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24704_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3510/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24832
+info: JSP000404Research/ThirteenPhaseProjectedBatch24832.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24832_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3511/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch24960
+info: JSP000404Research/ThirteenPhaseProjectedBatch24960.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_24960_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3512/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25088
+info: JSP000404Research/ThirteenPhaseProjectedBatch25088.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25088_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3513/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25216
+info: JSP000404Research/ThirteenPhaseProjectedBatch25216.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25216_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3514/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25344
+info: JSP000404Research/ThirteenPhaseProjectedBatch25344.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25344_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3515/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25472
+info: JSP000404Research/ThirteenPhaseProjectedBatch25472.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25472_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3516/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25600
+info: JSP000404Research/ThirteenPhaseProjectedBatch25600.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25600_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3517/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25728
+info: JSP000404Research/ThirteenPhaseProjectedBatch25728.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25728_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3518/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25856
+info: JSP000404Research/ThirteenPhaseProjectedBatch25856.lean:143:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25856_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3519/3521] Replayed JSP000404Research.ThirteenPhaseProjectedBatch25984
+info: JSP000404Research/ThirteenPhaseProjectedBatch25984.lean:118:0: 'JSP000404Research.ThirteenPhase.Projected.batch_25984_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3521/3534] Replayed JSP000404Research.ThirteenPhaseProjectedCertificates
+info: JSP000404Research/ThirteenPhaseProjectedCertificates.lean:1041:0: 'JSP000404Research.ThirteenPhase.Projected.allCertificates_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3523/3534] Replayed JSP000404Research.ThirteenPhaseEightRefutation
+info: JSP000404Research/ThirteenPhaseEightRefutation.lean:12:0: Read certificate files; starting kernel reconstruction
+Synchronous kernel reconstruction
+Parsed 21514 initial clauses
+Declared formula tree
+Parsed 72486 LRAT actions
+Kernel checked initial projections
+Kernel checked 2000 RUP clauses
+Kernel checked 4000 RUP clauses
+Kernel checked 6000 RUP clauses
+Kernel checked 8000 RUP clauses
+Kernel checked 10000 RUP clauses
+Kernel checked 12000 RUP clauses
+Kernel checked 14000 RUP clauses
+Kernel checked 16000 RUP clauses
+Kernel checked 18000 RUP clauses
+Kernel checked 20000 RUP clauses
+Kernel checked 22000 RUP clauses
+Kernel checked 24000 RUP clauses
+Kernel checked 26000 RUP clauses
+Kernel checked 28000 RUP clauses
+Kernel checked 30000 RUP clauses
+Kernel checked 32000 RUP clauses
+Kernel checked 34000 RUP clauses
+Kernel checked 36000 RUP clauses
+Kernel checked 38000 RUP clauses
+Kernel checked 40000 RUP clauses
+Kernel checked 42000 RUP clauses
+Kernel checked 44000 RUP clauses
+Kernel checked 46000 RUP clauses
+Kernel checked 48000 RUP clauses
+Kernel checked 50000 RUP clauses
+Kernel checked 52000 RUP clauses
+Kernel checked 54000 RUP clauses
+Kernel checked 56000 RUP clauses
+Kernel checked 58000 RUP clauses
+Kernel checked 60000 RUP clauses
+Kernel checked 62000 RUP clauses
+Kernel checked 64000 RUP clauses
+Kernel checked 66000 RUP clauses
+Kernel checked 68000 RUP clauses
+Kernel checked 70000 RUP clauses
+Kernel checked 72000 RUP clauses
+info: JSP000404Research/ThirteenPhaseEightRefutation.lean:18:0: 'JSP000404Research.ThirteenPhaseSAT.eight_refutation' depends on axioms: [propext]
+ℹ [3524/3534] Replayed JSP000404Research.ThirteenPhaseEightCNFModel
+info: JSP000404Research/ThirteenPhaseEightCNFModel.lean:27416:0: 'JSP000404Research.ThirteenPhase.eightModelFormula_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3525/3534] Replayed JSP000404Research.ThirteenPhaseOtherRefutation
+info: JSP000404Research/ThirteenPhaseOtherRefutation.lean:10:0: Read certificate files; starting kernel reconstruction
+Synchronous kernel reconstruction
+Parsed 8326 initial clauses
+Declared formula tree
+Parsed 37850 LRAT actions
+Kernel checked initial projections
+Kernel checked 2000 RUP clauses
+Kernel checked 4000 RUP clauses
+Kernel checked 6000 RUP clauses
+Kernel checked 8000 RUP clauses
+Kernel checked 10000 RUP clauses
+Kernel checked 12000 RUP clauses
+Kernel checked 14000 RUP clauses
+Kernel checked 16000 RUP clauses
+Kernel checked 18000 RUP clauses
+Kernel checked 20000 RUP clauses
+Kernel checked 22000 RUP clauses
+Kernel checked 24000 RUP clauses
+Kernel checked 26000 RUP clauses
+Kernel checked 28000 RUP clauses
+Kernel checked 30000 RUP clauses
+Kernel checked 32000 RUP clauses
+Kernel checked 34000 RUP clauses
+Kernel checked 36000 RUP clauses
+info: JSP000404Research/ThirteenPhaseOtherRefutation.lean:16:0: 'JSP000404Research.ThirteenPhaseSAT.other_refutation' depends on axioms: [propext]
+ℹ [3526/3534] Replayed JSP000404Research.ThirteenPhaseOtherCNFModel
+info: JSP000404Research/ThirteenPhaseOtherCNFModel.lean:11284:0: 'JSP000404Research.ThirteenPhase.otherModelFormula_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3527/3534] Replayed JSP000404Research.ThirteenPhaseCounterBounds
+info: JSP000404Research/ThirteenPhaseCounterBounds.lean:50:0: 'JSP000404Research.ThirteenPhase.eight_counter_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/ThirteenPhaseCounterBounds.lean:51:0: 'JSP000404Research.ThirteenPhase.other_counter_satisfied' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3528/3534] Built JSP000404Research.ThirteenPhaseCNFModel (12s)
+ℹ [3529/3534] Built JSP000404Research.ThirteenPhasePackingLogic (11s)
+info: JSP000404Research/ThirteenPhasePackingLogic.lean:72:0: 'JSP000404Research.ThirteenPhase.selected_card_le_eighty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3530/3534] Built JSP000404Research.ThirteenPhaseCapacity (11s)
+info: JSP000404Research/ThirteenPhaseCapacity.lean:23:0: 'JSP000404Research.ThirteenPhase.card_le_eighty_of_coherent_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3531/3534] Built JSP000404Research.ThirteenPhaseScheduleCapacity (11s)
+info: JSP000404Research/ThirteenPhaseScheduleCapacity.lean:21:0: 'JSP000404Research.ThirteenPhase.card_le_eighty_of_ordered_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3532/3534] Built JSP000404Research.OrderedThirteenPhase (12s)
+info: JSP000404Research/OrderedThirteenPhase.lean:130:0: 'JSP000404Research.OrderedWires.card_le_eighty_of_doubled_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OrderedThirteenPhase.lean:131:0: 'JSP000404Research.OrderedWires.card_le_eighty_of_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3533/3534] Built JSP000404Research.PlanarThirteenPhaseThreshold (11s)
+info: JSP000404Research/PlanarThirteenPhaseThreshold.lean:60:0: 'JSP000404Research.planar_card_le_eighty_of_strict_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JSP000404Research/PlanarThirteenPhaseThreshold.lean:61:0: 'JSP000404Research.planar_six_sevenths_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3534/3534] Built JSP000404Research.OriginalOneSixtyCases (12s)
+info: JSP000404Research/OriginalOneSixtyCases.lean:37:0: 'JSP000404Research.original_lower_eighty_one_through_one_twenty_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JSP000404Research/OriginalOneSixtyCases.lean:38:0: 'JSP000404Research.original_lower_three_through_one_sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3534 jobs).

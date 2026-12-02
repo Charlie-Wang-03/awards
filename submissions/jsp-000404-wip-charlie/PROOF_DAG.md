@@ -12,9 +12,25 @@ checks. Both propositional refutations have now also passed Lean, together
 with weighted-cover facts and local-time-to-row transport. All 52 six-row
 exclusions and their coherent-row bridge have now passed. Fixed-pair
 projection soundness, weighted-counter semantics, and C13 input histograms
-also passed; the 26,087 smaller concrete exclusions are checking in batches.
-The complete finite exclusion family and full CNF semantic transport remain pending.
-Thus B(6) and original N=81 remain unresolved in the imported Lean chain.
+also passed; all 26,087 smaller concrete exclusions and their aggregate now
+passed. Both refutations are also available as kernel-checked imported modules.
+Both exact CNF formula equalities and final semantic/geometric composition
+have now passed. The verified dependency chain is:
+
+    maximal coherent rows -> checked projection/GAC clauses + weighted budgets
+      -> exact CNF interpretation -> both imported kernel RUP refutations
+      -> group bounds 17 and 63 -> capacity 80 -> ordered integer clocks
+      -> actual planar projection wires -> strict six-sevenths-pi capacity
+      -> OriginalLowerBound for every 3<=N<=160.
+
+This discharges B(6). General B(n>=7), starting with original N=161, is still open.
+The combined extremum-equality endpoint and umbrella build passed. The
+complete imported-closure audit checked 1,309 modules and 275,495 declarations
+(including private ones), with zero unexpected axiom dependencies. The finite
+endpoint is `geometric_alpha_eq_three_through_one_sixty`; its hypotheses
+include 3<=N<=160. No general selection theorem is assumed.
+The side-graph two-SAT reduction in `SIDE_GRAPH_COLLAPSE_RESEARCH.md` is a
+written candidate, outside this verified chain; its global phase selection is open.
 See `THIRTEEN_PHASE_CAPACITY_WIP.md` and the preserved finite certificates.
 The supplied Sendov PDF and latest public proof-gap reports are audited in
 `SENDOV_PUBLICATION_AUDIT_20261202.md`; published/claimed solved status is not

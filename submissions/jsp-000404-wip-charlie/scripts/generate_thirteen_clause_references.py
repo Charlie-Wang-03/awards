@@ -37,11 +37,10 @@ def structural(lengths, threshold):
 
 def main():
     payload = json.loads(Path('artifacts/thirteen-projected-certificates-20261202.json').read_text())
-    text = '''import JSP000404Research.ThirteenPhaseClauseReferences
+    preamble = '''import JSP000404Research.ThirteenPhaseClauseReferences
 import JSP000404Research.ThirteenPhaseCounterData
 import JSP000404Research.ThirteenPhaseProjectedCertificates
-import JSP000404Research.ThirteenPhaseEightRefutation
-import JSP000404Research.ThirteenPhaseOtherRefutation
+import JSP000404Research.ThirteenPhaseCASERefutation
 
 /-! Exact semantic interpretation of the retained initial CNFs; generated, kernel checked. -/
 
@@ -55,6 +54,7 @@ set_option Elab.async false
     for name, stem, lengths, threshold, count, budget in (
         ('eight', 'thirteen-eight-reduced-20261202', [8], 18, 78, 6),
         ('other', 'thirteen-ten-twelve-reduced-20261202', [10, 12], 64, 260, 4)):
+        text = preamble.replace('CASE', name.capitalize())
         missing, counter, slots = structural(lengths, threshold)
         cores = {c['clause']: c for c in payload['cases'][stem]}
         references = []
@@ -126,8 +126,12 @@ theorem {name}ModelFormula_eq :
 
 '''
         print(f'{name}: {len(references)} exact references, {leaves} formula-tree leaves for kernel checking')
-    text += 'end JSP000404Research.ThirteenPhase\n'
-    Path('JSP000404Research/ThirteenPhaseCNFModel.lean').write_text(text, encoding='utf-8', newline='\n')
+        text += 'end JSP000404Research.ThirteenPhase\n'
+        Path(f'JSP000404Research/ThirteenPhase{name.capitalize()}CNFModel.lean').write_text(
+            text, encoding='utf-8', newline='\n')
+    Path('JSP000404Research/ThirteenPhaseCNFModel.lean').write_text(
+        'import JSP000404Research.ThirteenPhaseEightCNFModel\n'
+        'import JSP000404Research.ThirteenPhaseOtherCNFModel\n', encoding='utf-8', newline='\n')
 
 
 if __name__ == '__main__':

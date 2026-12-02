@@ -1,0 +1,58 @@
+{
+  "scope": "Original two-sided formula for 3<=N<=160; general B(n>=7) and OriginalProblem remain unproved",
+  "lean": "4.34.0",
+  "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+  "sharpness_dependency": "cbfbbef188f5f98eead6045d7c3548de3c1b701a",
+  "lower_target_build_jobs": 3534,
+  "umbrella_incremental_build_jobs": 10234,
+  "axiom_audit": {
+    "modules": 1309,
+    "declarations": 275495,
+    "failures": 0,
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "raw_tsv_sha256": "a40f187825cd01bd1fd88daddf6f6db5658ae0ff3fa85b516cc6843096af29f6"
+  },
+  "logs": {
+    "eight-formula-alignment-build.log": {
+      "sha256_lf": "ba020e0f670f5ad1dc6b24541e1981fc994255c3ab1833c4cc5576224a7b380d",
+      "bytes_lf": 68434
+    },
+    "other-formula-alignment-build.log": {
+      "sha256_lf": "9b595199467e167c43776cc737cfe4ca8b1c98da95fdfed8dbd0c37d00978ec9",
+      "bytes_lf": 67839
+    },
+    "all-projected-certificates-build.log": {
+      "sha256_lf": "0aa889b395154f9bb5339cad7d7db55d4ae7557f5424f9cd4cc40ca26f49e931",
+      "bytes_lf": 59061
+    },
+    "importable-refutations-build.log": {
+      "sha256_lf": "2a0750056777dd25fb6b413f4e4b406a76813dbb2188b547494b5630331f6aac",
+      "bytes_lf": 2787
+    },
+    "original-one-sixty-build.log": {
+      "sha256_lf": "ba7868c51fdffc6d19f21dac5e0bd557935fe9a15a74e0704a9bbf9762fc8446",
+      "bytes_lf": 159807
+    },
+    "umbrella-build.log.gz": {
+      "sha256": "ebc2e73399e0278a79cc26e9be618a69bbafa95317ae81c78e12d0e5c3eaa68d",
+      "bytes": 113562
+    },
+    "axiom-audit-summary.log": {
+      "sha256_lf": "f96fcc2805728afdbb995065b3f20d9256d3ed280b210db3098cd72352431123",
+      "bytes_lf": 1364
+    },
+    "axiom-audit.tsv.gz": {
+      "sha256": "8b201eebba9f3d08cf0e01c79a63a7d21eda4d2d1526e63089a6928eb65db4ae",
+      "bytes": 1518387
+    }
+  },
+  "canceled_runs": [
+    "The initial stdout-captured full audit was canceled; it is not passing evidence. The streamed audit checks the same complete closure and passed."
+  ],
+  "preserved_parent_commit": "5c6025454ccfb9cabc6e7a3339ec7aa8a2ce44c3",
+  "log_hash_convention": "Text logs use SHA256 after CRLF-to-LF normalization; gzip files use exact bytes. Compiler-emitted trailing spaces are preserved."
+}

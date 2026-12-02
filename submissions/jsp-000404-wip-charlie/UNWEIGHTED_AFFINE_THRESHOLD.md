@@ -1,5 +1,10 @@
 # Ordinary points: a certificate using at most three angles
 
+Status update, 2026-12-02: the complete A family and B through n=6 are now
+proved by the separate projection-wire Lean chain. General B(n>=7) remains
+open. The dated discussion below records the earlier affine research status;
+its all-cardinality matrix-certificate selection problem is still unproved.
+
 Research continuation, 2026-11-05. **A and B are open in general.** This
 is a written reduction and a partial result for A, not a Lean proof of the
 cardinality bounds. Write λ = 2π/(2n+1) for A, or λ = π/(n+1) for B.

@@ -95,7 +95,7 @@ set_option maxHeartbeats 0
         text += 'def allCertificates : List Certificate :=\n  '
         text += ' ++\n  '.join(name for _, name in batch_names) + '\n\n'
         text += 'theorem allCertificates_valid : ∀ certificate ∈ allCertificates, certificate.Valid := by\n'
-        text += '  intro certificate hc\n  simp only [allCertificates, List.mem_append] at hc\n'
+        text += '  intro certificate hc\n  simp only [allCertificates, List.mem_append, or_assoc] at hc\n'
         text += '  rcases hc with ' + ' | '.join(f'h{i}' for i in range(len(batch_names))) + '\n'
         text += ''.join(f'  · exact {name}_valid certificate h{i}\n'
                         for i, (_, name) in enumerate(batch_names))

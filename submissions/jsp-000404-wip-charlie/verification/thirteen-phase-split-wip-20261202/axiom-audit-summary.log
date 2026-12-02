@@ -1,0 +1,17 @@
+AXIOM_AUDIT_PASS for the imported research closure only; the original all-N lower theorem is absent
+AUDIT_COUNTS modules=1309 declarations=275495 failures=0
+JSP000404Research.ThirteenPhase.card_le_eighty_of_coherent_rows.{u_1} {V : Type u_1} [Fintype V]
+  (r : V → Fin 13 → Option Bool) (hvalid : ∀ (v : V), JSP000404Research.OddWire.PartialValid (r v))
+  (phase : V → V → Fin 13)
+  (hshared : ∀ (v w : V), v ≠ w → JSP000404Research.ThirteenPhase.Shared (r v) (r w) (phase v w))
+  (hcoherent : JSP000404Research.ThirteenPhase.Coherent r phase) : Fintype.card V ≤ 80
+JSP000404Research.planar_card_le_eighty_of_strict_angles.{u_1} {V : Type u_1} [Fintype V]
+  {p : V → JSP000404Research.Plane} (hp : Function.Injective p)
+  (hcap : ∀ (a b c : V), a ≠ b → a ≠ c → b ≠ c → EuclideanGeometry.angle (p a) (p b) (p c) < 6 * Real.pi / 7) :
+  Fintype.card V ≤ 80
+JSP000404Research.original_lower_three_through_one_sixty {N : ℕ} (hlo : 3 ≤ N) (hhi : N ≤ 160) :
+  JSP000404Research.OriginalLowerBound N
+JSP000404Research.original_problem_three_through_one_sixty {N : ℕ} (hlo : 3 ≤ N) (hhi : N ≤ 160) :
+  JSP000404Research.OriginalLowerBound N ∧ JSP000404Research.OriginalSharpness N
+JSP000404Research.geometric_alpha_eq_three_through_one_sixty {N : ℕ} (hlo : 3 ≤ N) (hhi : N ≤ 160) :
+  JSP404.alpha N = Jsp404.alphaN N

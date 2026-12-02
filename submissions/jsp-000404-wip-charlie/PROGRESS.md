@@ -18,14 +18,25 @@ and both propositional refutations have passed (each uses only `propext`).
 The eight-row probe required an 8 GiB process limit. The split weighted-cover
 facts and the direct thirteen-phase local-time/coherence transport also passed.
 All 52 six-row propagation traces and their arbitrary coherent-family bridge
-have now passed. Fixed-pair projection soundness also passed; 26,087 concrete
-certificates are being kernel-checked in finite batches. Canonical weighted
+have now passed. Fixed-pair projection soundness and all 26,087 concrete
+certificates now passed, including the aggregate theorem. Canonical weighted
 counter semantics and the two input histograms passed as well.
 The specialized counter budgets and generic semantics for every retained
 clause-reference constructor have passed. Exact full formula alignment is
-generated but awaits the remaining batch builds and importable refutations.
-The capacity theorem/full geometry connection remain pending. Original Lean
-coverage therefore remains N<=80, with B(n>=6) unresolved.
+checked in bounded formula-tree pieces, with both full equalities passed. Both
+importable refutations passed as well, each depending only on `propext`.
+The capacity theorem and full geometry connection have now passed: the
+`OriginalOneSixtyCases` target completed all 3,534 jobs with exit zero.
+Original lower-bound coverage is now 3<=N<=160, with B(n>=7) unresolved.
+The combined sharpness/equality result and umbrella integration also passed:
+10,234 incremental Lake jobs, exit zero. The complete imported-closure audit
+checked 1,309 modules and 275,495 declarations, including private declarations,
+with zero failures and only propext, Classical.choice, and Quot.sound allowed.
+The streamed audit log and compressed per-declaration record are preserved in
+the C13 verification bundle. The earlier stdout-captured audit was canceled
+and is not counted as passing evidence.
+`SIDE_GRAPH_COLLAPSE_RESEARCH.md` records a two-SAT sufficient formulation
+after the height-uniform failure. Its all-phase existence assertion remains open.
 `SENDOV_PUBLICATION_AUDIT_20261202.md` records the user's original PDF,
 Sendov's published complete claim, the precise extremal-step gap, and the
 still-open public correction issue. No accepted change of prize status is
@@ -52,9 +63,9 @@ After relocation, a focused `lake env lean JSP000404Research/OriginalEightyCases
 run again passed, with only the three standard axioms printed. Its log is
 `artifacts/original-eighty-relocation-20261128.log`; this is not a full rebuild.
 
-**INCOMPLETE — family A and all original cases through N=80 are kernel-checked.**
-Current status: 2026-11-28, Windows. General family B for n>=6 remains open;
-the first unresolved original cardinality is N=81. No complete original-problem
+**INCOMPLETE — family A and original lower bounds through N=160 are kernel-checked.**
+Current status: 2026-12-02, Windows. General family B for n>=7 remains open;
+the first unresolved original cardinality is N=161. No complete original-problem
 theorem or prize submission. The completed eleven-phase source and evidence are
 preserved at `9abaaf078c60f8622a3a85e61485350e56a3c2dc`, verified on origin.
 The dated continuation sections below retain earlier research status as history.

@@ -1764,3 +1764,6 @@ import JSP000404Research.OriginalFortyCases
 
 -- The weighted eleven-phase cover and coherence certificate complete N<=80.
 import JSP000404Research.OriginalEightyCases
+
+-- Two coherent thirteen-phase row groups complete the original formula through N=160.
+import JSP000404Research.OriginalOneSixtyResult
