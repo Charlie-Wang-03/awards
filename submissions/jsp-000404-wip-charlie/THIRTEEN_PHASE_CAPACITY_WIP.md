@@ -95,9 +95,12 @@ complete inputs; no Lean capacity theorem is claimed yet.
   **synchronous** kernel checking. Prior asynchronous progress counters only
   counted submitted declarations and did not establish completed checks.
 - The eight-occupied isolated probe has 21,514 retained initial clauses and
-  72,486 RUP additions. Its synchronous run is pending; do not infer its
-  success from the ten/twelve probe. Source: `ThirteenEightProbe.lean` in the
-  same bundle; live log: `artifacts/thirteen-eight-synchronous-20261202.log`.
+  72,486 RUP additions. Its synchronous 4 GiB run failed with a kernel memory
+  error after the 40,000-step progress marker. No final theorem was produced.
+  After checking host memory availability, the 8 GiB process-limited rerun
+  **passed**, with exit zero and only `propext` in its axiom audit. Source:
+  `ThirteenEightProbe.lean`; preserved log: `eight-probe.log` in the bundle.
+  These remain propositional refutations, not a completed coherent-row bound.
 - `ThirteenPhaseData.lean` and `ThirteenPhaseMaximal.lean`: focused Lake build
   **passed**, including `catalog_completion` and maximal extension. Printed
   axiom dependencies are only `propext`, `Classical.choice`, `Quot.sound`.
@@ -116,10 +119,39 @@ catalog/cover and core searches. The fully normalized source generator and
 all necessary finite input data must be retained before a reproducible final
 Lean checkpoint can be claimed.
 
-Remaining semantic obligations: kernel-check the eight-row refutation;
-formalize all row exclusions (including the six-row propagation trace);
+Remaining semantic obligations: formalize all row exclusions
+(including the six-row propagation trace);
 verify cover/counter semantics and the reduced initial-clause maps;
 transport the coherent-row bound to the original planar configurations.
+
+`PhaseDomainPropagation.lean` now proves preservation of every global solution
+under an unsupported triangle-phase deletion, preservation under a valid list
+of deletions, and contradiction from a final empty triangle relation. It has
+passed with only the standard three axioms. The generated
+`ThirteenPhasePropagation.lean` instantiates this invariant on the 52 preserved
+six-row traces; its finite certificate check is pending. This uses the
+phase-independent `ElevenPhase.OrderedPhases` relation only, not the eleven-
+period geometric transport theorem. The C13 geometric bridge remains separate.
+
+`ThirteenPhaseCover.lean` has passed: the group weights are 78 and 260,
+each row's support weight is four, each support belongs to its designated
+group, and disjoint supports give the exact missing-weight identity.
+`ThirteenPhaseOrder/Rows/Coherence/Schedule.lean` have also passed, constructing
+coherent thirteen-phase rows directly from the corresponding local integer
+time bounds, preserving every incident event. This construction assumes no
+capacity theorem. The logs are `cover-build.log` and `schedule-build.log` in
+the bundle. The original N<=80 chain remains the current completed endpoint.
+`ThirteenPhaseCounting.lean` derives the missing-weight budgets 6 and 4 from
+the actual weighted cover, with group sizes at least 18 and 64 respectively.
+`ThirteenPhaseCatalog.lean` connects shared opposite row entries to mask
+separation and proves disjointness of their covers. Both passed; see
+`counting-build.log` and `catalog-bridge-build.log`.
+
+The direct six-row finite check and a phase-first equivalent implementation
+are still running. A further bounded-domain implementation replaces a search
+over the full phase cube by three bounded Finset quantifiers; its equivalence
+has now passed Lean, while the concrete certificates remain pending. None of these pending runs
+has been counted as a passed core obstruction theorem.
 
 The larger all-four-core master timed out after 240 seconds and was not
 restarted unchanged. Splitting by occupied length plus the stronger six-row

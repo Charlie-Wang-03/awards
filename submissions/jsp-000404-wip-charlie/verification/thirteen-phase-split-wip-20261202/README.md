@@ -20,10 +20,12 @@ are not required for replay. Its finite scope is documented in
 `../../THIRTEEN_PHASE_CAPACITY_WIP.md`.
 
 The capacity is 17 eight-occupied rows plus 63 ten/twelve-occupied rows.
-The ten/twelve-row refutation passed kernel reconstruction; see
-`ten-twelve-probe.log` (exit zero, only `propext`). The eight-row probe and
-the semantic connection to the original problem are pending. The Lean
-catalog has also passed; see `catalog-build.log`.
+Both refutations passed kernel reconstruction; see `ten-twelve-probe.log`
+and `eight-probe.log` (exit zero, only `propext` in each). The eight-row
+probe used `-M 8192`; its earlier 4 GiB run failed. The semantic connection
+to the original problem remains pending. The catalog, weighted cover,
+generic propagation invariant and local-time/coherence transport also passed;
+see the corresponding preserved build logs.
 This bundle is not evidence of a complete JSP-000404 proof.
 
 ## Isolated Lean probes
@@ -37,7 +39,8 @@ python -B scripts/reduce_initial_lrat.py artifacts/thirteen-lengths-10-12-64-202
 ```
 
 Build `JSP000404Research.CheckedLRAT` with the pinned Lake, then use its
-`lake env lean -M 4096` on each `Thirteen*Probe.lean` in this directory,
+`lake env lean -M 8192` on the eight-row probe, or `-M 4096` on the ten/twelve
+probe, in this directory,
 with the submission directory as the working directory. These prove only
 unsatisfiability of literal finite CNFs. Connecting them to coherent rows
 requires the separately proved geometric/finite semantics; it is not

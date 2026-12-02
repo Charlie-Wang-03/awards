@@ -5,10 +5,10 @@ checked finite C13 split refutations giving row-group bounds 17 and 63.
 The full CNF premises and RUP certificates passed the standard-library
 checker; compressed inputs are retained in
 `verification/thirteen-phase-split-wip-20261202/`. Lean catalog completeness
-and the ten/twelve-row propositional refutation have passed (the latter uses
-only `propext`). Earlier 4 GiB failures were overcome by synchronous checking
-and abbreviated formula subtrees. The eight-row probe is pending, as are
-the capacity theorem/geometry connection. Original Lean
+and both propositional refutations have passed (each uses only `propext`).
+The eight-row probe required an 8 GiB process limit. The split weighted-cover
+facts and the direct thirteen-phase local-time/coherence transport also passed.
+The capacity theorem/full geometry connection remain pending. Original Lean
 coverage therefore remains N<=80, with B(n>=6) unresolved.
 `SENDOV_PUBLICATION_AUDIT_20261202.md` records the user's original PDF,
 Sendov's published complete claim, the precise extremal-step gap, and the
