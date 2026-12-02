@@ -119,3 +119,21 @@ the exact integer contraction on every phase before this run. Neither an
 obstruction nor an UNSAT proof was obtained. See local
 `artifacts/side-graph-cegis-13-11-20261202.json`; do not count this timeout as
 evidence of universal selection.
+
+An exact component-quotient audit subsequently checked 94 retained clocks
+(91 normalized original samples, the nineteen-wire height obstruction, the
+39-wire unique-core clock, and the sharp eighty-wire clock). Contracting each
+bipartite side component to one flip variable preserves the formula exactly;
+each idle vertex is its component variable XOR its fixed bipartition parity.
+Across 2,344 phase/side choices, 314 formulas are unsatisfiable. Of these, 261
+already have opposite unit requirements on one component, but 53 require
+cross-component constraints. In three cases, even the quotient's binary-only
+subformula is unsatisfiable. Thus component contraction does not reduce all
+failures to single-component conflicts or anchored unit propagation.
+
+This is an exploratory integer audit, not a universal structural theorem or
+a new independently preserved countercertificate. The script and full retained
+examples are `artifacts/audit_side_components_20261202.py` and
+`artifacts/side-components-audit-20261202.json`. The quotient's satisfiability
+was compared with the original formula on every choice. This calculation
+does not decide global phase selection.

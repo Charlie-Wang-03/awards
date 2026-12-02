@@ -1,5 +1,13 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 selection shortcut excluded: capacity matching deficiency has a
+positive local plateau even under arbitrary single-coordinate core exchanges.
+The exact 39-wire certificate in `verification/capacity-core-plateau-20261202/`
+contains 15 deficit-three cores and 37 boundary cores of deficit at least four,
+along with ten feasible cores. The independent checker verifies primal/dual
+matching certificates for all 77 cores. A nonincreasing exchange argument is
+therefore unavailable; the global selection node remains open, outside Lean.
+
 2026-12-02 exclusion: neither a common crossing-event anchor nor pairwise
 intersection of odd-optimum critical cycles can be assumed. The actual
 twenty-point order in `verification/critical-cycle-separation-20261202/` has

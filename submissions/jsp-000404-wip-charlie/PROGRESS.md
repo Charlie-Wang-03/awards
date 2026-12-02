@@ -1,5 +1,14 @@
 # JSP-000404 progress
 
+2026-12-02 capacity-selection exclusion: the preserved 39-wire clock has a
+15-core plateau of exact matching deficiency three. Every one-coordinate exit
+has deficiency at least four, although ten feasible cores exist elsewhere.
+The independent `scripts/check_capacity_core_plateau.py` passes all 77 optimum
+certificates and the complete plateau boundary. Thus monotone local matching
+descent, including equal-cost moves, cannot supply general core selection.
+See `verification/capacity-core-plateau-20261202/`. The original Lean bounds
+are unchanged; no new universal lemma has been proved in this audit.
+
 2026-12-02 critical-graph audit: two disjoint tight cycles at exact optimum 9/2
 were independently certified for the actual twenty-point affine example.
 This refutes an attempted common-event structural shortcut, including under

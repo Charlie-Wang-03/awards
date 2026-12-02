@@ -234,3 +234,21 @@ about all clocks follows. The reproducible local search and output are
 `artifacts/search_critical_core_exchange_20261202.py` and
 `artifacts/critical-core-exchange-20261202.json`; historical discovery dependencies
 are local artifacts. Repeating that unchanged search is not a proof strategy.
+
+## Selection cannot use monotone single-coordinate matching descent
+
+A further exact exclusion is preserved in
+`verification/capacity-core-plateau-20261202/`. For the 39-wire period-eleven
+clock, define the deficiency of a core as 39 minus the maximum capacity-five
+matching size. A connected plateau of fifteen cores has deficiency three.
+Its complete boundary under replacement of any one core coordinate has
+thirty-seven cores, all with deficiency at least four. Ten zero-deficiency
+cores exist elsewhere. Hence even allowing equal-deficiency moves cannot
+make a nonincreasing single-coordinate search a universal selection proof.
+
+`scripts/check_capacity_core_plateau.py` independently certifies the matching
+optimum at all 77 cores using a partial assignment and a matching Hall bound.
+It also checks the entire plateau boundary. No matching solver is in this
+checker's trust base. This excludes a local descent argument only; selecting
+a core globally, changing multiple coordinates, or first retiming remain open.
+The result is outside the Lean chain and does not change original coverage.

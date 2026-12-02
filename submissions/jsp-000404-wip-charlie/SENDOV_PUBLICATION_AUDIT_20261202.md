@@ -132,3 +132,11 @@ argument uses sector-code injectivity, a ghost code at an absent direction,
 and the fewer-than-2n supporting vertices to exclude cardinality `2^n-1`
 under a strict cap. It does not supply the missing `5*2^(n-2)+1` threshold.
 No code or new dependency from that repository has been imported here.
+
+A further primary-source check read Peter J. Dukes, *The deviation from right
+angles in k-subsets of points in the plane*, arXiv:2605.01281v1,
+https://arxiv.org/html/2605.01281v1 . Section 3 uses angular-bin chain labels
+for an asymptotic logarithmic bound and a Szekeres construction for the other
+direction. It discusses Sendov's intermediate-cardinality work but supplies
+no proof of the missing exact family-B threshold. This related 2026 paper is
+therefore not a replacement complete solution.
