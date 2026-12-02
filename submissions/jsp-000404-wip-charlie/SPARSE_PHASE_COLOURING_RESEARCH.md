@@ -122,6 +122,94 @@ into this clock does not destroy its last core. The local record is
 `artifacts/unique-core-39-extension-audit-20261202.json`. This finite extension
 statement is not a universal insertion or core-preservation lemma.
 
+The subsequent one-delete/one-insert audit exhausted all 39 deleted wires and
+all 39 reinsertion slots. It generated all DP vectors in every case, yielding
+7,664 distinct clocks including the original. Every one preserves the old core
+`(1,2,3,4,5)`; no colouring node limit or incomplete enumeration occurred. The
+run took 111.468 seconds. Its local script and record are
+`artifacts/exhaust_unique_core_neighbours_20261202.py` and
+`artifacts/unique-core-neighbour-audit-20261202.json`. This excludes a single
+exchange as a way to destroy this particular core, not multiple exchanges or
+the global selection statement.
+
+A different 240-second search deleted two to five wires and regrew them by
+sampling exact insertion-DP paths. It tested 2,517 distinct thirty-nine-wire
+clocks in 2,620 rounds, with 100 partial regrowths unable to finish. None
+destroyed the old core. Path sampling was checked against the separate DP
+counts; the run is retained in
+`artifacts/sparse-core-multiwire-39-11-20261202.json`. This is another bounded
+negative search result, not a connectivity or core-preservation theorem.
+
+## A still weaker capacity allocation target
+
+The core graph need not be coloured at all to obtain the cardinality bound.
+For each wire, retain **every** compatible binary endpoint word on the
+complementary adjacent pairs. These words form a nonempty subcube. If each
+wire can be assigned one allowed word with at most five wires per word, then
+counting immediately gives the same bound `5 * 2^((q-5)/2)`. The colour within
+each bucket is just a distinct local index, with no requirement of consistency
+between different buckets. Thus a proper colouring of G_C implies such an
+allocation, but the allocation can exist when G_C contains a six-clique.
+
+For a fixed core, ordinary capacity-five bipartite matching decides allocation.
+A failed augmenting path gives a directly checkable Hall obstruction: a set S
+of wires whose union U of allowed words satisfies `|S| > 5*|U|`. Successful
+assignments and unsuccessful Hall witnesses were checked in an exploratory
+standard-library implementation:
+`artifacts/audit_core_capacity_matching_20261202.py`, with results in
+`artifacts/core-capacity-matching-20261202.json`.
+
+The numbers of feasible cores are respectively 6/7 on the fixed-MIS nine-wire
+witness, 11/27 on the eighteen-wire five-window witness, 4/27 on the nineteen-wire
+height witness, **10/77** on the thirty-nine-wire unique-colouring-core witness,
+4/77 on the sharp forty-wire clock, and 15/182 on the sharp eighty-wire clock.
+This is a genuine weakening of global core-graph colouring. The assertion that
+**every** core permits allocation is already false on the nine-wire witness:
+core `(0,3,4,5,6)` forces wires 0 through 5 to the same sole allowed word.
+No universal existence result follows from these finite tests. General B is
+unchanged, and no allocation-selection assumption has entered Lean.
+
+The proposed simplification to Hall checks on **cube faces alone is false**.
+An exact eighteen-wire q=9 example at core `(1,2,3,6,7)` has sixteen wires
+confined to the three words `{1,2,3}`, violating capacity fifteen, while all
+nine cube-face inequalities hold. The singleton loads are `(2,5,5,4)` and the
+four edge loads are `(7,7,10,10)`; the full cube load is eighteen. Thus even
+absence of every overloaded face does not imply a matching. The discovery
+search found it after 1,895 distinct clocks; it still has seventeen feasible
+cores and does not refute existential selection. The independent checker
+`scripts/check_sparse_capacity_allocation.py` verifies this Hall obstruction,
+every face inequality, and a positive assignment on the thirty-nine-wire
+clock whose chosen core nevertheless has a six-clique. Certificates and
+precise scope are in `verification/sparse-capacity-allocation-20261202/`.
+
+## A possible maximality formulation, still unproved
+
+The earlier maximality route for **consecutive** windows is refuted in
+`SINGLE_WIRE_INSERTION_RESEARCH.md`. The sparse-core formulation is different.
+The old nonextendible nineteen-wire q=9 witness still admits two sparse cores,
+so it does not refute the following proposed sufficient statement:
+
+> If no odd-gap five-phase core has a five-colourable crossing graph, the
+> fixed clock admits one more wire without changing old pair times or q.
+
+If this extension statement were proved, it would prove global sparse-core
+selection. To see this, first obtain the elementary finite ceiling
+`N <= 2^((q+1)/2)`: partition q-1 coordinates into adjacent pairs and leave one
+singleton. Choose a compatible endpoint bit on each pair as above, and use
+the prescribed sign on the singleton. Opposite signs at every pair crossing
+make the resulting binary codes injective. Second, failure of every core is
+preserved by inserting a wire, since every old core graph remains an induced
+subgraph of the corresponding enlarged core graph. Repeatedly applying the
+proposed extension statement would eventually violate the finite ceiling.
+Equivalently, it would suffice to prove that every inclusion-maximal coherent
+clock has one suitable sparse core.
+
+The exact insertion DP supplies a complete finite reachability criterion, but
+no argument yet converts its obstruction into a five-colourable sparse core.
+In particular, the local interval property of individual DP transitions does
+not justify treating whole reachable sets as intervals. This is a new target
+for a structural proof, not an established insertion theorem or a Lean premise.
+
 ## Related critical-clock experiment
 
 The nineteen-wire height obstruction has optimum doubled period nine. Its

@@ -1,5 +1,14 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 weaker candidate: select an odd-gap five-core admitting a capacity-five
+assignment of wires to compatible complementary binary words. Counting would
+give the same exact family-B bound. Such an assignment can exist even when the
+core graph contains a six-clique; it is weaker than proper five-colouring.
+The node asserting universal selection is still open. The proposed shortcut
+checking Hall expansion only on cube faces is refuted by the exact eighteen-wire
+witness in `verification/sparse-capacity-allocation-20261202/`, independently
+checked without a solver. These research results are outside the Lean chain.
+
 2026-12-02 candidate: sparse odd-gap five-phase graph colouring plus binary
 choices on adjacent complementary pairs implies the exact family-B capacity
 by a written injective-code proof. `SPARSE_PHASE_COLOURING_RESEARCH.md` records

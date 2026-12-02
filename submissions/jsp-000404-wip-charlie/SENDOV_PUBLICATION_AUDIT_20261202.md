@@ -78,3 +78,31 @@ quantity and the proposed value statement, but its final declaration uses
 `theorem_wanted`. Its historical solved-status comment cites Sendov; it is
 not an implemented Lean proof of that statement. No source from this package
 was imported, copied, or kernel-verified here.
+
+## Further early-publication leads, not inspected proofs
+
+The author's institutional bibliography
+https://www.math.bas.bg/serdica/bibl.pdf also lists item 235:
+*Plane configurations of points with minimal biggest angle*, Mathematica plus
+(1993), no. 2, pp. 8--13, in Bulgarian. The publisher's indexed archive at
+https://matematika-plus.eu/archive/ lists 1994 onward; the 1993 article has not
+been obtained. The primary CV
+https://hasumi-bg.org/CV/EN%20CV/bsendov_en/Acad_Sendov_CV_Eng_1.pdf confirms this
+additional publication. It is an unread lead, not evidence of a repaired proof.
+
+The digitization paper *Digitization of Old Mathematical Periodicals Published
+by the Institute of Mathematics and Informatics, Bulgarian Academy of Sciences*
+(2012), https://paws.kettering.edu/~pstanche/222-227--28-DiPP2012-Grigorova-et-al.pdf,
+discusses the Physical-Mathematical Journal (1958--1993) and the institutional
+repository. The earlier KT-DigiCult-Bg paper's table of 10,932 pages describes
+the scale of the material to digitize; it must not be read as proof that all
+those pages are now available online. The current public repository is
+https://buldml.math.bas.bg/ . Its indexed periodical categories do not expose
+the sought journal, and the current search did not recover the 1993 article.
+The old port-8080 entry did not yield readable content through the web tool.
+None of these access results establishes that the article is unavailable
+elsewhere. No new early proof has been read or validated in this continuation.
+
+Local public-site access diagnostics are kept under `artifacts/buldml-*` and
+are excluded from commits. The API attempts using `content` returned the
+unfiltered 8,259-record catalog, so they are **not** negative search evidence.

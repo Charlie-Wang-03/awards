@@ -1,5 +1,16 @@
 # JSP-000404 progress
 
+2026-12-02 further reduction: sparse-core capacity-five assignment is strictly
+weaker than graph five-colouring. A preserved thirty-nine-wire example has a
+valid assignment at a core containing a six-clique. However, checking Hall
+expansion only on cube faces is false: an eighteen-wire coherent clock has
+sixteen rows confined to three words while all nine face inequalities hold.
+The independent `scripts/check_sparse_capacity_allocation.py` passes both
+certificates in `verification/sparse-capacity-allocation-20261202/`. Universal
+selection of an allocatable core remains open; original Lean coverage below
+is unchanged. Earlier Sendov sources remain unread; the publication audit now
+records the additional 1993 Mathematica plus and digital-library leads.
+
 2026-12-02 additional research: `SPARSE_PHASE_COLOURING_RESEARCH.md` gives a
 written direct capacity implication from a five-colourable odd-gap five-phase
 crossing graph plus complementary binary coordinates. This is weaker than
