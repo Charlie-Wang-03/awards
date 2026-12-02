@@ -1,5 +1,12 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 exclusion: neither a common crossing-event anchor nor pairwise
+intersection of odd-optimum critical cycles can be assumed. The actual
+twenty-point order in `verification/critical-cycle-separation-20261202/` has
+two disjoint tight cycles at the exact optimum 9/2. Its independent checker
+uses exact rational slopes and integer difference constraints. This does not
+settle the distinct critical-component uniqueness question or general B.
+
 2026-12-02 weaker candidate: select an odd-gap five-core admitting a capacity-five
 assignment of wires to compatible complementary binary words. Counting would
 give the same exact family-B bound. Such an assignment can exist even when the

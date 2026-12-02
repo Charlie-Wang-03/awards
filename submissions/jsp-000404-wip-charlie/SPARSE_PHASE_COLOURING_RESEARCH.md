@@ -184,6 +184,13 @@ precise scope are in `verification/sparse-capacity-allocation-20261202/`.
 
 ## A possible maximality formulation, still unproved
 
+A subsequent exact-DP exchange search at N=40, q=11 used the number of feasible
+capacity cores, rather than graph colourability, as its objective. It tested
+1,713 distinct clocks in 1,914 steps over 180 seconds and retained at least
+four feasible cores. The seed was 20261208 and the output is
+`artifacts/capacity-core-exchange-20261202.json`. This is bounded evidence only;
+it does not prove a minimum of four or universal existence.
+
 The earlier maximality route for **consecutive** windows is refuted in
 `SINGLE_WIRE_INSERTION_RESEARCH.md`. The sparse-core formulation is different.
 The old nonextendible nineteen-wire q=9 witness still admits two sparse cores,

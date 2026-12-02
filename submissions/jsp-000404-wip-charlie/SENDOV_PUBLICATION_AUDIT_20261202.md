@@ -106,3 +106,29 @@ elsewhere. No new early proof has been read or validated in this continuation.
 Local public-site access diagnostics are kept under `artifacts/buldml-*` and
 are excluded from commits. The API attempts using `content` returned the
 unfiltered 8,259-record catalog, so they are **not** negative search evidence.
+
+## Later same-day status check: MathWorld and the primary registration
+
+The current https://mathworld.wolfram.com/MinimaxAngle.html now explicitly
+describes the general interval formula as unresolved after the counterexamples
+to the intermediate estimate. This is a newly observed public status statement,
+not an independent proof audit by this project and not an update to the prize
+catalog. It cites the primary registration
+https://data.palomar-registry.org/entries/PALOMAR-2026-11-30-000038-v1.json .
+
+The registration was fetched directly. Its status is `registered`, its review
+outcome is `neutral`, and its abstract explicitly leaves the general lower
+thresholds open. It fixes Yoo's source commit
+`6337ae271a3150a90953e281a066e7e88f03abed`, Lean `v4.35.0-rc2`, and mathlib
+`065356127b1dc0016f66b7283ce0ce2c4055aa55`. The registered theorem list comprises
+the two dyadic endpoints, the upper construction, the n=3 interval case, and
+counterexamples to the intermediate counting claim. It must not be described
+as registration of a complete general solution. Its mechanical verification
+record is external evidence; we have not rebuilt this project locally.
+
+The pinned source files `Erdos504Sendov/DyadicLower.lean`, `Endpoint.lean`, and
+`EmptySector.lean` were also read through the GitHub connector. The endpoint
+argument uses sector-code injectivity, a ghost code at an absent direction,
+and the fewer-than-2n supporting vertices to exclude cardinality `2^n-1`
+under a strict cap. It does not supply the missing `5*2^(n-2)+1` threshold.
+No code or new dependency from that repository has been imported here.

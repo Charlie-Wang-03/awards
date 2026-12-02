@@ -1,5 +1,15 @@
 # Half-grid signs and maximal independent sets
 
+2026-12-02 structural exclusion: odd-optimum critical cycles need not intersect,
+even for an actual planar point order. The preserved twenty-point affine example
+has exact optimum 9/2 and two vertex-disjoint tight simple cycles, of lengths
+9 and 37, each with wrap sum 2 and unit-delay sum 9. The independent rational
+checker is `scripts/check_critical_cycle_separation.py`; its data and scope are
+in `verification/critical-cycle-separation-20261202/`. In particular there need
+not be a common crossing event on all critical cycles. The cycles do lie in one
+tight SCC, so this does not decide the separate uniqueness-of-critical-component
+conjecture. None of these finite exclusions changes the original Lean bounds.
+
 2026-11-28 clarification: the stronger requirement that both positive and
 negative supports remain independent on the **final** residual odd cycle is
 false even for the greatest feasible potential below the all-zero upper bound.

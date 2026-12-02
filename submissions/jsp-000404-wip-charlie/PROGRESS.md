@@ -1,5 +1,13 @@
 # JSP-000404 progress
 
+2026-12-02 critical-graph audit: two disjoint tight cycles at exact optimum 9/2
+were independently certified for the actual twenty-point affine example.
+This refutes an attempted common-event structural shortcut, including under
+planar realizability. See `verification/critical-cycle-separation-20261202/`.
+The publication-status audit now also records MathWorld's unresolved-status
+wording and the directly fetched Palomar registration of Yoo's partial results;
+neither provides a complete general lower-bound proof.
+
 2026-12-02 further reduction: sparse-core capacity-five assignment is strictly
 weaker than graph five-colouring. A preserved thirty-nine-wire example has a
 valid assignment at a core containing a six-clique. However, checking Hall
