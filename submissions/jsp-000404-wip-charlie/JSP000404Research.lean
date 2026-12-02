@@ -1767,3 +1767,6 @@ import JSP000404Research.OriginalEightyCases
 
 -- Two coherent thirteen-phase row groups complete the original formula through N=160.
 import JSP000404Research.OriginalOneSixtyResult
+
+-- The fifteen-phase weighted cover proves 169<=N<=256; the gap 161..168 remains open.
+import JSP000404Research.OriginalFifteenPartialResult

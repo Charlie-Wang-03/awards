@@ -1,5 +1,18 @@
 # JSP-000404 progress
 
+2026-12-02 fifteen-phase positive bound (focused Lean build passed): an
+independently checked rational cover of all 1,366 maximal C15 rows has total
+weight 677/4. Its disjoint occupied-length groups give the integer bound
+3+63+87+15=168. The original-plane consequence is now the full extremal
+formula for 169<=N<=256, leaving 161..168 unresolved. The 3,303-job focused
+build passed, and both top-level original theorems report only the standard
+three axioms. The imported research closure audit passed: 70 modules, 1,264
+declarations, zero failures, including private declarations and transitive
+dependencies. See
+`verification/fifteen-phase-cover-20261202/` and the new
+`OriginalFifteenPartialResult.lean`. The discovery LP is
+not a proof dependency; a standard-library exact rational checker passes.
+
 2026-12-02 capacity-selection exclusion: the preserved 39-wire clock has a
 15-core plateau of exact matching deficiency three. Every one-coordinate exit
 has deficiency at least four, although ten feasible cores exist elsewhere.

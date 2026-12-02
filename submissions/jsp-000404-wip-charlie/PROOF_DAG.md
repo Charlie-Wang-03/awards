@@ -1,5 +1,19 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 C15 chain, all modules and original top-level theorems built:
+`FifteenPhaseData` -> `FifteenPhaseMaximal` + `FifteenPhaseSupportData` +
+`FifteenPhaseSparseCover` ->
+`FifteenPhaseCatalog` -> `FifteenPhaseCapacity`, together with
+`FifteenPhaseRows` -> `FifteenPhaseScheduleCapacity` ->
+`OrderedFifteenPhase` -> `PlanarFifteenPhaseThreshold` ->
+`OriginalFifteenPartialResult`. Kernel checking and independent arithmetic give the
+separated-row bound 168, without a triple-coherence assumption. The intended
+and now proved original interval is 169..256, not a replacement for the missing B(7) bound
+160. All universal geometric premises are discharged through the existing
+projection and half-grid retiming chain. Both top-level theorems report only
+`propext`, `Classical.choice`, and `Quot.sound`. The imported-declaration audit
+passed with 70 research/dependency modules, 1,264 declarations, zero failures.
+
 2026-12-02 selection shortcut excluded: capacity matching deficiency has a
 positive local plateau even under arbitrary single-coordinate core exchanges.
 The exact 39-wire certificate in `verification/capacity-core-plateau-20261202/`
