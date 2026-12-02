@@ -7,6 +7,15 @@ fail. Arbitrary idle-vertex colourings with the middle active colours fixed
 still succeed at phases 3, 4, 7, and 8. The four-level reduction below remains
 a correct description of a restricted family, but no longer a viable universal
 selection theorem. Earlier successful finite samples did not justify it.
+The independent checker subsequently tested all sixteen assignments to the
+four heights, including unbalanced ones: all 144 phase/assignment choices
+fail. Thus this witness excludes every height-uniform rule with the prescribed
+active colours, not just the original six balanced choices.
+The subsequent 240-second directed exchange search tested 8,993 distinct
+nineteen-wire clocks for arbitrary idle colours with middle movements fixed;
+it found no all-phase obstruction (best retained clock had four successful
+phases). This is bounded empirical evidence only. The smaller uniform-height
+counterexample already invalidates the earlier universal six-rule route.
 
 2026-11-28. Written reduction; selection remains unproved. No new Lean theorem.
 

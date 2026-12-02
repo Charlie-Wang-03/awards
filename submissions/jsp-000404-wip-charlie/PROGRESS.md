@@ -6,6 +6,8 @@ colouring conjecture. All 54 prescribed rules fail; independent checking also
 verifies arbitrary idle colourings at four phases with active middle colours
 fixed. See `verification/idle-height-obstruction-20261202/`. This excludes the
 height-uniform restriction, not unrestricted collapse or the original problem.
+The stronger independent check excludes all sixteen height assignments at
+each phase (144 failures), including unbalanced assignments.
 
 2026-12-02 continuation: `THIRTEEN_PHASE_CAPACITY_WIP.md` records independently
 checked finite C13 split refutations giving row-group bounds 17 and 63.

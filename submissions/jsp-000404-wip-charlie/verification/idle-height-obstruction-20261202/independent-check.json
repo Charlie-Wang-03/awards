@@ -1,9 +1,10 @@
 {
-  "scope": "Finite six-height selection counterexample; not an original planar counterexample",
+  "scope": "Finite uniform-height selection counterexample; not an original planar counterexample",
   "vertices": 19,
   "period": 9,
   "triangles_checked": 969,
   "failed_prescribed_rules": 54,
+  "failed_all_uniform_rules": 144,
   "verified_free_colour_phases": [
     3,
     4,
@@ -16,6 +17,7 @@
     7,
     8
   ],
+  "verified_uniform_height_phases": [],
   "phases": [
     {
       "phase": 0,
@@ -111,7 +113,138 @@
         }
       ],
       "free_colouring": null,
-      "middle_fixed_colouring": null
+      "middle_fixed_colouring": null,
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            0,
+            4,
+            6
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            9,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            9,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            0,
+            4,
+            6
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            4
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 1,
@@ -207,7 +340,138 @@
         }
       ],
       "free_colouring": null,
-      "middle_fixed_colouring": null
+      "middle_fixed_colouring": null,
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            18
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            18
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            12,
+            13,
+            16
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            18
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            18
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            12,
+            13,
+            16
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            18
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            18
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            12,
+            13,
+            16
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            18
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            18
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            12,
+            13,
+            16
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 2,
@@ -303,7 +567,138 @@
         }
       ],
       "free_colouring": null,
-      "middle_fixed_colouring": null
+      "middle_fixed_colouring": null,
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            18
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            13
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            5
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            16
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            5
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            13
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            18
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            0,
+            12,
+            13
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            13
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            0,
+            4,
+            5
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 3,
@@ -439,7 +834,138 @@
         1,
         0,
         1
-      ]
+      ],
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            8,
+            10,
+            13
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            8,
+            10,
+            13
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            8,
+            10,
+            13
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            8,
+            10,
+            13
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            9,
+            10,
+            12
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 4,
@@ -575,7 +1101,138 @@
         1,
         0,
         1
-      ]
+      ],
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            2,
+            13,
+            18
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            3,
+            13,
+            16
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            4,
+            5,
+            10
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            3,
+            13,
+            16
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 5,
@@ -671,7 +1328,138 @@
         }
       ],
       "free_colouring": null,
-      "middle_fixed_colouring": null
+      "middle_fixed_colouring": null,
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            8
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            1,
+            8,
+            10
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            0,
+            8,
+            10
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            10
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            10
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            10
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            8
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            8
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            10
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            0,
+            8,
+            10
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            1,
+            8,
+            10
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            0,
+            1,
+            8
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 6,
@@ -767,7 +1555,138 @@
         }
       ],
       "free_colouring": null,
-      "middle_fixed_colouring": null
+      "middle_fixed_colouring": null,
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            2,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            17
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            12
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            2,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            17
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            12
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            2,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            17
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            12
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            2,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            17
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            12
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            12,
+            14,
+            15
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 7,
@@ -903,7 +1822,138 @@
         0,
         1,
         1
-      ]
+      ],
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            9
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            0,
+            6,
+            9
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            2,
+            10,
+            11
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            8
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            10
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            0,
+            6,
+            10
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            0,
+            8,
+            9
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            8
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            9
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            0,
+            6,
+            9
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            8
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            4,
+            6,
+            12
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            2,
+            8,
+            9
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            0,
+            8,
+            9
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            0,
+            2,
+            8
+          ]
+        }
+      ],
+      "uniform_successes": []
     },
     {
       "phase": 8,
@@ -1039,7 +2089,138 @@
         0,
         1,
         1
-      ]
+      ],
+      "all_uniform_failures": [
+        {
+          "height_mask": 0,
+          "bad_monochromatic_triple": [
+            9,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 1,
+          "bad_monochromatic_triple": [
+            9,
+            16,
+            17
+          ]
+        },
+        {
+          "height_mask": 2,
+          "bad_monochromatic_triple": [
+            12,
+            16,
+            18
+          ]
+        },
+        {
+          "height_mask": 3,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 4,
+          "bad_monochromatic_triple": [
+            9,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 5,
+          "bad_monochromatic_triple": [
+            9,
+            16,
+            17
+          ]
+        },
+        {
+          "height_mask": 6,
+          "bad_monochromatic_triple": [
+            12,
+            14,
+            17
+          ]
+        },
+        {
+          "height_mask": 7,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 8,
+          "bad_monochromatic_triple": [
+            9,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 9,
+          "bad_monochromatic_triple": [
+            9,
+            16,
+            17
+          ]
+        },
+        {
+          "height_mask": 10,
+          "bad_monochromatic_triple": [
+            12,
+            16,
+            18
+          ]
+        },
+        {
+          "height_mask": 11,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 12,
+          "bad_monochromatic_triple": [
+            9,
+            13,
+            17
+          ]
+        },
+        {
+          "height_mask": 13,
+          "bad_monochromatic_triple": [
+            9,
+            16,
+            17
+          ]
+        },
+        {
+          "height_mask": 14,
+          "bad_monochromatic_triple": [
+            12,
+            14,
+            17
+          ]
+        },
+        {
+          "height_mask": 15,
+          "bad_monochromatic_triple": [
+            0,
+            13,
+            17
+          ]
+        }
+      ],
+      "uniform_successes": []
     }
   ]
 }

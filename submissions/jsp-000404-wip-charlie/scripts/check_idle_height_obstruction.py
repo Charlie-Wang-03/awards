@@ -1,8 +1,8 @@
-"""Independent integer verification of the all-phase six-height-rule obstruction.
+"""Independent integer verification of the all-phase uniform-height obstruction.
 
 No imports from discovery scripts, solvers, or numerical libraries. Reconstruct
 adjacent swaps, calculate idle heights from actual permutation inversions, and
-check each of the 54 colourings directly against contracted triangle gaps.
+check all 144 height-uniform colourings directly against contracted triangle gaps.
 """
 import json
 from itertools import combinations
@@ -74,6 +74,15 @@ def check(record):
             failing=[tri for tri in bad if len({colours[v] for v in tri})==1]
             assert failing, f'Six-height rule succeeds at phase {cut}, levels {ones}'
             failures.append({'one_levels':list(ones),'bad_monochromatic_triple':list(failing[0])})
+        uniform_failures=[]; uniform_successes=[]
+        for mask in range(16):
+            colours={**active,**{v:(mask>>(h-1))&1 for v,h in height.items()}}
+            failing=[tri for tri in bad if len({colours[v] for v in tri})==1]
+            if failing:
+                uniform_failures.append({'height_mask':mask,'bad_monochromatic_triple':list(failing[0])})
+            else:
+                uniform_successes.append({'height_mask':mask,'colours':[colours[v] for v in range(n)]})
+        assert len(uniform_failures)==16 and not uniform_successes
         # A positive free-colouring witness is checked against every bad triangle.
         def find_colour(values):
             while True:
@@ -101,11 +110,14 @@ def check(record):
             assert all(len({fixed_colouring[v] for v in tri})==2 for tri in bad)
         report.append({'phase':cut,'idle_heights':height,'active_colours':active,
                        'six_failures':failures,'free_colouring':colouring,
-                       'middle_fixed_colouring':fixed_colouring})
-    return {'scope':'Finite six-height selection counterexample; not an original planar counterexample',
+                       'middle_fixed_colouring':fixed_colouring,
+                       'all_uniform_failures':uniform_failures,'uniform_successes':uniform_successes})
+    return {'scope':'Finite uniform-height selection counterexample; not an original planar counterexample',
             'vertices':n,'period':q,'triangles_checked':len(triangles),'failed_prescribed_rules':6*q,
+            'failed_all_uniform_rules':16*q,
             'verified_free_colour_phases':[r['phase'] for r in report if r['free_colouring'] is not None],
             'verified_middle_fixed_phases':[r['phase'] for r in report if r['middle_fixed_colouring'] is not None],
+            'verified_uniform_height_phases':[r['phase'] for r in report if r['uniform_successes']],
             'phases':report}
 
 

@@ -21,6 +21,21 @@ terminal permutations from actual adjacent swaps, computes heights from their
 inversions, and checks contracted triangle inequalities directly. It does not
 import the discovery code or its `bad_triples` formula.
 
+The subsequent stronger check also allows any of the sixteen binary assignments
+to the four heights, without requiring exactly two colour-one heights. All 144
+phase/assignment combinations fail too; each has an explicit bad monochromatic
+triangle in `all_uniform_failures`. Thus merely removing the two-versus-two
+restriction does not repair the selection rule on this witness.
+
+For a short illustration, at collapse phase 3 the active vertices 0, 4, 8,
+and 13 have colour zero, while active vertex 12 has colour one. Idle vertices
+1 and 9 have height one, and idle vertex 10 has height two. The bad triples
+(0,1,4) and (8,10,13) force both heights one and two to colour one. The bad
+triple (9,10,12) then becomes monochromatic. Their original pair-time triples
+are (5,2,2), (5,2,2), and (5,3,3); after contraction they are (0,-1,-1),
+(0,-1,-1), and (0,0,0), each violating the required middle separation two.
+Arbitrary idle colours avoid identifying the colours of vertices 1 and 9.
+
 This refutes the universal assertion that some phase always admits one of those
 six canonical height colourings. It does not refute unrestricted collapse:
 explicit valid colourings survive at phases 3, 4, 7, and 8, even when the active
