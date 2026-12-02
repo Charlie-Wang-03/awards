@@ -140,6 +140,17 @@ has purported expectation -4776340/10. Nonnegativity of all squares is therefore
 a genuinely additional necessary condition. Exploratory square-cut iterations
 are not yet an exact capacity certificate and have not entered Lean.
 
+The subsequent Fourier-block search produced a different point that also
+satisfies positive semidefiniteness. It was converted to a rational point and
+an integer-checkable Gram plus diagonally dominant residual certificate.
+`python -B scripts/check_pair_moment_obstruction.py --psd` passes. Consequently
+the specified finite degree-two semidefinite relaxation cannot prove the
+three-hole bound 85. This is not a coherent row family or an original
+counterexample. See `MOMENT_CAPACITY_RESEARCH_20261202.md` and
+`verification/psd-moment-obstruction-20261202/`. Do not continue the unchanged
+square-cut loop; additional shared-phase information or a different structure
+is necessary for that route.
+
 ## Elementary boundary groups: a written general proof
 
 The following two group bounds need only pair separation. They do not require

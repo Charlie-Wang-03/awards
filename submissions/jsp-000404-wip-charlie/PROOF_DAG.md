@@ -1,5 +1,13 @@
 # JSP-000404 original-problem dependency ledger
 
+2026-12-02 exact semidefinite relaxation exclusion: a rational target-86 point
+passes the specified three-hole C15 linear model and positive semidefiniteness.
+The full matrix is certified by a rational Gram matrix plus an exactly checked
+strictly diagonally dominant positive residual. Standard-library replay passes;
+this remains outside Lean and proves no coherent-family existence. The same
+degree-two model cannot close the bound 85 by adding more square cuts alone.
+The original general-B node and first gap N=161 remain open.
+
 2026-12-02 relaxation exclusion only: the exact moment certificate passes
 7,550 symmetry-closed base constraints and their degree-two conditionings at
 target 86, while failing an explicit square-nonnegativity constraint. See

@@ -1,5 +1,14 @@
 # JSP-000404 progress
 
+2026-12-02 stronger exact route exclusion: the same finite three-hole C15
+moment model at N=86 has a rational feasible point whose full 550-by-550 moment
+matrix is positive semidefinite. The independent standard-library replay
+checks all linear constraints and an integer Gram/residual certificate.
+See `verification/psd-moment-obstruction-20261202/` and
+`MOMENT_CAPACITY_RESEARCH_20261202.md`. Thus this specified degree-two model,
+even with all square-nonnegativity constraints, cannot prove 85. It is not an
+original counterexample or a new Lean result; general B remains open.
+
 2026-12-02 exact relaxation obstruction: a denominator-ten moment assignment
 passes the complete symmetry-closed degree-two model for 86 three-hole C15
 rows, but an integer square evaluates to -4776340/10. The standard-library

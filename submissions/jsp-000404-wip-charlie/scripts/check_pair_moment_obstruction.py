@@ -4,6 +4,8 @@ This checks an obstruction to a specified finite relaxation, not an actual
 coherent row family or a counterexample to the original geometry problem.
 """
 import json
+import gzip
+import argparse
 from collections import defaultdict
 from fractions import Fraction
 from itertools import combinations, product
@@ -12,10 +14,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def check():
-    folder = ROOT/'verification/pair-moment-obstruction-20261202'
+def check(psd=False):
+    folder = ROOT/('verification/psd-moment-obstruction-20261202' if psd else
+                   'verification/pair-moment-obstruction-20261202')
     data = json.loads((folder/'moments.json').read_text())
-    square = json.loads((folder/'negative-square.json').read_text())
+    square = None if psd else json.loads((folder/'negative-square.json').read_text())
     q, length, target = data['period'], data['length'], data['target']
     assert (q,length,target,data['complements']) == (15,12,86,True)
     full = (1 << q)-1
@@ -45,7 +48,7 @@ def check():
             tr[i] = index[rotate(p,s),rotate(m,s)]
         transforms.append(tr)
     x, y = {}, {}
-    denominator = 10
+    denominator = data.get('denominator',10)
     def put(table,key,value):
         number = denominator*Fraction(value)
         assert number.denominator == 1 and 0 <= number <= denominator
@@ -107,6 +110,33 @@ def check():
             conditional = sum(pair(i,j) for j in support)
             assert conditional <= bound*x[i]
             assert total-conditional <= bound*(denominator-x[i])
+    if psd:
+        with gzip.open(folder/'gram.json.gz','rt',encoding='utf-8') as f:
+            gram = json.load(f)
+        lower = gram['lower']
+        scale = gram['denominator']
+        assert isinstance(scale,int) and scale > 0 and len(lower) == len(active)
+        assert all(len(row) == i+1 and all(isinstance(v,int) for v in row)
+                   for i,row in enumerate(lower))
+        diagonal,off = [0]*len(active),[0]*len(active)
+        scale_squared = scale*scale
+        for i in range(len(active)):
+            for j in range(i+1):
+                dot = sum(u*v for u,v in zip(lower[i],lower[j]))
+                residual = pair(active[i],active[j])*scale_squared-dot*denominator
+                if i == j:
+                    diagonal[i] = residual
+                else:
+                    off[i] += abs(residual)
+                    off[j] += abs(residual)
+        margin = min(diag-radius for diag,radius in zip(diagonal,off))
+        assert margin > 0
+        print(json.dumps(dict(status='PASS',period=q,target=target,denominator=denominator,
+                              base_constraints=len(constraints),row_orbits=len(representatives),
+                              positive_residual_margin_numerator=margin,
+                              residual_denominator=denominator*scale_squared,
+                              scope='Exact feasible PSD relaxation; not an actual coherent family')))
+        return
     z = square['integer_vector']
     assert len(z) == len(active)+1 and all(isinstance(v,int) for v in z)
     value = denominator*z[0]**2
@@ -125,4 +155,6 @@ def check():
 
 if __name__ == '__main__':
     if not __debug__: raise RuntimeError('Assertions must remain enabled.')
-    check()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--psd',action='store_true')
+    check(parser.parse_args().psd)
