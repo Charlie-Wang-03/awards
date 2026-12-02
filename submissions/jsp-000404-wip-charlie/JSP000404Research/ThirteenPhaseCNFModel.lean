@@ -10,8 +10,13 @@ namespace JSP000404Research.ThirteenPhase
 
 set_option maxRecDepth 262144
 set_option maxHeartbeats 0
+set_option Elab.async false
 
-def eightReferences_0 : List (ClauseReference 52) := [
+def eightInterpret : ClauseReference 52 → Sat.Clause :=
+  interpretReference (by decide : 0 < 78) Projected.certificateBatches
+    eightRows eightCounterSlots eightCounterInput 6
+
+def eightRefs_0_84 : List (ClauseReference 52) := [
   .projected 0 0,
   .projected 0 1,
   .projected 0 2,
@@ -95,7 +100,16 @@ def eightReferences_0 : List (ClauseReference 52) := [
   .projected 0 80,
   .projected 0 81,
   .projected 0 82,
-  .projected 0 83,
+  .projected 0 83]
+
+def eightModel_0_84 : Sat.Fmla := eightRefs_0_84.map eightInterpret
+
+theorem eightMap_0_84 : eightRefs_0_84.map eightInterpret = eightModel_0_84 := rfl
+
+theorem eightEq_0_84 : eightModel_0_84 = ThirteenPhaseSAT.eight_refutation.node_0_84 := by
+  rfl
+
+def eightRefs_84_168 : List (ClauseReference 52) := [
   .projected 0 84,
   .projected 0 85,
   .projected 0 86,
@@ -179,7 +193,30 @@ def eightReferences_0 : List (ClauseReference 52) := [
   .projected 1 36,
   .projected 1 37,
   .projected 1 38,
-  .projected 1 39,
+  .projected 1 39]
+
+def eightModel_84_168 : Sat.Fmla := eightRefs_84_168.map eightInterpret
+
+theorem eightMap_84_168 : eightRefs_84_168.map eightInterpret = eightModel_84_168 := rfl
+
+theorem eightEq_84_168 : eightModel_84_168 = ThirteenPhaseSAT.eight_refutation.node_84_168 := by
+  rfl
+
+def eightRefs_0_168 : List (ClauseReference 52) := eightRefs_0_84 ++ eightRefs_84_168
+
+def eightModel_0_168 : Sat.Fmla := eightModel_0_84 ++ eightModel_84_168
+
+theorem eightMap_0_168 : eightRefs_0_168.map eightInterpret = eightModel_0_168 := by
+  change (eightRefs_0_84 ++ eightRefs_84_168).map eightInterpret = eightModel_0_84 ++ eightModel_84_168
+  rw [List.map_append, eightMap_0_84, eightMap_84_168]
+
+theorem eightEq_0_168 : eightModel_0_168 = ThirteenPhaseSAT.eight_refutation.node_0_168 := by
+  change eightModel_0_84 ++ eightModel_84_168 =
+    ThirteenPhaseSAT.eight_refutation.node_0_84 ++
+      ThirteenPhaseSAT.eight_refutation.node_84_168
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_84 eightEq_84_168
+
+def eightRefs_168_252 : List (ClauseReference 52) := [
   .projected 1 40,
   .projected 1 41,
   .projected 1 42,
@@ -263,13 +300,20 @@ def eightReferences_0 : List (ClauseReference 52) := [
   .projected 1 120,
   .projected 1 121,
   .projected 1 122,
-  .projected 1 123,
+  .projected 1 123]
+
+def eightModel_168_252 : Sat.Fmla := eightRefs_168_252.map eightInterpret
+
+theorem eightMap_168_252 : eightRefs_168_252.map eightInterpret = eightModel_168_252 := rfl
+
+theorem eightEq_168_252 : eightModel_168_252 = ThirteenPhaseSAT.eight_refutation.node_168_252 := by
+  rfl
+
+def eightRefs_252_336 : List (ClauseReference 52) := [
   .projected 1 124,
   .projected 1 125,
   .projected 1 126,
-  .projected 1 127]
-
-def eightReferences_256 : List (ClauseReference 52) := [
+  .projected 1 127,
   .projected 2 0,
   .projected 2 1,
   .projected 2 2,
@@ -349,7 +393,44 @@ def eightReferences_256 : List (ClauseReference 52) := [
   .projected 2 76,
   .projected 2 77,
   .projected 2 78,
-  .projected 2 79,
+  .projected 2 79]
+
+def eightModel_252_336 : Sat.Fmla := eightRefs_252_336.map eightInterpret
+
+theorem eightMap_252_336 : eightRefs_252_336.map eightInterpret = eightModel_252_336 := rfl
+
+theorem eightEq_252_336 : eightModel_252_336 = ThirteenPhaseSAT.eight_refutation.node_252_336 := by
+  rfl
+
+def eightRefs_168_336 : List (ClauseReference 52) := eightRefs_168_252 ++ eightRefs_252_336
+
+def eightModel_168_336 : Sat.Fmla := eightModel_168_252 ++ eightModel_252_336
+
+theorem eightMap_168_336 : eightRefs_168_336.map eightInterpret = eightModel_168_336 := by
+  change (eightRefs_168_252 ++ eightRefs_252_336).map eightInterpret = eightModel_168_252 ++ eightModel_252_336
+  rw [List.map_append, eightMap_168_252, eightMap_252_336]
+
+theorem eightEq_168_336 : eightModel_168_336 = ThirteenPhaseSAT.eight_refutation.node_168_336 := by
+  change eightModel_168_252 ++ eightModel_252_336 =
+    ThirteenPhaseSAT.eight_refutation.node_168_252 ++
+      ThirteenPhaseSAT.eight_refutation.node_252_336
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_168_252 eightEq_252_336
+
+def eightRefs_0_336 : List (ClauseReference 52) := eightRefs_0_168 ++ eightRefs_168_336
+
+def eightModel_0_336 : Sat.Fmla := eightModel_0_168 ++ eightModel_168_336
+
+theorem eightMap_0_336 : eightRefs_0_336.map eightInterpret = eightModel_0_336 := by
+  change (eightRefs_0_168 ++ eightRefs_168_336).map eightInterpret = eightModel_0_168 ++ eightModel_168_336
+  rw [List.map_append, eightMap_0_168, eightMap_168_336]
+
+theorem eightEq_0_336 : eightModel_0_336 = ThirteenPhaseSAT.eight_refutation.node_0_336 := by
+  change eightModel_0_168 ++ eightModel_168_336 =
+    ThirteenPhaseSAT.eight_refutation.node_0_168 ++
+      ThirteenPhaseSAT.eight_refutation.node_168_336
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_168 eightEq_168_336
+
+def eightRefs_336_420 : List (ClauseReference 52) := [
   .projected 2 80,
   .projected 2 81,
   .projected 2 82,
@@ -433,7 +514,16 @@ def eightReferences_256 : List (ClauseReference 52) := [
   .projected 3 32,
   .projected 3 33,
   .projected 3 34,
-  .projected 3 35,
+  .projected 3 35]
+
+def eightModel_336_420 : Sat.Fmla := eightRefs_336_420.map eightInterpret
+
+theorem eightMap_336_420 : eightRefs_336_420.map eightInterpret = eightModel_336_420 := rfl
+
+theorem eightEq_336_420 : eightModel_336_420 = ThirteenPhaseSAT.eight_refutation.node_336_420 := by
+  rfl
+
+def eightRefs_420_504 : List (ClauseReference 52) := [
   .projected 3 36,
   .projected 3 37,
   .projected 3 38,
@@ -517,7 +607,30 @@ def eightReferences_256 : List (ClauseReference 52) := [
   .projected 3 116,
   .projected 3 117,
   .projected 3 118,
-  .projected 3 119,
+  .projected 3 119]
+
+def eightModel_420_504 : Sat.Fmla := eightRefs_420_504.map eightInterpret
+
+theorem eightMap_420_504 : eightRefs_420_504.map eightInterpret = eightModel_420_504 := rfl
+
+theorem eightEq_420_504 : eightModel_420_504 = ThirteenPhaseSAT.eight_refutation.node_420_504 := by
+  rfl
+
+def eightRefs_336_504 : List (ClauseReference 52) := eightRefs_336_420 ++ eightRefs_420_504
+
+def eightModel_336_504 : Sat.Fmla := eightModel_336_420 ++ eightModel_420_504
+
+theorem eightMap_336_504 : eightRefs_336_504.map eightInterpret = eightModel_336_504 := by
+  change (eightRefs_336_420 ++ eightRefs_420_504).map eightInterpret = eightModel_336_420 ++ eightModel_420_504
+  rw [List.map_append, eightMap_336_420, eightMap_420_504]
+
+theorem eightEq_336_504 : eightModel_336_504 = ThirteenPhaseSAT.eight_refutation.node_336_504 := by
+  change eightModel_336_420 ++ eightModel_420_504 =
+    ThirteenPhaseSAT.eight_refutation.node_336_420 ++
+      ThirteenPhaseSAT.eight_refutation.node_420_504
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_336_420 eightEq_420_504
+
+def eightRefs_504_588 : List (ClauseReference 52) := [
   .projected 3 120,
   .projected 3 121,
   .projected 3 122,
@@ -525,9 +638,7 @@ def eightReferences_256 : List (ClauseReference 52) := [
   .projected 3 124,
   .projected 3 125,
   .projected 3 126,
-  .projected 3 127]
-
-def eightReferences_512 : List (ClauseReference 52) := [
+  .projected 3 127,
   .projected 4 0,
   .projected 4 1,
   .projected 4 2,
@@ -603,7 +714,16 @@ def eightReferences_512 : List (ClauseReference 52) := [
   .projected 4 72,
   .projected 4 73,
   .projected 4 74,
-  .projected 4 75,
+  .projected 4 75]
+
+def eightModel_504_588 : Sat.Fmla := eightRefs_504_588.map eightInterpret
+
+theorem eightMap_504_588 : eightRefs_504_588.map eightInterpret = eightModel_504_588 := rfl
+
+theorem eightEq_504_588 : eightModel_504_588 = ThirteenPhaseSAT.eight_refutation.node_504_588 := by
+  rfl
+
+def eightRefs_588_672 : List (ClauseReference 52) := [
   .projected 4 76,
   .projected 4 77,
   .projected 4 78,
@@ -687,7 +807,58 @@ def eightReferences_512 : List (ClauseReference 52) := [
   .projected 5 28,
   .projected 5 29,
   .projected 5 30,
-  .projected 5 31,
+  .projected 5 31]
+
+def eightModel_588_672 : Sat.Fmla := eightRefs_588_672.map eightInterpret
+
+theorem eightMap_588_672 : eightRefs_588_672.map eightInterpret = eightModel_588_672 := rfl
+
+theorem eightEq_588_672 : eightModel_588_672 = ThirteenPhaseSAT.eight_refutation.node_588_672 := by
+  rfl
+
+def eightRefs_504_672 : List (ClauseReference 52) := eightRefs_504_588 ++ eightRefs_588_672
+
+def eightModel_504_672 : Sat.Fmla := eightModel_504_588 ++ eightModel_588_672
+
+theorem eightMap_504_672 : eightRefs_504_672.map eightInterpret = eightModel_504_672 := by
+  change (eightRefs_504_588 ++ eightRefs_588_672).map eightInterpret = eightModel_504_588 ++ eightModel_588_672
+  rw [List.map_append, eightMap_504_588, eightMap_588_672]
+
+theorem eightEq_504_672 : eightModel_504_672 = ThirteenPhaseSAT.eight_refutation.node_504_672 := by
+  change eightModel_504_588 ++ eightModel_588_672 =
+    ThirteenPhaseSAT.eight_refutation.node_504_588 ++
+      ThirteenPhaseSAT.eight_refutation.node_588_672
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_504_588 eightEq_588_672
+
+def eightRefs_336_672 : List (ClauseReference 52) := eightRefs_336_504 ++ eightRefs_504_672
+
+def eightModel_336_672 : Sat.Fmla := eightModel_336_504 ++ eightModel_504_672
+
+theorem eightMap_336_672 : eightRefs_336_672.map eightInterpret = eightModel_336_672 := by
+  change (eightRefs_336_504 ++ eightRefs_504_672).map eightInterpret = eightModel_336_504 ++ eightModel_504_672
+  rw [List.map_append, eightMap_336_504, eightMap_504_672]
+
+theorem eightEq_336_672 : eightModel_336_672 = ThirteenPhaseSAT.eight_refutation.node_336_672 := by
+  change eightModel_336_504 ++ eightModel_504_672 =
+    ThirteenPhaseSAT.eight_refutation.node_336_504 ++
+      ThirteenPhaseSAT.eight_refutation.node_504_672
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_336_504 eightEq_504_672
+
+def eightRefs_0_672 : List (ClauseReference 52) := eightRefs_0_336 ++ eightRefs_336_672
+
+def eightModel_0_672 : Sat.Fmla := eightModel_0_336 ++ eightModel_336_672
+
+theorem eightMap_0_672 : eightRefs_0_672.map eightInterpret = eightModel_0_672 := by
+  change (eightRefs_0_336 ++ eightRefs_336_672).map eightInterpret = eightModel_0_336 ++ eightModel_336_672
+  rw [List.map_append, eightMap_0_336, eightMap_336_672]
+
+theorem eightEq_0_672 : eightModel_0_672 = ThirteenPhaseSAT.eight_refutation.node_0_672 := by
+  change eightModel_0_336 ++ eightModel_336_672 =
+    ThirteenPhaseSAT.eight_refutation.node_0_336 ++
+      ThirteenPhaseSAT.eight_refutation.node_336_672
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_336 eightEq_336_672
+
+def eightRefs_672_756 : List (ClauseReference 52) := [
   .projected 5 32,
   .projected 5 33,
   .projected 5 34,
@@ -771,7 +942,16 @@ def eightReferences_512 : List (ClauseReference 52) := [
   .projected 5 112,
   .projected 5 113,
   .projected 5 114,
-  .projected 5 115,
+  .projected 5 115]
+
+def eightModel_672_756 : Sat.Fmla := eightRefs_672_756.map eightInterpret
+
+theorem eightMap_672_756 : eightRefs_672_756.map eightInterpret = eightModel_672_756 := rfl
+
+theorem eightEq_672_756 : eightModel_672_756 = ThirteenPhaseSAT.eight_refutation.node_672_756 := by
+  rfl
+
+def eightRefs_756_840 : List (ClauseReference 52) := [
   .projected 5 116,
   .projected 5 117,
   .projected 5 118,
@@ -783,9 +963,7 @@ def eightReferences_512 : List (ClauseReference 52) := [
   .projected 5 124,
   .projected 5 125,
   .projected 5 126,
-  .projected 5 127]
-
-def eightReferences_768 : List (ClauseReference 52) := [
+  .projected 5 127,
   .projected 6 0,
   .projected 6 1,
   .projected 6 2,
@@ -857,7 +1035,30 @@ def eightReferences_768 : List (ClauseReference 52) := [
   .projected 6 68,
   .projected 6 69,
   .projected 6 70,
-  .projected 6 71,
+  .projected 6 71]
+
+def eightModel_756_840 : Sat.Fmla := eightRefs_756_840.map eightInterpret
+
+theorem eightMap_756_840 : eightRefs_756_840.map eightInterpret = eightModel_756_840 := rfl
+
+theorem eightEq_756_840 : eightModel_756_840 = ThirteenPhaseSAT.eight_refutation.node_756_840 := by
+  rfl
+
+def eightRefs_672_840 : List (ClauseReference 52) := eightRefs_672_756 ++ eightRefs_756_840
+
+def eightModel_672_840 : Sat.Fmla := eightModel_672_756 ++ eightModel_756_840
+
+theorem eightMap_672_840 : eightRefs_672_840.map eightInterpret = eightModel_672_840 := by
+  change (eightRefs_672_756 ++ eightRefs_756_840).map eightInterpret = eightModel_672_756 ++ eightModel_756_840
+  rw [List.map_append, eightMap_672_756, eightMap_756_840]
+
+theorem eightEq_672_840 : eightModel_672_840 = ThirteenPhaseSAT.eight_refutation.node_672_840 := by
+  change eightModel_672_756 ++ eightModel_756_840 =
+    ThirteenPhaseSAT.eight_refutation.node_672_756 ++
+      ThirteenPhaseSAT.eight_refutation.node_756_840
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_672_756 eightEq_756_840
+
+def eightRefs_840_924 : List (ClauseReference 52) := [
   .projected 6 72,
   .projected 6 73,
   .projected 6 74,
@@ -941,7 +1142,16 @@ def eightReferences_768 : List (ClauseReference 52) := [
   .projected 7 24,
   .projected 7 25,
   .projected 7 26,
-  .projected 7 27,
+  .projected 7 27]
+
+def eightModel_840_924 : Sat.Fmla := eightRefs_840_924.map eightInterpret
+
+theorem eightMap_840_924 : eightRefs_840_924.map eightInterpret = eightModel_840_924 := rfl
+
+theorem eightEq_840_924 : eightModel_840_924 = ThirteenPhaseSAT.eight_refutation.node_840_924 := by
+  rfl
+
+def eightRefs_924_1008 : List (ClauseReference 52) := [
   .projected 7 28,
   .projected 7 29,
   .projected 7 30,
@@ -1025,7 +1235,44 @@ def eightReferences_768 : List (ClauseReference 52) := [
   .projected 7 108,
   .projected 7 109,
   .projected 7 110,
-  .projected 7 111,
+  .projected 7 111]
+
+def eightModel_924_1008 : Sat.Fmla := eightRefs_924_1008.map eightInterpret
+
+theorem eightMap_924_1008 : eightRefs_924_1008.map eightInterpret = eightModel_924_1008 := rfl
+
+theorem eightEq_924_1008 : eightModel_924_1008 = ThirteenPhaseSAT.eight_refutation.node_924_1008 := by
+  rfl
+
+def eightRefs_840_1008 : List (ClauseReference 52) := eightRefs_840_924 ++ eightRefs_924_1008
+
+def eightModel_840_1008 : Sat.Fmla := eightModel_840_924 ++ eightModel_924_1008
+
+theorem eightMap_840_1008 : eightRefs_840_1008.map eightInterpret = eightModel_840_1008 := by
+  change (eightRefs_840_924 ++ eightRefs_924_1008).map eightInterpret = eightModel_840_924 ++ eightModel_924_1008
+  rw [List.map_append, eightMap_840_924, eightMap_924_1008]
+
+theorem eightEq_840_1008 : eightModel_840_1008 = ThirteenPhaseSAT.eight_refutation.node_840_1008 := by
+  change eightModel_840_924 ++ eightModel_924_1008 =
+    ThirteenPhaseSAT.eight_refutation.node_840_924 ++
+      ThirteenPhaseSAT.eight_refutation.node_924_1008
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_840_924 eightEq_924_1008
+
+def eightRefs_672_1008 : List (ClauseReference 52) := eightRefs_672_840 ++ eightRefs_840_1008
+
+def eightModel_672_1008 : Sat.Fmla := eightModel_672_840 ++ eightModel_840_1008
+
+theorem eightMap_672_1008 : eightRefs_672_1008.map eightInterpret = eightModel_672_1008 := by
+  change (eightRefs_672_840 ++ eightRefs_840_1008).map eightInterpret = eightModel_672_840 ++ eightModel_840_1008
+  rw [List.map_append, eightMap_672_840, eightMap_840_1008]
+
+theorem eightEq_672_1008 : eightModel_672_1008 = ThirteenPhaseSAT.eight_refutation.node_672_1008 := by
+  change eightModel_672_840 ++ eightModel_840_1008 =
+    ThirteenPhaseSAT.eight_refutation.node_672_840 ++
+      ThirteenPhaseSAT.eight_refutation.node_840_1008
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_672_840 eightEq_840_1008
+
+def eightRefs_1008_1092 : List (ClauseReference 52) := [
   .projected 7 112,
   .projected 7 113,
   .projected 7 114,
@@ -1041,9 +1288,7 @@ def eightReferences_768 : List (ClauseReference 52) := [
   .projected 7 124,
   .projected 7 125,
   .projected 7 126,
-  .projected 7 127]
-
-def eightReferences_1024 : List (ClauseReference 52) := [
+  .projected 7 127,
   .projected 8 0,
   .projected 8 1,
   .projected 8 2,
@@ -1111,7 +1356,16 @@ def eightReferences_1024 : List (ClauseReference 52) := [
   .projected 8 64,
   .projected 8 65,
   .projected 8 66,
-  .projected 8 67,
+  .projected 8 67]
+
+def eightModel_1008_1092 : Sat.Fmla := eightRefs_1008_1092.map eightInterpret
+
+theorem eightMap_1008_1092 : eightRefs_1008_1092.map eightInterpret = eightModel_1008_1092 := rfl
+
+theorem eightEq_1008_1092 : eightModel_1008_1092 = ThirteenPhaseSAT.eight_refutation.node_1008_1092 := by
+  rfl
+
+def eightRefs_1092_1176 : List (ClauseReference 52) := [
   .projected 8 68,
   .projected 8 69,
   .projected 8 70,
@@ -1195,7 +1449,30 @@ def eightReferences_1024 : List (ClauseReference 52) := [
   .projected 9 20,
   .projected 9 21,
   .projected 9 22,
-  .projected 9 23,
+  .projected 9 23]
+
+def eightModel_1092_1176 : Sat.Fmla := eightRefs_1092_1176.map eightInterpret
+
+theorem eightMap_1092_1176 : eightRefs_1092_1176.map eightInterpret = eightModel_1092_1176 := rfl
+
+theorem eightEq_1092_1176 : eightModel_1092_1176 = ThirteenPhaseSAT.eight_refutation.node_1092_1176 := by
+  rfl
+
+def eightRefs_1008_1176 : List (ClauseReference 52) := eightRefs_1008_1092 ++ eightRefs_1092_1176
+
+def eightModel_1008_1176 : Sat.Fmla := eightModel_1008_1092 ++ eightModel_1092_1176
+
+theorem eightMap_1008_1176 : eightRefs_1008_1176.map eightInterpret = eightModel_1008_1176 := by
+  change (eightRefs_1008_1092 ++ eightRefs_1092_1176).map eightInterpret = eightModel_1008_1092 ++ eightModel_1092_1176
+  rw [List.map_append, eightMap_1008_1092, eightMap_1092_1176]
+
+theorem eightEq_1008_1176 : eightModel_1008_1176 = ThirteenPhaseSAT.eight_refutation.node_1008_1176 := by
+  change eightModel_1008_1092 ++ eightModel_1092_1176 =
+    ThirteenPhaseSAT.eight_refutation.node_1008_1092 ++
+      ThirteenPhaseSAT.eight_refutation.node_1092_1176
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1008_1092 eightEq_1092_1176
+
+def eightRefs_1176_1260 : List (ClauseReference 52) := [
   .projected 9 24,
   .projected 9 25,
   .projected 9 26,
@@ -1279,7 +1556,16 @@ def eightReferences_1024 : List (ClauseReference 52) := [
   .projected 9 104,
   .projected 9 105,
   .projected 9 106,
-  .projected 9 107,
+  .projected 9 107]
+
+def eightModel_1176_1260 : Sat.Fmla := eightRefs_1176_1260.map eightInterpret
+
+theorem eightMap_1176_1260 : eightRefs_1176_1260.map eightInterpret = eightModel_1176_1260 := rfl
+
+theorem eightEq_1176_1260 : eightModel_1176_1260 = ThirteenPhaseSAT.eight_refutation.node_1176_1260 := by
+  rfl
+
+def eightRefs_1260_1344 : List (ClauseReference 52) := [
   .projected 9 108,
   .projected 9 109,
   .projected 9 110,
@@ -1299,9 +1585,7 @@ def eightReferences_1024 : List (ClauseReference 52) := [
   .projected 9 124,
   .projected 9 125,
   .projected 9 126,
-  .projected 9 127]
-
-def eightReferences_1280 : List (ClauseReference 52) := [
+  .projected 9 127,
   .projected 10 0,
   .projected 10 1,
   .projected 10 2,
@@ -1365,7 +1649,72 @@ def eightReferences_1280 : List (ClauseReference 52) := [
   .projected 10 60,
   .projected 10 61,
   .projected 10 62,
-  .projected 10 63,
+  .projected 10 63]
+
+def eightModel_1260_1344 : Sat.Fmla := eightRefs_1260_1344.map eightInterpret
+
+theorem eightMap_1260_1344 : eightRefs_1260_1344.map eightInterpret = eightModel_1260_1344 := rfl
+
+theorem eightEq_1260_1344 : eightModel_1260_1344 = ThirteenPhaseSAT.eight_refutation.node_1260_1344 := by
+  rfl
+
+def eightRefs_1176_1344 : List (ClauseReference 52) := eightRefs_1176_1260 ++ eightRefs_1260_1344
+
+def eightModel_1176_1344 : Sat.Fmla := eightModel_1176_1260 ++ eightModel_1260_1344
+
+theorem eightMap_1176_1344 : eightRefs_1176_1344.map eightInterpret = eightModel_1176_1344 := by
+  change (eightRefs_1176_1260 ++ eightRefs_1260_1344).map eightInterpret = eightModel_1176_1260 ++ eightModel_1260_1344
+  rw [List.map_append, eightMap_1176_1260, eightMap_1260_1344]
+
+theorem eightEq_1176_1344 : eightModel_1176_1344 = ThirteenPhaseSAT.eight_refutation.node_1176_1344 := by
+  change eightModel_1176_1260 ++ eightModel_1260_1344 =
+    ThirteenPhaseSAT.eight_refutation.node_1176_1260 ++
+      ThirteenPhaseSAT.eight_refutation.node_1260_1344
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1176_1260 eightEq_1260_1344
+
+def eightRefs_1008_1344 : List (ClauseReference 52) := eightRefs_1008_1176 ++ eightRefs_1176_1344
+
+def eightModel_1008_1344 : Sat.Fmla := eightModel_1008_1176 ++ eightModel_1176_1344
+
+theorem eightMap_1008_1344 : eightRefs_1008_1344.map eightInterpret = eightModel_1008_1344 := by
+  change (eightRefs_1008_1176 ++ eightRefs_1176_1344).map eightInterpret = eightModel_1008_1176 ++ eightModel_1176_1344
+  rw [List.map_append, eightMap_1008_1176, eightMap_1176_1344]
+
+theorem eightEq_1008_1344 : eightModel_1008_1344 = ThirteenPhaseSAT.eight_refutation.node_1008_1344 := by
+  change eightModel_1008_1176 ++ eightModel_1176_1344 =
+    ThirteenPhaseSAT.eight_refutation.node_1008_1176 ++
+      ThirteenPhaseSAT.eight_refutation.node_1176_1344
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1008_1176 eightEq_1176_1344
+
+def eightRefs_672_1344 : List (ClauseReference 52) := eightRefs_672_1008 ++ eightRefs_1008_1344
+
+def eightModel_672_1344 : Sat.Fmla := eightModel_672_1008 ++ eightModel_1008_1344
+
+theorem eightMap_672_1344 : eightRefs_672_1344.map eightInterpret = eightModel_672_1344 := by
+  change (eightRefs_672_1008 ++ eightRefs_1008_1344).map eightInterpret = eightModel_672_1008 ++ eightModel_1008_1344
+  rw [List.map_append, eightMap_672_1008, eightMap_1008_1344]
+
+theorem eightEq_672_1344 : eightModel_672_1344 = ThirteenPhaseSAT.eight_refutation.node_672_1344 := by
+  change eightModel_672_1008 ++ eightModel_1008_1344 =
+    ThirteenPhaseSAT.eight_refutation.node_672_1008 ++
+      ThirteenPhaseSAT.eight_refutation.node_1008_1344
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_672_1008 eightEq_1008_1344
+
+def eightRefs_0_1344 : List (ClauseReference 52) := eightRefs_0_672 ++ eightRefs_672_1344
+
+def eightModel_0_1344 : Sat.Fmla := eightModel_0_672 ++ eightModel_672_1344
+
+theorem eightMap_0_1344 : eightRefs_0_1344.map eightInterpret = eightModel_0_1344 := by
+  change (eightRefs_0_672 ++ eightRefs_672_1344).map eightInterpret = eightModel_0_672 ++ eightModel_672_1344
+  rw [List.map_append, eightMap_0_672, eightMap_672_1344]
+
+theorem eightEq_0_1344 : eightModel_0_1344 = ThirteenPhaseSAT.eight_refutation.node_0_1344 := by
+  change eightModel_0_672 ++ eightModel_672_1344 =
+    ThirteenPhaseSAT.eight_refutation.node_0_672 ++
+      ThirteenPhaseSAT.eight_refutation.node_672_1344
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_672 eightEq_672_1344
+
+def eightRefs_1344_1428 : List (ClauseReference 52) := [
   .projected 10 64,
   .projected 10 65,
   .projected 10 66,
@@ -1449,7 +1798,16 @@ def eightReferences_1280 : List (ClauseReference 52) := [
   .projected 11 16,
   .projected 11 17,
   .projected 11 18,
-  .projected 11 19,
+  .projected 11 19]
+
+def eightModel_1344_1428 : Sat.Fmla := eightRefs_1344_1428.map eightInterpret
+
+theorem eightMap_1344_1428 : eightRefs_1344_1428.map eightInterpret = eightModel_1344_1428 := rfl
+
+theorem eightEq_1344_1428 : eightModel_1344_1428 = ThirteenPhaseSAT.eight_refutation.node_1344_1428 := by
+  rfl
+
+def eightRefs_1428_1512 : List (ClauseReference 52) := [
   .projected 11 20,
   .projected 11 21,
   .projected 11 22,
@@ -1533,7 +1891,30 @@ def eightReferences_1280 : List (ClauseReference 52) := [
   .projected 11 100,
   .projected 11 101,
   .projected 11 102,
-  .projected 11 103,
+  .projected 11 103]
+
+def eightModel_1428_1512 : Sat.Fmla := eightRefs_1428_1512.map eightInterpret
+
+theorem eightMap_1428_1512 : eightRefs_1428_1512.map eightInterpret = eightModel_1428_1512 := rfl
+
+theorem eightEq_1428_1512 : eightModel_1428_1512 = ThirteenPhaseSAT.eight_refutation.node_1428_1512 := by
+  rfl
+
+def eightRefs_1344_1512 : List (ClauseReference 52) := eightRefs_1344_1428 ++ eightRefs_1428_1512
+
+def eightModel_1344_1512 : Sat.Fmla := eightModel_1344_1428 ++ eightModel_1428_1512
+
+theorem eightMap_1344_1512 : eightRefs_1344_1512.map eightInterpret = eightModel_1344_1512 := by
+  change (eightRefs_1344_1428 ++ eightRefs_1428_1512).map eightInterpret = eightModel_1344_1428 ++ eightModel_1428_1512
+  rw [List.map_append, eightMap_1344_1428, eightMap_1428_1512]
+
+theorem eightEq_1344_1512 : eightModel_1344_1512 = ThirteenPhaseSAT.eight_refutation.node_1344_1512 := by
+  change eightModel_1344_1428 ++ eightModel_1428_1512 =
+    ThirteenPhaseSAT.eight_refutation.node_1344_1428 ++
+      ThirteenPhaseSAT.eight_refutation.node_1428_1512
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1344_1428 eightEq_1428_1512
+
+def eightRefs_1512_1596 : List (ClauseReference 52) := [
   .projected 11 104,
   .projected 11 105,
   .projected 11 106,
@@ -1557,9 +1938,7 @@ def eightReferences_1280 : List (ClauseReference 52) := [
   .projected 11 124,
   .projected 11 125,
   .projected 11 126,
-  .projected 11 127]
-
-def eightReferences_1536 : List (ClauseReference 52) := [
+  .projected 11 127,
   .projected 12 0,
   .projected 12 1,
   .projected 12 2,
@@ -1619,7 +1998,16 @@ def eightReferences_1536 : List (ClauseReference 52) := [
   .projected 12 56,
   .projected 12 57,
   .projected 12 58,
-  .projected 12 59,
+  .projected 12 59]
+
+def eightModel_1512_1596 : Sat.Fmla := eightRefs_1512_1596.map eightInterpret
+
+theorem eightMap_1512_1596 : eightRefs_1512_1596.map eightInterpret = eightModel_1512_1596 := rfl
+
+theorem eightEq_1512_1596 : eightModel_1512_1596 = ThirteenPhaseSAT.eight_refutation.node_1512_1596 := by
+  rfl
+
+def eightRefs_1596_1680 : List (ClauseReference 52) := [
   .projected 12 60,
   .projected 12 61,
   .projected 12 62,
@@ -1703,7 +2091,44 @@ def eightReferences_1536 : List (ClauseReference 52) := [
   .projected 13 12,
   .projected 13 13,
   .projected 13 14,
-  .projected 13 15,
+  .projected 13 15]
+
+def eightModel_1596_1680 : Sat.Fmla := eightRefs_1596_1680.map eightInterpret
+
+theorem eightMap_1596_1680 : eightRefs_1596_1680.map eightInterpret = eightModel_1596_1680 := rfl
+
+theorem eightEq_1596_1680 : eightModel_1596_1680 = ThirteenPhaseSAT.eight_refutation.node_1596_1680 := by
+  rfl
+
+def eightRefs_1512_1680 : List (ClauseReference 52) := eightRefs_1512_1596 ++ eightRefs_1596_1680
+
+def eightModel_1512_1680 : Sat.Fmla := eightModel_1512_1596 ++ eightModel_1596_1680
+
+theorem eightMap_1512_1680 : eightRefs_1512_1680.map eightInterpret = eightModel_1512_1680 := by
+  change (eightRefs_1512_1596 ++ eightRefs_1596_1680).map eightInterpret = eightModel_1512_1596 ++ eightModel_1596_1680
+  rw [List.map_append, eightMap_1512_1596, eightMap_1596_1680]
+
+theorem eightEq_1512_1680 : eightModel_1512_1680 = ThirteenPhaseSAT.eight_refutation.node_1512_1680 := by
+  change eightModel_1512_1596 ++ eightModel_1596_1680 =
+    ThirteenPhaseSAT.eight_refutation.node_1512_1596 ++
+      ThirteenPhaseSAT.eight_refutation.node_1596_1680
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1512_1596 eightEq_1596_1680
+
+def eightRefs_1344_1680 : List (ClauseReference 52) := eightRefs_1344_1512 ++ eightRefs_1512_1680
+
+def eightModel_1344_1680 : Sat.Fmla := eightModel_1344_1512 ++ eightModel_1512_1680
+
+theorem eightMap_1344_1680 : eightRefs_1344_1680.map eightInterpret = eightModel_1344_1680 := by
+  change (eightRefs_1344_1512 ++ eightRefs_1512_1680).map eightInterpret = eightModel_1344_1512 ++ eightModel_1512_1680
+  rw [List.map_append, eightMap_1344_1512, eightMap_1512_1680]
+
+theorem eightEq_1344_1680 : eightModel_1344_1680 = ThirteenPhaseSAT.eight_refutation.node_1344_1680 := by
+  change eightModel_1344_1512 ++ eightModel_1512_1680 =
+    ThirteenPhaseSAT.eight_refutation.node_1344_1512 ++
+      ThirteenPhaseSAT.eight_refutation.node_1512_1680
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1344_1512 eightEq_1512_1680
+
+def eightRefs_1680_1764 : List (ClauseReference 52) := [
   .projected 13 16,
   .projected 13 17,
   .projected 13 18,
@@ -1787,7 +2212,16 @@ def eightReferences_1536 : List (ClauseReference 52) := [
   .projected 13 96,
   .projected 13 97,
   .projected 13 98,
-  .projected 13 99,
+  .projected 13 99]
+
+def eightModel_1680_1764 : Sat.Fmla := eightRefs_1680_1764.map eightInterpret
+
+theorem eightMap_1680_1764 : eightRefs_1680_1764.map eightInterpret = eightModel_1680_1764 := rfl
+
+theorem eightEq_1680_1764 : eightModel_1680_1764 = ThirteenPhaseSAT.eight_refutation.node_1680_1764 := by
+  rfl
+
+def eightRefs_1764_1848 : List (ClauseReference 52) := [
   .projected 13 100,
   .projected 13 101,
   .projected 13 102,
@@ -1815,9 +2249,7 @@ def eightReferences_1536 : List (ClauseReference 52) := [
   .projected 13 124,
   .projected 13 125,
   .projected 13 126,
-  .projected 13 127]
-
-def eightReferences_1792 : List (ClauseReference 52) := [
+  .projected 13 127,
   .projected 14 0,
   .projected 14 1,
   .projected 14 2,
@@ -1873,7 +2305,30 @@ def eightReferences_1792 : List (ClauseReference 52) := [
   .projected 14 52,
   .projected 14 53,
   .projected 14 54,
-  .projected 14 55,
+  .projected 14 55]
+
+def eightModel_1764_1848 : Sat.Fmla := eightRefs_1764_1848.map eightInterpret
+
+theorem eightMap_1764_1848 : eightRefs_1764_1848.map eightInterpret = eightModel_1764_1848 := rfl
+
+theorem eightEq_1764_1848 : eightModel_1764_1848 = ThirteenPhaseSAT.eight_refutation.node_1764_1848 := by
+  rfl
+
+def eightRefs_1680_1848 : List (ClauseReference 52) := eightRefs_1680_1764 ++ eightRefs_1764_1848
+
+def eightModel_1680_1848 : Sat.Fmla := eightModel_1680_1764 ++ eightModel_1764_1848
+
+theorem eightMap_1680_1848 : eightRefs_1680_1848.map eightInterpret = eightModel_1680_1848 := by
+  change (eightRefs_1680_1764 ++ eightRefs_1764_1848).map eightInterpret = eightModel_1680_1764 ++ eightModel_1764_1848
+  rw [List.map_append, eightMap_1680_1764, eightMap_1764_1848]
+
+theorem eightEq_1680_1848 : eightModel_1680_1848 = ThirteenPhaseSAT.eight_refutation.node_1680_1848 := by
+  change eightModel_1680_1764 ++ eightModel_1764_1848 =
+    ThirteenPhaseSAT.eight_refutation.node_1680_1764 ++
+      ThirteenPhaseSAT.eight_refutation.node_1764_1848
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1680_1764 eightEq_1764_1848
+
+def eightRefs_1848_1932 : List (ClauseReference 52) := [
   .projected 14 56,
   .projected 14 57,
   .projected 14 58,
@@ -1957,7 +2412,16 @@ def eightReferences_1792 : List (ClauseReference 52) := [
   .projected 15 8,
   .projected 15 9,
   .projected 15 10,
-  .projected 15 11,
+  .projected 15 11]
+
+def eightModel_1848_1932 : Sat.Fmla := eightRefs_1848_1932.map eightInterpret
+
+theorem eightMap_1848_1932 : eightRefs_1848_1932.map eightInterpret = eightModel_1848_1932 := rfl
+
+theorem eightEq_1848_1932 : eightModel_1848_1932 = ThirteenPhaseSAT.eight_refutation.node_1848_1932 := by
+  rfl
+
+def eightRefs_1932_2016 : List (ClauseReference 52) := [
   .projected 15 12,
   .projected 15 13,
   .projected 15 14,
@@ -2041,7 +2505,58 @@ def eightReferences_1792 : List (ClauseReference 52) := [
   .projected 15 92,
   .projected 15 93,
   .projected 15 94,
-  .projected 15 95,
+  .projected 15 95]
+
+def eightModel_1932_2016 : Sat.Fmla := eightRefs_1932_2016.map eightInterpret
+
+theorem eightMap_1932_2016 : eightRefs_1932_2016.map eightInterpret = eightModel_1932_2016 := rfl
+
+theorem eightEq_1932_2016 : eightModel_1932_2016 = ThirteenPhaseSAT.eight_refutation.node_1932_2016 := by
+  rfl
+
+def eightRefs_1848_2016 : List (ClauseReference 52) := eightRefs_1848_1932 ++ eightRefs_1932_2016
+
+def eightModel_1848_2016 : Sat.Fmla := eightModel_1848_1932 ++ eightModel_1932_2016
+
+theorem eightMap_1848_2016 : eightRefs_1848_2016.map eightInterpret = eightModel_1848_2016 := by
+  change (eightRefs_1848_1932 ++ eightRefs_1932_2016).map eightInterpret = eightModel_1848_1932 ++ eightModel_1932_2016
+  rw [List.map_append, eightMap_1848_1932, eightMap_1932_2016]
+
+theorem eightEq_1848_2016 : eightModel_1848_2016 = ThirteenPhaseSAT.eight_refutation.node_1848_2016 := by
+  change eightModel_1848_1932 ++ eightModel_1932_2016 =
+    ThirteenPhaseSAT.eight_refutation.node_1848_1932 ++
+      ThirteenPhaseSAT.eight_refutation.node_1932_2016
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1848_1932 eightEq_1932_2016
+
+def eightRefs_1680_2016 : List (ClauseReference 52) := eightRefs_1680_1848 ++ eightRefs_1848_2016
+
+def eightModel_1680_2016 : Sat.Fmla := eightModel_1680_1848 ++ eightModel_1848_2016
+
+theorem eightMap_1680_2016 : eightRefs_1680_2016.map eightInterpret = eightModel_1680_2016 := by
+  change (eightRefs_1680_1848 ++ eightRefs_1848_2016).map eightInterpret = eightModel_1680_1848 ++ eightModel_1848_2016
+  rw [List.map_append, eightMap_1680_1848, eightMap_1848_2016]
+
+theorem eightEq_1680_2016 : eightModel_1680_2016 = ThirteenPhaseSAT.eight_refutation.node_1680_2016 := by
+  change eightModel_1680_1848 ++ eightModel_1848_2016 =
+    ThirteenPhaseSAT.eight_refutation.node_1680_1848 ++
+      ThirteenPhaseSAT.eight_refutation.node_1848_2016
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1680_1848 eightEq_1848_2016
+
+def eightRefs_1344_2016 : List (ClauseReference 52) := eightRefs_1344_1680 ++ eightRefs_1680_2016
+
+def eightModel_1344_2016 : Sat.Fmla := eightModel_1344_1680 ++ eightModel_1680_2016
+
+theorem eightMap_1344_2016 : eightRefs_1344_2016.map eightInterpret = eightModel_1344_2016 := by
+  change (eightRefs_1344_1680 ++ eightRefs_1680_2016).map eightInterpret = eightModel_1344_1680 ++ eightModel_1680_2016
+  rw [List.map_append, eightMap_1344_1680, eightMap_1680_2016]
+
+theorem eightEq_1344_2016 : eightModel_1344_2016 = ThirteenPhaseSAT.eight_refutation.node_1344_2016 := by
+  change eightModel_1344_1680 ++ eightModel_1680_2016 =
+    ThirteenPhaseSAT.eight_refutation.node_1344_1680 ++
+      ThirteenPhaseSAT.eight_refutation.node_1680_2016
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1344_1680 eightEq_1680_2016
+
+def eightRefs_2016_2100 : List (ClauseReference 52) := [
   .projected 15 96,
   .projected 15 97,
   .projected 15 98,
@@ -2073,9 +2588,7 @@ def eightReferences_1792 : List (ClauseReference 52) := [
   .projected 15 124,
   .projected 15 125,
   .projected 15 126,
-  .projected 15 127]
-
-def eightReferences_2048 : List (ClauseReference 52) := [
+  .projected 15 127,
   .projected 16 0,
   .projected 16 1,
   .projected 16 2,
@@ -2127,7 +2640,16 @@ def eightReferences_2048 : List (ClauseReference 52) := [
   .projected 16 48,
   .projected 16 49,
   .projected 16 50,
-  .projected 16 51,
+  .projected 16 51]
+
+def eightModel_2016_2100 : Sat.Fmla := eightRefs_2016_2100.map eightInterpret
+
+theorem eightMap_2016_2100 : eightRefs_2016_2100.map eightInterpret = eightModel_2016_2100 := rfl
+
+theorem eightEq_2016_2100 : eightModel_2016_2100 = ThirteenPhaseSAT.eight_refutation.node_2016_2100 := by
+  rfl
+
+def eightRefs_2100_2184 : List (ClauseReference 52) := [
   .projected 16 52,
   .projected 16 53,
   .projected 16 54,
@@ -2211,7 +2733,30 @@ def eightReferences_2048 : List (ClauseReference 52) := [
   .projected 17 4,
   .projected 17 5,
   .projected 17 6,
-  .projected 17 7,
+  .projected 17 7]
+
+def eightModel_2100_2184 : Sat.Fmla := eightRefs_2100_2184.map eightInterpret
+
+theorem eightMap_2100_2184 : eightRefs_2100_2184.map eightInterpret = eightModel_2100_2184 := rfl
+
+theorem eightEq_2100_2184 : eightModel_2100_2184 = ThirteenPhaseSAT.eight_refutation.node_2100_2184 := by
+  rfl
+
+def eightRefs_2016_2184 : List (ClauseReference 52) := eightRefs_2016_2100 ++ eightRefs_2100_2184
+
+def eightModel_2016_2184 : Sat.Fmla := eightModel_2016_2100 ++ eightModel_2100_2184
+
+theorem eightMap_2016_2184 : eightRefs_2016_2184.map eightInterpret = eightModel_2016_2184 := by
+  change (eightRefs_2016_2100 ++ eightRefs_2100_2184).map eightInterpret = eightModel_2016_2100 ++ eightModel_2100_2184
+  rw [List.map_append, eightMap_2016_2100, eightMap_2100_2184]
+
+theorem eightEq_2016_2184 : eightModel_2016_2184 = ThirteenPhaseSAT.eight_refutation.node_2016_2184 := by
+  change eightModel_2016_2100 ++ eightModel_2100_2184 =
+    ThirteenPhaseSAT.eight_refutation.node_2016_2100 ++
+      ThirteenPhaseSAT.eight_refutation.node_2100_2184
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2016_2100 eightEq_2100_2184
+
+def eightRefs_2184_2268 : List (ClauseReference 52) := [
   .projected 17 8,
   .projected 17 9,
   .projected 17 10,
@@ -2295,7 +2840,16 @@ def eightReferences_2048 : List (ClauseReference 52) := [
   .projected 17 88,
   .projected 17 89,
   .projected 17 90,
-  .projected 17 91,
+  .projected 17 91]
+
+def eightModel_2184_2268 : Sat.Fmla := eightRefs_2184_2268.map eightInterpret
+
+theorem eightMap_2184_2268 : eightRefs_2184_2268.map eightInterpret = eightModel_2184_2268 := rfl
+
+theorem eightEq_2184_2268 : eightModel_2184_2268 = ThirteenPhaseSAT.eight_refutation.node_2184_2268 := by
+  rfl
+
+def eightRefs_2268_2352 : List (ClauseReference 52) := [
   .projected 17 92,
   .projected 17 93,
   .projected 17 94,
@@ -2331,9 +2885,7 @@ def eightReferences_2048 : List (ClauseReference 52) := [
   .projected 17 124,
   .projected 17 125,
   .projected 17 126,
-  .projected 17 127]
-
-def eightReferences_2304 : List (ClauseReference 52) := [
+  .projected 17 127,
   .projected 18 0,
   .projected 18 1,
   .projected 18 2,
@@ -2381,7 +2933,44 @@ def eightReferences_2304 : List (ClauseReference 52) := [
   .projected 18 44,
   .projected 18 45,
   .projected 18 46,
-  .projected 18 47,
+  .projected 18 47]
+
+def eightModel_2268_2352 : Sat.Fmla := eightRefs_2268_2352.map eightInterpret
+
+theorem eightMap_2268_2352 : eightRefs_2268_2352.map eightInterpret = eightModel_2268_2352 := rfl
+
+theorem eightEq_2268_2352 : eightModel_2268_2352 = ThirteenPhaseSAT.eight_refutation.node_2268_2352 := by
+  rfl
+
+def eightRefs_2184_2352 : List (ClauseReference 52) := eightRefs_2184_2268 ++ eightRefs_2268_2352
+
+def eightModel_2184_2352 : Sat.Fmla := eightModel_2184_2268 ++ eightModel_2268_2352
+
+theorem eightMap_2184_2352 : eightRefs_2184_2352.map eightInterpret = eightModel_2184_2352 := by
+  change (eightRefs_2184_2268 ++ eightRefs_2268_2352).map eightInterpret = eightModel_2184_2268 ++ eightModel_2268_2352
+  rw [List.map_append, eightMap_2184_2268, eightMap_2268_2352]
+
+theorem eightEq_2184_2352 : eightModel_2184_2352 = ThirteenPhaseSAT.eight_refutation.node_2184_2352 := by
+  change eightModel_2184_2268 ++ eightModel_2268_2352 =
+    ThirteenPhaseSAT.eight_refutation.node_2184_2268 ++
+      ThirteenPhaseSAT.eight_refutation.node_2268_2352
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2184_2268 eightEq_2268_2352
+
+def eightRefs_2016_2352 : List (ClauseReference 52) := eightRefs_2016_2184 ++ eightRefs_2184_2352
+
+def eightModel_2016_2352 : Sat.Fmla := eightModel_2016_2184 ++ eightModel_2184_2352
+
+theorem eightMap_2016_2352 : eightRefs_2016_2352.map eightInterpret = eightModel_2016_2352 := by
+  change (eightRefs_2016_2184 ++ eightRefs_2184_2352).map eightInterpret = eightModel_2016_2184 ++ eightModel_2184_2352
+  rw [List.map_append, eightMap_2016_2184, eightMap_2184_2352]
+
+theorem eightEq_2016_2352 : eightModel_2016_2352 = ThirteenPhaseSAT.eight_refutation.node_2016_2352 := by
+  change eightModel_2016_2184 ++ eightModel_2184_2352 =
+    ThirteenPhaseSAT.eight_refutation.node_2016_2184 ++
+      ThirteenPhaseSAT.eight_refutation.node_2184_2352
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2016_2184 eightEq_2184_2352
+
+def eightRefs_2352_2436 : List (ClauseReference 52) := [
   .projected 18 48,
   .projected 18 49,
   .projected 18 50,
@@ -2465,7 +3054,16 @@ def eightReferences_2304 : List (ClauseReference 52) := [
   .projected 19 0,
   .projected 19 1,
   .projected 19 2,
-  .projected 19 3,
+  .projected 19 3]
+
+def eightModel_2352_2436 : Sat.Fmla := eightRefs_2352_2436.map eightInterpret
+
+theorem eightMap_2352_2436 : eightRefs_2352_2436.map eightInterpret = eightModel_2352_2436 := rfl
+
+theorem eightEq_2352_2436 : eightModel_2352_2436 = ThirteenPhaseSAT.eight_refutation.node_2352_2436 := by
+  rfl
+
+def eightRefs_2436_2520 : List (ClauseReference 52) := [
   .projected 19 4,
   .projected 19 5,
   .projected 19 6,
@@ -2549,7 +3147,30 @@ def eightReferences_2304 : List (ClauseReference 52) := [
   .projected 19 84,
   .projected 19 85,
   .projected 19 86,
-  .projected 19 87,
+  .projected 19 87]
+
+def eightModel_2436_2520 : Sat.Fmla := eightRefs_2436_2520.map eightInterpret
+
+theorem eightMap_2436_2520 : eightRefs_2436_2520.map eightInterpret = eightModel_2436_2520 := rfl
+
+theorem eightEq_2436_2520 : eightModel_2436_2520 = ThirteenPhaseSAT.eight_refutation.node_2436_2520 := by
+  rfl
+
+def eightRefs_2352_2520 : List (ClauseReference 52) := eightRefs_2352_2436 ++ eightRefs_2436_2520
+
+def eightModel_2352_2520 : Sat.Fmla := eightModel_2352_2436 ++ eightModel_2436_2520
+
+theorem eightMap_2352_2520 : eightRefs_2352_2520.map eightInterpret = eightModel_2352_2520 := by
+  change (eightRefs_2352_2436 ++ eightRefs_2436_2520).map eightInterpret = eightModel_2352_2436 ++ eightModel_2436_2520
+  rw [List.map_append, eightMap_2352_2436, eightMap_2436_2520]
+
+theorem eightEq_2352_2520 : eightModel_2352_2520 = ThirteenPhaseSAT.eight_refutation.node_2352_2520 := by
+  change eightModel_2352_2436 ++ eightModel_2436_2520 =
+    ThirteenPhaseSAT.eight_refutation.node_2352_2436 ++
+      ThirteenPhaseSAT.eight_refutation.node_2436_2520
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2352_2436 eightEq_2436_2520
+
+def eightRefs_2520_2604 : List (ClauseReference 52) := [
   .projected 19 88,
   .projected 19 89,
   .projected 19 90,
@@ -2589,9 +3210,7 @@ def eightReferences_2304 : List (ClauseReference 52) := [
   .projected 19 124,
   .projected 19 125,
   .projected 19 126,
-  .projected 19 127]
-
-def eightReferences_2560 : List (ClauseReference 52) := [
+  .projected 19 127,
   .projected 20 0,
   .projected 20 1,
   .projected 20 2,
@@ -2635,7 +3254,16 @@ def eightReferences_2560 : List (ClauseReference 52) := [
   .projected 20 40,
   .projected 20 41,
   .projected 20 42,
-  .projected 20 43,
+  .projected 20 43]
+
+def eightModel_2520_2604 : Sat.Fmla := eightRefs_2520_2604.map eightInterpret
+
+theorem eightMap_2520_2604 : eightRefs_2520_2604.map eightInterpret = eightModel_2520_2604 := rfl
+
+theorem eightEq_2520_2604 : eightModel_2520_2604 = ThirteenPhaseSAT.eight_refutation.node_2520_2604 := by
+  rfl
+
+def eightRefs_2604_2689 : List (ClauseReference 52) := [
   .projected 20 44,
   .projected 20 45,
   .projected 20 46,
@@ -2720,7 +3348,86 @@ def eightReferences_2560 : List (ClauseReference 52) := [
   .projected 20 125,
   .projected 20 126,
   .projected 20 127,
-  .projected 21 0,
+  .projected 21 0]
+
+def eightModel_2604_2689 : Sat.Fmla := eightRefs_2604_2689.map eightInterpret
+
+theorem eightMap_2604_2689 : eightRefs_2604_2689.map eightInterpret = eightModel_2604_2689 := rfl
+
+theorem eightEq_2604_2689 : eightModel_2604_2689 = ThirteenPhaseSAT.eight_refutation.node_2604_2689 := by
+  rfl
+
+def eightRefs_2520_2689 : List (ClauseReference 52) := eightRefs_2520_2604 ++ eightRefs_2604_2689
+
+def eightModel_2520_2689 : Sat.Fmla := eightModel_2520_2604 ++ eightModel_2604_2689
+
+theorem eightMap_2520_2689 : eightRefs_2520_2689.map eightInterpret = eightModel_2520_2689 := by
+  change (eightRefs_2520_2604 ++ eightRefs_2604_2689).map eightInterpret = eightModel_2520_2604 ++ eightModel_2604_2689
+  rw [List.map_append, eightMap_2520_2604, eightMap_2604_2689]
+
+theorem eightEq_2520_2689 : eightModel_2520_2689 = ThirteenPhaseSAT.eight_refutation.node_2520_2689 := by
+  change eightModel_2520_2604 ++ eightModel_2604_2689 =
+    ThirteenPhaseSAT.eight_refutation.node_2520_2604 ++
+      ThirteenPhaseSAT.eight_refutation.node_2604_2689
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2520_2604 eightEq_2604_2689
+
+def eightRefs_2352_2689 : List (ClauseReference 52) := eightRefs_2352_2520 ++ eightRefs_2520_2689
+
+def eightModel_2352_2689 : Sat.Fmla := eightModel_2352_2520 ++ eightModel_2520_2689
+
+theorem eightMap_2352_2689 : eightRefs_2352_2689.map eightInterpret = eightModel_2352_2689 := by
+  change (eightRefs_2352_2520 ++ eightRefs_2520_2689).map eightInterpret = eightModel_2352_2520 ++ eightModel_2520_2689
+  rw [List.map_append, eightMap_2352_2520, eightMap_2520_2689]
+
+theorem eightEq_2352_2689 : eightModel_2352_2689 = ThirteenPhaseSAT.eight_refutation.node_2352_2689 := by
+  change eightModel_2352_2520 ++ eightModel_2520_2689 =
+    ThirteenPhaseSAT.eight_refutation.node_2352_2520 ++
+      ThirteenPhaseSAT.eight_refutation.node_2520_2689
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2352_2520 eightEq_2520_2689
+
+def eightRefs_2016_2689 : List (ClauseReference 52) := eightRefs_2016_2352 ++ eightRefs_2352_2689
+
+def eightModel_2016_2689 : Sat.Fmla := eightModel_2016_2352 ++ eightModel_2352_2689
+
+theorem eightMap_2016_2689 : eightRefs_2016_2689.map eightInterpret = eightModel_2016_2689 := by
+  change (eightRefs_2016_2352 ++ eightRefs_2352_2689).map eightInterpret = eightModel_2016_2352 ++ eightModel_2352_2689
+  rw [List.map_append, eightMap_2016_2352, eightMap_2352_2689]
+
+theorem eightEq_2016_2689 : eightModel_2016_2689 = ThirteenPhaseSAT.eight_refutation.node_2016_2689 := by
+  change eightModel_2016_2352 ++ eightModel_2352_2689 =
+    ThirteenPhaseSAT.eight_refutation.node_2016_2352 ++
+      ThirteenPhaseSAT.eight_refutation.node_2352_2689
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2016_2352 eightEq_2352_2689
+
+def eightRefs_1344_2689 : List (ClauseReference 52) := eightRefs_1344_2016 ++ eightRefs_2016_2689
+
+def eightModel_1344_2689 : Sat.Fmla := eightModel_1344_2016 ++ eightModel_2016_2689
+
+theorem eightMap_1344_2689 : eightRefs_1344_2689.map eightInterpret = eightModel_1344_2689 := by
+  change (eightRefs_1344_2016 ++ eightRefs_2016_2689).map eightInterpret = eightModel_1344_2016 ++ eightModel_2016_2689
+  rw [List.map_append, eightMap_1344_2016, eightMap_2016_2689]
+
+theorem eightEq_1344_2689 : eightModel_1344_2689 = ThirteenPhaseSAT.eight_refutation.node_1344_2689 := by
+  change eightModel_1344_2016 ++ eightModel_2016_2689 =
+    ThirteenPhaseSAT.eight_refutation.node_1344_2016 ++
+      ThirteenPhaseSAT.eight_refutation.node_2016_2689
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_1344_2016 eightEq_2016_2689
+
+def eightRefs_0_2689 : List (ClauseReference 52) := eightRefs_0_1344 ++ eightRefs_1344_2689
+
+def eightModel_0_2689 : Sat.Fmla := eightModel_0_1344 ++ eightModel_1344_2689
+
+theorem eightMap_0_2689 : eightRefs_0_2689.map eightInterpret = eightModel_0_2689 := by
+  change (eightRefs_0_1344 ++ eightRefs_1344_2689).map eightInterpret = eightModel_0_1344 ++ eightModel_1344_2689
+  rw [List.map_append, eightMap_0_1344, eightMap_1344_2689]
+
+theorem eightEq_0_2689 : eightModel_0_2689 = ThirteenPhaseSAT.eight_refutation.node_0_2689 := by
+  change eightModel_0_1344 ++ eightModel_1344_2689 =
+    ThirteenPhaseSAT.eight_refutation.node_0_1344 ++
+      ThirteenPhaseSAT.eight_refutation.node_1344_2689
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_1344 eightEq_1344_2689
+
+def eightRefs_2689_2773 : List (ClauseReference 52) := [
   .projected 21 1,
   .projected 21 2,
   .projected 21 3,
@@ -2804,7 +3511,16 @@ def eightReferences_2560 : List (ClauseReference 52) := [
   .projected 21 81,
   .projected 21 82,
   .projected 21 83,
-  .projected 21 84,
+  .projected 21 84]
+
+def eightModel_2689_2773 : Sat.Fmla := eightRefs_2689_2773.map eightInterpret
+
+theorem eightMap_2689_2773 : eightRefs_2689_2773.map eightInterpret = eightModel_2689_2773 := rfl
+
+theorem eightEq_2689_2773 : eightModel_2689_2773 = ThirteenPhaseSAT.eight_refutation.node_2689_2773 := by
+  rfl
+
+def eightRefs_2773_2857 : List (ClauseReference 52) := [
   .projected 21 85,
   .projected 21 86,
   .projected 21 87,
@@ -2847,9 +3563,7 @@ def eightReferences_2560 : List (ClauseReference 52) := [
   .projected 21 124,
   .projected 21 125,
   .projected 21 126,
-  .projected 21 127]
-
-def eightReferences_2816 : List (ClauseReference 52) := [
+  .projected 21 127,
   .projected 22 0,
   .projected 22 1,
   .projected 22 2,
@@ -2890,7 +3604,30 @@ def eightReferences_2816 : List (ClauseReference 52) := [
   .projected 22 37,
   .projected 22 38,
   .projected 22 39,
-  .projected 22 40,
+  .projected 22 40]
+
+def eightModel_2773_2857 : Sat.Fmla := eightRefs_2773_2857.map eightInterpret
+
+theorem eightMap_2773_2857 : eightRefs_2773_2857.map eightInterpret = eightModel_2773_2857 := rfl
+
+theorem eightEq_2773_2857 : eightModel_2773_2857 = ThirteenPhaseSAT.eight_refutation.node_2773_2857 := by
+  rfl
+
+def eightRefs_2689_2857 : List (ClauseReference 52) := eightRefs_2689_2773 ++ eightRefs_2773_2857
+
+def eightModel_2689_2857 : Sat.Fmla := eightModel_2689_2773 ++ eightModel_2773_2857
+
+theorem eightMap_2689_2857 : eightRefs_2689_2857.map eightInterpret = eightModel_2689_2857 := by
+  change (eightRefs_2689_2773 ++ eightRefs_2773_2857).map eightInterpret = eightModel_2689_2773 ++ eightModel_2773_2857
+  rw [List.map_append, eightMap_2689_2773, eightMap_2773_2857]
+
+theorem eightEq_2689_2857 : eightModel_2689_2857 = ThirteenPhaseSAT.eight_refutation.node_2689_2857 := by
+  change eightModel_2689_2773 ++ eightModel_2773_2857 =
+    ThirteenPhaseSAT.eight_refutation.node_2689_2773 ++
+      ThirteenPhaseSAT.eight_refutation.node_2773_2857
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2689_2773 eightEq_2773_2857
+
+def eightRefs_2857_2941 : List (ClauseReference 52) := [
   .projected 22 41,
   .projected 22 42,
   .projected 22 43,
@@ -2974,7 +3711,16 @@ def eightReferences_2816 : List (ClauseReference 52) := [
   .projected 22 121,
   .projected 22 122,
   .projected 22 123,
-  .projected 22 124,
+  .projected 22 124]
+
+def eightModel_2857_2941 : Sat.Fmla := eightRefs_2857_2941.map eightInterpret
+
+theorem eightMap_2857_2941 : eightRefs_2857_2941.map eightInterpret = eightModel_2857_2941 := rfl
+
+theorem eightEq_2857_2941 : eightModel_2857_2941 = ThirteenPhaseSAT.eight_refutation.node_2857_2941 := by
+  rfl
+
+def eightRefs_2941_3025 : List (ClauseReference 52) := [
   .projected 22 125,
   .projected 22 126,
   .projected 22 127,
@@ -3058,7 +3804,44 @@ def eightReferences_2816 : List (ClauseReference 52) := [
   .projected 23 77,
   .projected 23 78,
   .projected 23 79,
-  .projected 23 80,
+  .projected 23 80]
+
+def eightModel_2941_3025 : Sat.Fmla := eightRefs_2941_3025.map eightInterpret
+
+theorem eightMap_2941_3025 : eightRefs_2941_3025.map eightInterpret = eightModel_2941_3025 := rfl
+
+theorem eightEq_2941_3025 : eightModel_2941_3025 = ThirteenPhaseSAT.eight_refutation.node_2941_3025 := by
+  rfl
+
+def eightRefs_2857_3025 : List (ClauseReference 52) := eightRefs_2857_2941 ++ eightRefs_2941_3025
+
+def eightModel_2857_3025 : Sat.Fmla := eightModel_2857_2941 ++ eightModel_2941_3025
+
+theorem eightMap_2857_3025 : eightRefs_2857_3025.map eightInterpret = eightModel_2857_3025 := by
+  change (eightRefs_2857_2941 ++ eightRefs_2941_3025).map eightInterpret = eightModel_2857_2941 ++ eightModel_2941_3025
+  rw [List.map_append, eightMap_2857_2941, eightMap_2941_3025]
+
+theorem eightEq_2857_3025 : eightModel_2857_3025 = ThirteenPhaseSAT.eight_refutation.node_2857_3025 := by
+  change eightModel_2857_2941 ++ eightModel_2941_3025 =
+    ThirteenPhaseSAT.eight_refutation.node_2857_2941 ++
+      ThirteenPhaseSAT.eight_refutation.node_2941_3025
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2857_2941 eightEq_2941_3025
+
+def eightRefs_2689_3025 : List (ClauseReference 52) := eightRefs_2689_2857 ++ eightRefs_2857_3025
+
+def eightModel_2689_3025 : Sat.Fmla := eightModel_2689_2857 ++ eightModel_2857_3025
+
+theorem eightMap_2689_3025 : eightRefs_2689_3025.map eightInterpret = eightModel_2689_3025 := by
+  change (eightRefs_2689_2857 ++ eightRefs_2857_3025).map eightInterpret = eightModel_2689_2857 ++ eightModel_2857_3025
+  rw [List.map_append, eightMap_2689_2857, eightMap_2857_3025]
+
+theorem eightEq_2689_3025 : eightModel_2689_3025 = ThirteenPhaseSAT.eight_refutation.node_2689_3025 := by
+  change eightModel_2689_2857 ++ eightModel_2857_3025 =
+    ThirteenPhaseSAT.eight_refutation.node_2689_2857 ++
+      ThirteenPhaseSAT.eight_refutation.node_2857_3025
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2689_2857 eightEq_2857_3025
+
+def eightRefs_3025_3109 : List (ClauseReference 52) := [
   .projected 23 81,
   .projected 23 82,
   .projected 23 83,
@@ -3105,9 +3888,7 @@ def eightReferences_2816 : List (ClauseReference 52) := [
   .projected 23 124,
   .projected 23 125,
   .projected 23 126,
-  .projected 23 127]
-
-def eightReferences_3072 : List (ClauseReference 52) := [
+  .projected 23 127,
   .projected 24 0,
   .projected 24 1,
   .projected 24 2,
@@ -3144,7 +3925,16 @@ def eightReferences_3072 : List (ClauseReference 52) := [
   .projected 24 33,
   .projected 24 34,
   .projected 24 35,
-  .projected 24 36,
+  .projected 24 36]
+
+def eightModel_3025_3109 : Sat.Fmla := eightRefs_3025_3109.map eightInterpret
+
+theorem eightMap_3025_3109 : eightRefs_3025_3109.map eightInterpret = eightModel_3025_3109 := rfl
+
+theorem eightEq_3025_3109 : eightModel_3025_3109 = ThirteenPhaseSAT.eight_refutation.node_3025_3109 := by
+  rfl
+
+def eightRefs_3109_3193 : List (ClauseReference 52) := [
   .projected 24 37,
   .projected 24 38,
   .projected 24 39,
@@ -3228,7 +4018,30 @@ def eightReferences_3072 : List (ClauseReference 52) := [
   .projected 24 117,
   .projected 24 118,
   .projected 24 119,
-  .projected 24 120,
+  .projected 24 120]
+
+def eightModel_3109_3193 : Sat.Fmla := eightRefs_3109_3193.map eightInterpret
+
+theorem eightMap_3109_3193 : eightRefs_3109_3193.map eightInterpret = eightModel_3109_3193 := rfl
+
+theorem eightEq_3109_3193 : eightModel_3109_3193 = ThirteenPhaseSAT.eight_refutation.node_3109_3193 := by
+  rfl
+
+def eightRefs_3025_3193 : List (ClauseReference 52) := eightRefs_3025_3109 ++ eightRefs_3109_3193
+
+def eightModel_3025_3193 : Sat.Fmla := eightModel_3025_3109 ++ eightModel_3109_3193
+
+theorem eightMap_3025_3193 : eightRefs_3025_3193.map eightInterpret = eightModel_3025_3193 := by
+  change (eightRefs_3025_3109 ++ eightRefs_3109_3193).map eightInterpret = eightModel_3025_3109 ++ eightModel_3109_3193
+  rw [List.map_append, eightMap_3025_3109, eightMap_3109_3193]
+
+theorem eightEq_3025_3193 : eightModel_3025_3193 = ThirteenPhaseSAT.eight_refutation.node_3025_3193 := by
+  change eightModel_3025_3109 ++ eightModel_3109_3193 =
+    ThirteenPhaseSAT.eight_refutation.node_3025_3109 ++
+      ThirteenPhaseSAT.eight_refutation.node_3109_3193
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3025_3109 eightEq_3109_3193
+
+def eightRefs_3193_3277 : List (ClauseReference 52) := [
   .projected 24 121,
   .projected 24 122,
   .projected 24 123,
@@ -3312,7 +4125,16 @@ def eightReferences_3072 : List (ClauseReference 52) := [
   .projected 25 73,
   .projected 25 74,
   .projected 25 75,
-  .projected 25 76,
+  .projected 25 76]
+
+def eightModel_3193_3277 : Sat.Fmla := eightRefs_3193_3277.map eightInterpret
+
+theorem eightMap_3193_3277 : eightRefs_3193_3277.map eightInterpret = eightModel_3193_3277 := rfl
+
+theorem eightEq_3193_3277 : eightModel_3193_3277 = ThirteenPhaseSAT.eight_refutation.node_3193_3277 := by
+  rfl
+
+def eightRefs_3277_3361 : List (ClauseReference 52) := [
   .projected 25 77,
   .projected 25 78,
   .projected 25 79,
@@ -3363,9 +4185,7 @@ def eightReferences_3072 : List (ClauseReference 52) := [
   .projected 25 124,
   .projected 25 125,
   .projected 25 126,
-  .projected 25 127]
-
-def eightReferences_3328 : List (ClauseReference 52) := [
+  .projected 25 127,
   .projected 26 0,
   .projected 26 1,
   .projected 26 2,
@@ -3398,7 +4218,58 @@ def eightReferences_3328 : List (ClauseReference 52) := [
   .projected 26 29,
   .projected 26 30,
   .projected 26 31,
-  .projected 26 32,
+  .projected 26 32]
+
+def eightModel_3277_3361 : Sat.Fmla := eightRefs_3277_3361.map eightInterpret
+
+theorem eightMap_3277_3361 : eightRefs_3277_3361.map eightInterpret = eightModel_3277_3361 := rfl
+
+theorem eightEq_3277_3361 : eightModel_3277_3361 = ThirteenPhaseSAT.eight_refutation.node_3277_3361 := by
+  rfl
+
+def eightRefs_3193_3361 : List (ClauseReference 52) := eightRefs_3193_3277 ++ eightRefs_3277_3361
+
+def eightModel_3193_3361 : Sat.Fmla := eightModel_3193_3277 ++ eightModel_3277_3361
+
+theorem eightMap_3193_3361 : eightRefs_3193_3361.map eightInterpret = eightModel_3193_3361 := by
+  change (eightRefs_3193_3277 ++ eightRefs_3277_3361).map eightInterpret = eightModel_3193_3277 ++ eightModel_3277_3361
+  rw [List.map_append, eightMap_3193_3277, eightMap_3277_3361]
+
+theorem eightEq_3193_3361 : eightModel_3193_3361 = ThirteenPhaseSAT.eight_refutation.node_3193_3361 := by
+  change eightModel_3193_3277 ++ eightModel_3277_3361 =
+    ThirteenPhaseSAT.eight_refutation.node_3193_3277 ++
+      ThirteenPhaseSAT.eight_refutation.node_3277_3361
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3193_3277 eightEq_3277_3361
+
+def eightRefs_3025_3361 : List (ClauseReference 52) := eightRefs_3025_3193 ++ eightRefs_3193_3361
+
+def eightModel_3025_3361 : Sat.Fmla := eightModel_3025_3193 ++ eightModel_3193_3361
+
+theorem eightMap_3025_3361 : eightRefs_3025_3361.map eightInterpret = eightModel_3025_3361 := by
+  change (eightRefs_3025_3193 ++ eightRefs_3193_3361).map eightInterpret = eightModel_3025_3193 ++ eightModel_3193_3361
+  rw [List.map_append, eightMap_3025_3193, eightMap_3193_3361]
+
+theorem eightEq_3025_3361 : eightModel_3025_3361 = ThirteenPhaseSAT.eight_refutation.node_3025_3361 := by
+  change eightModel_3025_3193 ++ eightModel_3193_3361 =
+    ThirteenPhaseSAT.eight_refutation.node_3025_3193 ++
+      ThirteenPhaseSAT.eight_refutation.node_3193_3361
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3025_3193 eightEq_3193_3361
+
+def eightRefs_2689_3361 : List (ClauseReference 52) := eightRefs_2689_3025 ++ eightRefs_3025_3361
+
+def eightModel_2689_3361 : Sat.Fmla := eightModel_2689_3025 ++ eightModel_3025_3361
+
+theorem eightMap_2689_3361 : eightRefs_2689_3361.map eightInterpret = eightModel_2689_3361 := by
+  change (eightRefs_2689_3025 ++ eightRefs_3025_3361).map eightInterpret = eightModel_2689_3025 ++ eightModel_3025_3361
+  rw [List.map_append, eightMap_2689_3025, eightMap_3025_3361]
+
+theorem eightEq_2689_3361 : eightModel_2689_3361 = ThirteenPhaseSAT.eight_refutation.node_2689_3361 := by
+  change eightModel_2689_3025 ++ eightModel_3025_3361 =
+    ThirteenPhaseSAT.eight_refutation.node_2689_3025 ++
+      ThirteenPhaseSAT.eight_refutation.node_3025_3361
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2689_3025 eightEq_3025_3361
+
+def eightRefs_3361_3445 : List (ClauseReference 52) := [
   .projected 26 33,
   .projected 26 34,
   .projected 26 35,
@@ -3482,7 +4353,16 @@ def eightReferences_3328 : List (ClauseReference 52) := [
   .projected 26 113,
   .projected 26 114,
   .projected 26 115,
-  .projected 26 116,
+  .projected 26 116]
+
+def eightModel_3361_3445 : Sat.Fmla := eightRefs_3361_3445.map eightInterpret
+
+theorem eightMap_3361_3445 : eightRefs_3361_3445.map eightInterpret = eightModel_3361_3445 := rfl
+
+theorem eightEq_3361_3445 : eightModel_3361_3445 = ThirteenPhaseSAT.eight_refutation.node_3361_3445 := by
+  rfl
+
+def eightRefs_3445_3529 : List (ClauseReference 52) := [
   .projected 26 117,
   .projected 26 118,
   .projected 26 119,
@@ -3566,7 +4446,30 @@ def eightReferences_3328 : List (ClauseReference 52) := [
   .projected 27 69,
   .projected 27 70,
   .projected 27 71,
-  .projected 27 72,
+  .projected 27 72]
+
+def eightModel_3445_3529 : Sat.Fmla := eightRefs_3445_3529.map eightInterpret
+
+theorem eightMap_3445_3529 : eightRefs_3445_3529.map eightInterpret = eightModel_3445_3529 := rfl
+
+theorem eightEq_3445_3529 : eightModel_3445_3529 = ThirteenPhaseSAT.eight_refutation.node_3445_3529 := by
+  rfl
+
+def eightRefs_3361_3529 : List (ClauseReference 52) := eightRefs_3361_3445 ++ eightRefs_3445_3529
+
+def eightModel_3361_3529 : Sat.Fmla := eightModel_3361_3445 ++ eightModel_3445_3529
+
+theorem eightMap_3361_3529 : eightRefs_3361_3529.map eightInterpret = eightModel_3361_3529 := by
+  change (eightRefs_3361_3445 ++ eightRefs_3445_3529).map eightInterpret = eightModel_3361_3445 ++ eightModel_3445_3529
+  rw [List.map_append, eightMap_3361_3445, eightMap_3445_3529]
+
+theorem eightEq_3361_3529 : eightModel_3361_3529 = ThirteenPhaseSAT.eight_refutation.node_3361_3529 := by
+  change eightModel_3361_3445 ++ eightModel_3445_3529 =
+    ThirteenPhaseSAT.eight_refutation.node_3361_3445 ++
+      ThirteenPhaseSAT.eight_refutation.node_3445_3529
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3361_3445 eightEq_3445_3529
+
+def eightRefs_3529_3613 : List (ClauseReference 52) := [
   .projected 27 73,
   .projected 27 74,
   .projected 27 75,
@@ -3621,9 +4524,7 @@ def eightReferences_3328 : List (ClauseReference 52) := [
   .projected 27 124,
   .projected 27 125,
   .projected 27 126,
-  .projected 27 127]
-
-def eightReferences_3584 : List (ClauseReference 52) := [
+  .projected 27 127,
   .projected 28 0,
   .projected 28 1,
   .projected 28 2,
@@ -3652,7 +4553,16 @@ def eightReferences_3584 : List (ClauseReference 52) := [
   .projected 28 25,
   .projected 28 26,
   .projected 28 27,
-  .projected 28 28,
+  .projected 28 28]
+
+def eightModel_3529_3613 : Sat.Fmla := eightRefs_3529_3613.map eightInterpret
+
+theorem eightMap_3529_3613 : eightRefs_3529_3613.map eightInterpret = eightModel_3529_3613 := rfl
+
+theorem eightEq_3529_3613 : eightModel_3529_3613 = ThirteenPhaseSAT.eight_refutation.node_3529_3613 := by
+  rfl
+
+def eightRefs_3613_3697 : List (ClauseReference 52) := [
   .projected 28 29,
   .projected 28 30,
   .projected 28 31,
@@ -3736,7 +4646,44 @@ def eightReferences_3584 : List (ClauseReference 52) := [
   .projected 28 109,
   .projected 28 110,
   .projected 28 111,
-  .projected 28 112,
+  .projected 28 112]
+
+def eightModel_3613_3697 : Sat.Fmla := eightRefs_3613_3697.map eightInterpret
+
+theorem eightMap_3613_3697 : eightRefs_3613_3697.map eightInterpret = eightModel_3613_3697 := rfl
+
+theorem eightEq_3613_3697 : eightModel_3613_3697 = ThirteenPhaseSAT.eight_refutation.node_3613_3697 := by
+  rfl
+
+def eightRefs_3529_3697 : List (ClauseReference 52) := eightRefs_3529_3613 ++ eightRefs_3613_3697
+
+def eightModel_3529_3697 : Sat.Fmla := eightModel_3529_3613 ++ eightModel_3613_3697
+
+theorem eightMap_3529_3697 : eightRefs_3529_3697.map eightInterpret = eightModel_3529_3697 := by
+  change (eightRefs_3529_3613 ++ eightRefs_3613_3697).map eightInterpret = eightModel_3529_3613 ++ eightModel_3613_3697
+  rw [List.map_append, eightMap_3529_3613, eightMap_3613_3697]
+
+theorem eightEq_3529_3697 : eightModel_3529_3697 = ThirteenPhaseSAT.eight_refutation.node_3529_3697 := by
+  change eightModel_3529_3613 ++ eightModel_3613_3697 =
+    ThirteenPhaseSAT.eight_refutation.node_3529_3613 ++
+      ThirteenPhaseSAT.eight_refutation.node_3613_3697
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3529_3613 eightEq_3613_3697
+
+def eightRefs_3361_3697 : List (ClauseReference 52) := eightRefs_3361_3529 ++ eightRefs_3529_3697
+
+def eightModel_3361_3697 : Sat.Fmla := eightModel_3361_3529 ++ eightModel_3529_3697
+
+theorem eightMap_3361_3697 : eightRefs_3361_3697.map eightInterpret = eightModel_3361_3697 := by
+  change (eightRefs_3361_3529 ++ eightRefs_3529_3697).map eightInterpret = eightModel_3361_3529 ++ eightModel_3529_3697
+  rw [List.map_append, eightMap_3361_3529, eightMap_3529_3697]
+
+theorem eightEq_3361_3697 : eightModel_3361_3697 = ThirteenPhaseSAT.eight_refutation.node_3361_3697 := by
+  change eightModel_3361_3529 ++ eightModel_3529_3697 =
+    ThirteenPhaseSAT.eight_refutation.node_3361_3529 ++
+      ThirteenPhaseSAT.eight_refutation.node_3529_3697
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3361_3529 eightEq_3529_3697
+
+def eightRefs_3697_3781 : List (ClauseReference 52) := [
   .projected 28 113,
   .projected 28 114,
   .projected 28 115,
@@ -3820,7 +4767,16 @@ def eightReferences_3584 : List (ClauseReference 52) := [
   .projected 29 65,
   .projected 29 66,
   .projected 29 67,
-  .projected 29 68,
+  .projected 29 68]
+
+def eightModel_3697_3781 : Sat.Fmla := eightRefs_3697_3781.map eightInterpret
+
+theorem eightMap_3697_3781 : eightRefs_3697_3781.map eightInterpret = eightModel_3697_3781 := rfl
+
+theorem eightEq_3697_3781 : eightModel_3697_3781 = ThirteenPhaseSAT.eight_refutation.node_3697_3781 := by
+  rfl
+
+def eightRefs_3781_3865 : List (ClauseReference 52) := [
   .projected 29 69,
   .projected 29 70,
   .projected 29 71,
@@ -3879,9 +4835,7 @@ def eightReferences_3584 : List (ClauseReference 52) := [
   .projected 29 124,
   .projected 29 125,
   .projected 29 126,
-  .projected 29 127]
-
-def eightReferences_3840 : List (ClauseReference 52) := [
+  .projected 29 127,
   .projected 30 0,
   .projected 30 1,
   .projected 30 2,
@@ -3906,7 +4860,30 @@ def eightReferences_3840 : List (ClauseReference 52) := [
   .projected 30 21,
   .projected 30 22,
   .projected 30 23,
-  .projected 30 24,
+  .projected 30 24]
+
+def eightModel_3781_3865 : Sat.Fmla := eightRefs_3781_3865.map eightInterpret
+
+theorem eightMap_3781_3865 : eightRefs_3781_3865.map eightInterpret = eightModel_3781_3865 := rfl
+
+theorem eightEq_3781_3865 : eightModel_3781_3865 = ThirteenPhaseSAT.eight_refutation.node_3781_3865 := by
+  rfl
+
+def eightRefs_3697_3865 : List (ClauseReference 52) := eightRefs_3697_3781 ++ eightRefs_3781_3865
+
+def eightModel_3697_3865 : Sat.Fmla := eightModel_3697_3781 ++ eightModel_3781_3865
+
+theorem eightMap_3697_3865 : eightRefs_3697_3865.map eightInterpret = eightModel_3697_3865 := by
+  change (eightRefs_3697_3781 ++ eightRefs_3781_3865).map eightInterpret = eightModel_3697_3781 ++ eightModel_3781_3865
+  rw [List.map_append, eightMap_3697_3781, eightMap_3781_3865]
+
+theorem eightEq_3697_3865 : eightModel_3697_3865 = ThirteenPhaseSAT.eight_refutation.node_3697_3865 := by
+  change eightModel_3697_3781 ++ eightModel_3781_3865 =
+    ThirteenPhaseSAT.eight_refutation.node_3697_3781 ++
+      ThirteenPhaseSAT.eight_refutation.node_3781_3865
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3697_3781 eightEq_3781_3865
+
+def eightRefs_3865_3949 : List (ClauseReference 52) := [
   .projected 30 25,
   .projected 30 26,
   .projected 30 27,
@@ -3990,7 +4967,16 @@ def eightReferences_3840 : List (ClauseReference 52) := [
   .projected 30 105,
   .projected 30 106,
   .projected 30 107,
-  .projected 30 108,
+  .projected 30 108]
+
+def eightModel_3865_3949 : Sat.Fmla := eightRefs_3865_3949.map eightInterpret
+
+theorem eightMap_3865_3949 : eightRefs_3865_3949.map eightInterpret = eightModel_3865_3949 := rfl
+
+theorem eightEq_3865_3949 : eightModel_3865_3949 = ThirteenPhaseSAT.eight_refutation.node_3865_3949 := by
+  rfl
+
+def eightRefs_3949_4033 : List (ClauseReference 52) := [
   .projected 30 109,
   .projected 30 110,
   .projected 30 111,
@@ -4074,7 +5060,72 @@ def eightReferences_3840 : List (ClauseReference 52) := [
   .projected 31 61,
   .projected 31 62,
   .projected 31 63,
-  .projected 31 64,
+  .projected 31 64]
+
+def eightModel_3949_4033 : Sat.Fmla := eightRefs_3949_4033.map eightInterpret
+
+theorem eightMap_3949_4033 : eightRefs_3949_4033.map eightInterpret = eightModel_3949_4033 := rfl
+
+theorem eightEq_3949_4033 : eightModel_3949_4033 = ThirteenPhaseSAT.eight_refutation.node_3949_4033 := by
+  rfl
+
+def eightRefs_3865_4033 : List (ClauseReference 52) := eightRefs_3865_3949 ++ eightRefs_3949_4033
+
+def eightModel_3865_4033 : Sat.Fmla := eightModel_3865_3949 ++ eightModel_3949_4033
+
+theorem eightMap_3865_4033 : eightRefs_3865_4033.map eightInterpret = eightModel_3865_4033 := by
+  change (eightRefs_3865_3949 ++ eightRefs_3949_4033).map eightInterpret = eightModel_3865_3949 ++ eightModel_3949_4033
+  rw [List.map_append, eightMap_3865_3949, eightMap_3949_4033]
+
+theorem eightEq_3865_4033 : eightModel_3865_4033 = ThirteenPhaseSAT.eight_refutation.node_3865_4033 := by
+  change eightModel_3865_3949 ++ eightModel_3949_4033 =
+    ThirteenPhaseSAT.eight_refutation.node_3865_3949 ++
+      ThirteenPhaseSAT.eight_refutation.node_3949_4033
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3865_3949 eightEq_3949_4033
+
+def eightRefs_3697_4033 : List (ClauseReference 52) := eightRefs_3697_3865 ++ eightRefs_3865_4033
+
+def eightModel_3697_4033 : Sat.Fmla := eightModel_3697_3865 ++ eightModel_3865_4033
+
+theorem eightMap_3697_4033 : eightRefs_3697_4033.map eightInterpret = eightModel_3697_4033 := by
+  change (eightRefs_3697_3865 ++ eightRefs_3865_4033).map eightInterpret = eightModel_3697_3865 ++ eightModel_3865_4033
+  rw [List.map_append, eightMap_3697_3865, eightMap_3865_4033]
+
+theorem eightEq_3697_4033 : eightModel_3697_4033 = ThirteenPhaseSAT.eight_refutation.node_3697_4033 := by
+  change eightModel_3697_3865 ++ eightModel_3865_4033 =
+    ThirteenPhaseSAT.eight_refutation.node_3697_3865 ++
+      ThirteenPhaseSAT.eight_refutation.node_3865_4033
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3697_3865 eightEq_3865_4033
+
+def eightRefs_3361_4033 : List (ClauseReference 52) := eightRefs_3361_3697 ++ eightRefs_3697_4033
+
+def eightModel_3361_4033 : Sat.Fmla := eightModel_3361_3697 ++ eightModel_3697_4033
+
+theorem eightMap_3361_4033 : eightRefs_3361_4033.map eightInterpret = eightModel_3361_4033 := by
+  change (eightRefs_3361_3697 ++ eightRefs_3697_4033).map eightInterpret = eightModel_3361_3697 ++ eightModel_3697_4033
+  rw [List.map_append, eightMap_3361_3697, eightMap_3697_4033]
+
+theorem eightEq_3361_4033 : eightModel_3361_4033 = ThirteenPhaseSAT.eight_refutation.node_3361_4033 := by
+  change eightModel_3361_3697 ++ eightModel_3697_4033 =
+    ThirteenPhaseSAT.eight_refutation.node_3361_3697 ++
+      ThirteenPhaseSAT.eight_refutation.node_3697_4033
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_3361_3697 eightEq_3697_4033
+
+def eightRefs_2689_4033 : List (ClauseReference 52) := eightRefs_2689_3361 ++ eightRefs_3361_4033
+
+def eightModel_2689_4033 : Sat.Fmla := eightModel_2689_3361 ++ eightModel_3361_4033
+
+theorem eightMap_2689_4033 : eightRefs_2689_4033.map eightInterpret = eightModel_2689_4033 := by
+  change (eightRefs_2689_3361 ++ eightRefs_3361_4033).map eightInterpret = eightModel_2689_3361 ++ eightModel_3361_4033
+  rw [List.map_append, eightMap_2689_3361, eightMap_3361_4033]
+
+theorem eightEq_2689_4033 : eightModel_2689_4033 = ThirteenPhaseSAT.eight_refutation.node_2689_4033 := by
+  change eightModel_2689_3361 ++ eightModel_3361_4033 =
+    ThirteenPhaseSAT.eight_refutation.node_2689_3361 ++
+      ThirteenPhaseSAT.eight_refutation.node_3361_4033
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2689_3361 eightEq_3361_4033
+
+def eightRefs_4033_4117 : List (ClauseReference 52) := [
   .projected 31 65,
   .projected 31 66,
   .projected 31 67,
@@ -4137,9 +5188,7 @@ def eightReferences_3840 : List (ClauseReference 52) := [
   .projected 31 124,
   .projected 31 125,
   .projected 31 126,
-  .projected 31 127]
-
-def eightReferences_4096 : List (ClauseReference 52) := [
+  .projected 31 127,
   .projected 32 0,
   .projected 32 1,
   .projected 32 2,
@@ -4160,7 +5209,16 @@ def eightReferences_4096 : List (ClauseReference 52) := [
   .projected 32 17,
   .projected 32 18,
   .projected 32 19,
-  .projected 32 20,
+  .projected 32 20]
+
+def eightModel_4033_4117 : Sat.Fmla := eightRefs_4033_4117.map eightInterpret
+
+theorem eightMap_4033_4117 : eightRefs_4033_4117.map eightInterpret = eightModel_4033_4117 := rfl
+
+theorem eightEq_4033_4117 : eightModel_4033_4117 = ThirteenPhaseSAT.eight_refutation.node_4033_4117 := by
+  rfl
+
+def eightRefs_4117_4201 : List (ClauseReference 52) := [
   .projected 32 21,
   .projected 32 22,
   .projected 32 23,
@@ -4244,7 +5302,30 @@ def eightReferences_4096 : List (ClauseReference 52) := [
   .projected 32 101,
   .projected 32 102,
   .projected 32 103,
-  .projected 32 104,
+  .projected 32 104]
+
+def eightModel_4117_4201 : Sat.Fmla := eightRefs_4117_4201.map eightInterpret
+
+theorem eightMap_4117_4201 : eightRefs_4117_4201.map eightInterpret = eightModel_4117_4201 := rfl
+
+theorem eightEq_4117_4201 : eightModel_4117_4201 = ThirteenPhaseSAT.eight_refutation.node_4117_4201 := by
+  rfl
+
+def eightRefs_4033_4201 : List (ClauseReference 52) := eightRefs_4033_4117 ++ eightRefs_4117_4201
+
+def eightModel_4033_4201 : Sat.Fmla := eightModel_4033_4117 ++ eightModel_4117_4201
+
+theorem eightMap_4033_4201 : eightRefs_4033_4201.map eightInterpret = eightModel_4033_4201 := by
+  change (eightRefs_4033_4117 ++ eightRefs_4117_4201).map eightInterpret = eightModel_4033_4117 ++ eightModel_4117_4201
+  rw [List.map_append, eightMap_4033_4117, eightMap_4117_4201]
+
+theorem eightEq_4033_4201 : eightModel_4033_4201 = ThirteenPhaseSAT.eight_refutation.node_4033_4201 := by
+  change eightModel_4033_4117 ++ eightModel_4117_4201 =
+    ThirteenPhaseSAT.eight_refutation.node_4033_4117 ++
+      ThirteenPhaseSAT.eight_refutation.node_4117_4201
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4033_4117 eightEq_4117_4201
+
+def eightRefs_4201_4285 : List (ClauseReference 52) := [
   .projected 32 105,
   .projected 32 106,
   .projected 32 107,
@@ -4328,7 +5409,16 @@ def eightReferences_4096 : List (ClauseReference 52) := [
   .projected 33 57,
   .projected 33 58,
   .projected 33 59,
-  .projected 33 60,
+  .projected 33 60]
+
+def eightModel_4201_4285 : Sat.Fmla := eightRefs_4201_4285.map eightInterpret
+
+theorem eightMap_4201_4285 : eightRefs_4201_4285.map eightInterpret = eightModel_4201_4285 := rfl
+
+theorem eightEq_4201_4285 : eightModel_4201_4285 = ThirteenPhaseSAT.eight_refutation.node_4201_4285 := by
+  rfl
+
+def eightRefs_4285_4369 : List (ClauseReference 52) := [
   .projected 33 61,
   .projected 33 62,
   .projected 33 63,
@@ -4395,9 +5485,7 @@ def eightReferences_4096 : List (ClauseReference 52) := [
   .projected 33 124,
   .projected 33 125,
   .projected 33 126,
-  .projected 33 127]
-
-def eightReferences_4352 : List (ClauseReference 52) := [
+  .projected 33 127,
   .projected 34 0,
   .projected 34 1,
   .projected 34 2,
@@ -4414,7 +5502,44 @@ def eightReferences_4352 : List (ClauseReference 52) := [
   .projected 34 13,
   .projected 34 14,
   .projected 34 15,
-  .projected 34 16,
+  .projected 34 16]
+
+def eightModel_4285_4369 : Sat.Fmla := eightRefs_4285_4369.map eightInterpret
+
+theorem eightMap_4285_4369 : eightRefs_4285_4369.map eightInterpret = eightModel_4285_4369 := rfl
+
+theorem eightEq_4285_4369 : eightModel_4285_4369 = ThirteenPhaseSAT.eight_refutation.node_4285_4369 := by
+  rfl
+
+def eightRefs_4201_4369 : List (ClauseReference 52) := eightRefs_4201_4285 ++ eightRefs_4285_4369
+
+def eightModel_4201_4369 : Sat.Fmla := eightModel_4201_4285 ++ eightModel_4285_4369
+
+theorem eightMap_4201_4369 : eightRefs_4201_4369.map eightInterpret = eightModel_4201_4369 := by
+  change (eightRefs_4201_4285 ++ eightRefs_4285_4369).map eightInterpret = eightModel_4201_4285 ++ eightModel_4285_4369
+  rw [List.map_append, eightMap_4201_4285, eightMap_4285_4369]
+
+theorem eightEq_4201_4369 : eightModel_4201_4369 = ThirteenPhaseSAT.eight_refutation.node_4201_4369 := by
+  change eightModel_4201_4285 ++ eightModel_4285_4369 =
+    ThirteenPhaseSAT.eight_refutation.node_4201_4285 ++
+      ThirteenPhaseSAT.eight_refutation.node_4285_4369
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4201_4285 eightEq_4285_4369
+
+def eightRefs_4033_4369 : List (ClauseReference 52) := eightRefs_4033_4201 ++ eightRefs_4201_4369
+
+def eightModel_4033_4369 : Sat.Fmla := eightModel_4033_4201 ++ eightModel_4201_4369
+
+theorem eightMap_4033_4369 : eightRefs_4033_4369.map eightInterpret = eightModel_4033_4369 := by
+  change (eightRefs_4033_4201 ++ eightRefs_4201_4369).map eightInterpret = eightModel_4033_4201 ++ eightModel_4201_4369
+  rw [List.map_append, eightMap_4033_4201, eightMap_4201_4369]
+
+theorem eightEq_4033_4369 : eightModel_4033_4369 = ThirteenPhaseSAT.eight_refutation.node_4033_4369 := by
+  change eightModel_4033_4201 ++ eightModel_4201_4369 =
+    ThirteenPhaseSAT.eight_refutation.node_4033_4201 ++
+      ThirteenPhaseSAT.eight_refutation.node_4201_4369
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4033_4201 eightEq_4201_4369
+
+def eightRefs_4369_4453 : List (ClauseReference 52) := [
   .projected 34 17,
   .projected 34 18,
   .projected 34 19,
@@ -4498,7 +5623,16 @@ def eightReferences_4352 : List (ClauseReference 52) := [
   .projected 34 97,
   .projected 34 98,
   .projected 34 99,
-  .projected 34 100,
+  .projected 34 100]
+
+def eightModel_4369_4453 : Sat.Fmla := eightRefs_4369_4453.map eightInterpret
+
+theorem eightMap_4369_4453 : eightRefs_4369_4453.map eightInterpret = eightModel_4369_4453 := rfl
+
+theorem eightEq_4369_4453 : eightModel_4369_4453 = ThirteenPhaseSAT.eight_refutation.node_4369_4453 := by
+  rfl
+
+def eightRefs_4453_4537 : List (ClauseReference 52) := [
   .projected 34 101,
   .projected 34 102,
   .projected 34 103,
@@ -4582,7 +5716,30 @@ def eightReferences_4352 : List (ClauseReference 52) := [
   .projected 35 53,
   .projected 35 54,
   .projected 35 55,
-  .projected 35 56,
+  .projected 35 56]
+
+def eightModel_4453_4537 : Sat.Fmla := eightRefs_4453_4537.map eightInterpret
+
+theorem eightMap_4453_4537 : eightRefs_4453_4537.map eightInterpret = eightModel_4453_4537 := rfl
+
+theorem eightEq_4453_4537 : eightModel_4453_4537 = ThirteenPhaseSAT.eight_refutation.node_4453_4537 := by
+  rfl
+
+def eightRefs_4369_4537 : List (ClauseReference 52) := eightRefs_4369_4453 ++ eightRefs_4453_4537
+
+def eightModel_4369_4537 : Sat.Fmla := eightModel_4369_4453 ++ eightModel_4453_4537
+
+theorem eightMap_4369_4537 : eightRefs_4369_4537.map eightInterpret = eightModel_4369_4537 := by
+  change (eightRefs_4369_4453 ++ eightRefs_4453_4537).map eightInterpret = eightModel_4369_4453 ++ eightModel_4453_4537
+  rw [List.map_append, eightMap_4369_4453, eightMap_4453_4537]
+
+theorem eightEq_4369_4537 : eightModel_4369_4537 = ThirteenPhaseSAT.eight_refutation.node_4369_4537 := by
+  change eightModel_4369_4453 ++ eightModel_4453_4537 =
+    ThirteenPhaseSAT.eight_refutation.node_4369_4453 ++
+      ThirteenPhaseSAT.eight_refutation.node_4453_4537
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4369_4453 eightEq_4453_4537
+
+def eightRefs_4537_4621 : List (ClauseReference 52) := [
   .projected 35 57,
   .projected 35 58,
   .projected 35 59,
@@ -4653,9 +5810,7 @@ def eightReferences_4352 : List (ClauseReference 52) := [
   .projected 35 124,
   .projected 35 125,
   .projected 35 126,
-  .projected 35 127]
-
-def eightReferences_4608 : List (ClauseReference 52) := [
+  .projected 35 127,
   .projected 36 0,
   .projected 36 1,
   .projected 36 2,
@@ -4668,7 +5823,16 @@ def eightReferences_4608 : List (ClauseReference 52) := [
   .projected 36 9,
   .projected 36 10,
   .projected 36 11,
-  .projected 36 12,
+  .projected 36 12]
+
+def eightModel_4537_4621 : Sat.Fmla := eightRefs_4537_4621.map eightInterpret
+
+theorem eightMap_4537_4621 : eightRefs_4537_4621.map eightInterpret = eightModel_4537_4621 := rfl
+
+theorem eightEq_4537_4621 : eightModel_4537_4621 = ThirteenPhaseSAT.eight_refutation.node_4537_4621 := by
+  rfl
+
+def eightRefs_4621_4705 : List (ClauseReference 52) := [
   .projected 36 13,
   .projected 36 14,
   .projected 36 15,
@@ -4752,7 +5916,58 @@ def eightReferences_4608 : List (ClauseReference 52) := [
   .projected 36 93,
   .projected 36 94,
   .projected 36 95,
-  .projected 36 96,
+  .projected 36 96]
+
+def eightModel_4621_4705 : Sat.Fmla := eightRefs_4621_4705.map eightInterpret
+
+theorem eightMap_4621_4705 : eightRefs_4621_4705.map eightInterpret = eightModel_4621_4705 := rfl
+
+theorem eightEq_4621_4705 : eightModel_4621_4705 = ThirteenPhaseSAT.eight_refutation.node_4621_4705 := by
+  rfl
+
+def eightRefs_4537_4705 : List (ClauseReference 52) := eightRefs_4537_4621 ++ eightRefs_4621_4705
+
+def eightModel_4537_4705 : Sat.Fmla := eightModel_4537_4621 ++ eightModel_4621_4705
+
+theorem eightMap_4537_4705 : eightRefs_4537_4705.map eightInterpret = eightModel_4537_4705 := by
+  change (eightRefs_4537_4621 ++ eightRefs_4621_4705).map eightInterpret = eightModel_4537_4621 ++ eightModel_4621_4705
+  rw [List.map_append, eightMap_4537_4621, eightMap_4621_4705]
+
+theorem eightEq_4537_4705 : eightModel_4537_4705 = ThirteenPhaseSAT.eight_refutation.node_4537_4705 := by
+  change eightModel_4537_4621 ++ eightModel_4621_4705 =
+    ThirteenPhaseSAT.eight_refutation.node_4537_4621 ++
+      ThirteenPhaseSAT.eight_refutation.node_4621_4705
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4537_4621 eightEq_4621_4705
+
+def eightRefs_4369_4705 : List (ClauseReference 52) := eightRefs_4369_4537 ++ eightRefs_4537_4705
+
+def eightModel_4369_4705 : Sat.Fmla := eightModel_4369_4537 ++ eightModel_4537_4705
+
+theorem eightMap_4369_4705 : eightRefs_4369_4705.map eightInterpret = eightModel_4369_4705 := by
+  change (eightRefs_4369_4537 ++ eightRefs_4537_4705).map eightInterpret = eightModel_4369_4537 ++ eightModel_4537_4705
+  rw [List.map_append, eightMap_4369_4537, eightMap_4537_4705]
+
+theorem eightEq_4369_4705 : eightModel_4369_4705 = ThirteenPhaseSAT.eight_refutation.node_4369_4705 := by
+  change eightModel_4369_4537 ++ eightModel_4537_4705 =
+    ThirteenPhaseSAT.eight_refutation.node_4369_4537 ++
+      ThirteenPhaseSAT.eight_refutation.node_4537_4705
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4369_4537 eightEq_4537_4705
+
+def eightRefs_4033_4705 : List (ClauseReference 52) := eightRefs_4033_4369 ++ eightRefs_4369_4705
+
+def eightModel_4033_4705 : Sat.Fmla := eightModel_4033_4369 ++ eightModel_4369_4705
+
+theorem eightMap_4033_4705 : eightRefs_4033_4705.map eightInterpret = eightModel_4033_4705 := by
+  change (eightRefs_4033_4369 ++ eightRefs_4369_4705).map eightInterpret = eightModel_4033_4369 ++ eightModel_4369_4705
+  rw [List.map_append, eightMap_4033_4369, eightMap_4369_4705]
+
+theorem eightEq_4033_4705 : eightModel_4033_4705 = ThirteenPhaseSAT.eight_refutation.node_4033_4705 := by
+  change eightModel_4033_4369 ++ eightModel_4369_4705 =
+    ThirteenPhaseSAT.eight_refutation.node_4033_4369 ++
+      ThirteenPhaseSAT.eight_refutation.node_4369_4705
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4033_4369 eightEq_4369_4705
+
+def eightRefs_4705_4789 : List (ClauseReference 52) := [
   .projected 36 97,
   .projected 36 98,
   .projected 36 99,
@@ -4836,7 +6051,16 @@ def eightReferences_4608 : List (ClauseReference 52) := [
   .projected 37 49,
   .projected 37 50,
   .projected 37 51,
-  .projected 37 52,
+  .projected 37 52]
+
+def eightModel_4705_4789 : Sat.Fmla := eightRefs_4705_4789.map eightInterpret
+
+theorem eightMap_4705_4789 : eightRefs_4705_4789.map eightInterpret = eightModel_4705_4789 := rfl
+
+theorem eightEq_4705_4789 : eightModel_4705_4789 = ThirteenPhaseSAT.eight_refutation.node_4705_4789 := by
+  rfl
+
+def eightRefs_4789_4873 : List (ClauseReference 52) := [
   .projected 37 53,
   .projected 37 54,
   .projected 37 55,
@@ -4911,9 +6135,7 @@ def eightReferences_4608 : List (ClauseReference 52) := [
   .projected 37 124,
   .projected 37 125,
   .projected 37 126,
-  .projected 37 127]
-
-def eightReferences_4864 : List (ClauseReference 52) := [
+  .projected 37 127,
   .projected 38 0,
   .projected 38 1,
   .projected 38 2,
@@ -4922,7 +6144,30 @@ def eightReferences_4864 : List (ClauseReference 52) := [
   .projected 38 5,
   .projected 38 6,
   .projected 38 7,
-  .projected 38 8,
+  .projected 38 8]
+
+def eightModel_4789_4873 : Sat.Fmla := eightRefs_4789_4873.map eightInterpret
+
+theorem eightMap_4789_4873 : eightRefs_4789_4873.map eightInterpret = eightModel_4789_4873 := rfl
+
+theorem eightEq_4789_4873 : eightModel_4789_4873 = ThirteenPhaseSAT.eight_refutation.node_4789_4873 := by
+  rfl
+
+def eightRefs_4705_4873 : List (ClauseReference 52) := eightRefs_4705_4789 ++ eightRefs_4789_4873
+
+def eightModel_4705_4873 : Sat.Fmla := eightModel_4705_4789 ++ eightModel_4789_4873
+
+theorem eightMap_4705_4873 : eightRefs_4705_4873.map eightInterpret = eightModel_4705_4873 := by
+  change (eightRefs_4705_4789 ++ eightRefs_4789_4873).map eightInterpret = eightModel_4705_4789 ++ eightModel_4789_4873
+  rw [List.map_append, eightMap_4705_4789, eightMap_4789_4873]
+
+theorem eightEq_4705_4873 : eightModel_4705_4873 = ThirteenPhaseSAT.eight_refutation.node_4705_4873 := by
+  change eightModel_4705_4789 ++ eightModel_4789_4873 =
+    ThirteenPhaseSAT.eight_refutation.node_4705_4789 ++
+      ThirteenPhaseSAT.eight_refutation.node_4789_4873
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4705_4789 eightEq_4789_4873
+
+def eightRefs_4873_4957 : List (ClauseReference 52) := [
   .projected 38 9,
   .projected 38 10,
   .projected 38 11,
@@ -5006,7 +6251,16 @@ def eightReferences_4864 : List (ClauseReference 52) := [
   .projected 38 89,
   .projected 38 90,
   .projected 38 91,
-  .projected 38 92,
+  .projected 38 92]
+
+def eightModel_4873_4957 : Sat.Fmla := eightRefs_4873_4957.map eightInterpret
+
+theorem eightMap_4873_4957 : eightRefs_4873_4957.map eightInterpret = eightModel_4873_4957 := rfl
+
+theorem eightEq_4873_4957 : eightModel_4873_4957 = ThirteenPhaseSAT.eight_refutation.node_4873_4957 := by
+  rfl
+
+def eightRefs_4957_5041 : List (ClauseReference 52) := [
   .projected 38 93,
   .projected 38 94,
   .projected 38 95,
@@ -5090,7 +6344,44 @@ def eightReferences_4864 : List (ClauseReference 52) := [
   .projected 39 45,
   .projected 39 46,
   .projected 39 47,
-  .projected 39 48,
+  .projected 39 48]
+
+def eightModel_4957_5041 : Sat.Fmla := eightRefs_4957_5041.map eightInterpret
+
+theorem eightMap_4957_5041 : eightRefs_4957_5041.map eightInterpret = eightModel_4957_5041 := rfl
+
+theorem eightEq_4957_5041 : eightModel_4957_5041 = ThirteenPhaseSAT.eight_refutation.node_4957_5041 := by
+  rfl
+
+def eightRefs_4873_5041 : List (ClauseReference 52) := eightRefs_4873_4957 ++ eightRefs_4957_5041
+
+def eightModel_4873_5041 : Sat.Fmla := eightModel_4873_4957 ++ eightModel_4957_5041
+
+theorem eightMap_4873_5041 : eightRefs_4873_5041.map eightInterpret = eightModel_4873_5041 := by
+  change (eightRefs_4873_4957 ++ eightRefs_4957_5041).map eightInterpret = eightModel_4873_4957 ++ eightModel_4957_5041
+  rw [List.map_append, eightMap_4873_4957, eightMap_4957_5041]
+
+theorem eightEq_4873_5041 : eightModel_4873_5041 = ThirteenPhaseSAT.eight_refutation.node_4873_5041 := by
+  change eightModel_4873_4957 ++ eightModel_4957_5041 =
+    ThirteenPhaseSAT.eight_refutation.node_4873_4957 ++
+      ThirteenPhaseSAT.eight_refutation.node_4957_5041
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4873_4957 eightEq_4957_5041
+
+def eightRefs_4705_5041 : List (ClauseReference 52) := eightRefs_4705_4873 ++ eightRefs_4873_5041
+
+def eightModel_4705_5041 : Sat.Fmla := eightModel_4705_4873 ++ eightModel_4873_5041
+
+theorem eightMap_4705_5041 : eightRefs_4705_5041.map eightInterpret = eightModel_4705_5041 := by
+  change (eightRefs_4705_4873 ++ eightRefs_4873_5041).map eightInterpret = eightModel_4705_4873 ++ eightModel_4873_5041
+  rw [List.map_append, eightMap_4705_4873, eightMap_4873_5041]
+
+theorem eightEq_4705_5041 : eightModel_4705_5041 = ThirteenPhaseSAT.eight_refutation.node_4705_5041 := by
+  change eightModel_4705_4873 ++ eightModel_4873_5041 =
+    ThirteenPhaseSAT.eight_refutation.node_4705_4873 ++
+      ThirteenPhaseSAT.eight_refutation.node_4873_5041
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4705_4873 eightEq_4873_5041
+
+def eightRefs_5041_5125 : List (ClauseReference 52) := [
   .projected 39 49,
   .projected 39 50,
   .projected 39 51,
@@ -5169,14 +6460,21 @@ def eightReferences_4864 : List (ClauseReference 52) := [
   .projected 39 124,
   .projected 39 125,
   .projected 39 126,
-  .projected 39 127]
-
-def eightReferences_5120 : List (ClauseReference 52) := [
+  .projected 39 127,
   .projected 40 0,
   .projected 40 1,
   .projected 40 2,
   .projected 40 3,
-  .projected 40 4,
+  .projected 40 4]
+
+def eightModel_5041_5125 : Sat.Fmla := eightRefs_5041_5125.map eightInterpret
+
+theorem eightMap_5041_5125 : eightRefs_5041_5125.map eightInterpret = eightModel_5041_5125 := rfl
+
+theorem eightEq_5041_5125 : eightModel_5041_5125 = ThirteenPhaseSAT.eight_refutation.node_5041_5125 := by
+  rfl
+
+def eightRefs_5125_5209 : List (ClauseReference 52) := [
   .projected 40 5,
   .projected 40 6,
   .projected 40 7,
@@ -5260,7 +6558,30 @@ def eightReferences_5120 : List (ClauseReference 52) := [
   .projected 40 85,
   .projected 40 86,
   .projected 40 87,
-  .projected 40 88,
+  .projected 40 88]
+
+def eightModel_5125_5209 : Sat.Fmla := eightRefs_5125_5209.map eightInterpret
+
+theorem eightMap_5125_5209 : eightRefs_5125_5209.map eightInterpret = eightModel_5125_5209 := rfl
+
+theorem eightEq_5125_5209 : eightModel_5125_5209 = ThirteenPhaseSAT.eight_refutation.node_5125_5209 := by
+  rfl
+
+def eightRefs_5041_5209 : List (ClauseReference 52) := eightRefs_5041_5125 ++ eightRefs_5125_5209
+
+def eightModel_5041_5209 : Sat.Fmla := eightModel_5041_5125 ++ eightModel_5125_5209
+
+theorem eightMap_5041_5209 : eightRefs_5041_5209.map eightInterpret = eightModel_5041_5209 := by
+  change (eightRefs_5041_5125 ++ eightRefs_5125_5209).map eightInterpret = eightModel_5041_5125 ++ eightModel_5125_5209
+  rw [List.map_append, eightMap_5041_5125, eightMap_5125_5209]
+
+theorem eightEq_5041_5209 : eightModel_5041_5209 = ThirteenPhaseSAT.eight_refutation.node_5041_5209 := by
+  change eightModel_5041_5125 ++ eightModel_5125_5209 =
+    ThirteenPhaseSAT.eight_refutation.node_5041_5125 ++
+      ThirteenPhaseSAT.eight_refutation.node_5125_5209
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5041_5125 eightEq_5125_5209
+
+def eightRefs_5209_5293 : List (ClauseReference 52) := [
   .projected 40 89,
   .projected 40 90,
   .projected 40 91,
@@ -5344,7 +6665,16 @@ def eightReferences_5120 : List (ClauseReference 52) := [
   .projected 41 41,
   .projected 41 42,
   .projected 41 43,
-  .projected 41 44,
+  .projected 41 44]
+
+def eightModel_5209_5293 : Sat.Fmla := eightRefs_5209_5293.map eightInterpret
+
+theorem eightMap_5209_5293 : eightRefs_5209_5293.map eightInterpret = eightModel_5209_5293 := rfl
+
+theorem eightEq_5209_5293 : eightModel_5209_5293 = ThirteenPhaseSAT.eight_refutation.node_5209_5293 := by
+  rfl
+
+def eightRefs_5293_5378 : List (ClauseReference 52) := [
   .projected 41 45,
   .projected 41 46,
   .projected 41 47,
@@ -5427,11 +6757,102 @@ def eightReferences_5120 : List (ClauseReference 52) := [
   .projected 41 124,
   .projected 41 125,
   .projected 41 126,
-  .projected 41 127]
-
-def eightReferences_5376 : List (ClauseReference 52) := [
+  .projected 41 127,
   .projected 42 0,
-  .projected 42 1,
+  .projected 42 1]
+
+def eightModel_5293_5378 : Sat.Fmla := eightRefs_5293_5378.map eightInterpret
+
+theorem eightMap_5293_5378 : eightRefs_5293_5378.map eightInterpret = eightModel_5293_5378 := rfl
+
+theorem eightEq_5293_5378 : eightModel_5293_5378 = ThirteenPhaseSAT.eight_refutation.node_5293_5378 := by
+  rfl
+
+def eightRefs_5209_5378 : List (ClauseReference 52) := eightRefs_5209_5293 ++ eightRefs_5293_5378
+
+def eightModel_5209_5378 : Sat.Fmla := eightModel_5209_5293 ++ eightModel_5293_5378
+
+theorem eightMap_5209_5378 : eightRefs_5209_5378.map eightInterpret = eightModel_5209_5378 := by
+  change (eightRefs_5209_5293 ++ eightRefs_5293_5378).map eightInterpret = eightModel_5209_5293 ++ eightModel_5293_5378
+  rw [List.map_append, eightMap_5209_5293, eightMap_5293_5378]
+
+theorem eightEq_5209_5378 : eightModel_5209_5378 = ThirteenPhaseSAT.eight_refutation.node_5209_5378 := by
+  change eightModel_5209_5293 ++ eightModel_5293_5378 =
+    ThirteenPhaseSAT.eight_refutation.node_5209_5293 ++
+      ThirteenPhaseSAT.eight_refutation.node_5293_5378
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5209_5293 eightEq_5293_5378
+
+def eightRefs_5041_5378 : List (ClauseReference 52) := eightRefs_5041_5209 ++ eightRefs_5209_5378
+
+def eightModel_5041_5378 : Sat.Fmla := eightModel_5041_5209 ++ eightModel_5209_5378
+
+theorem eightMap_5041_5378 : eightRefs_5041_5378.map eightInterpret = eightModel_5041_5378 := by
+  change (eightRefs_5041_5209 ++ eightRefs_5209_5378).map eightInterpret = eightModel_5041_5209 ++ eightModel_5209_5378
+  rw [List.map_append, eightMap_5041_5209, eightMap_5209_5378]
+
+theorem eightEq_5041_5378 : eightModel_5041_5378 = ThirteenPhaseSAT.eight_refutation.node_5041_5378 := by
+  change eightModel_5041_5209 ++ eightModel_5209_5378 =
+    ThirteenPhaseSAT.eight_refutation.node_5041_5209 ++
+      ThirteenPhaseSAT.eight_refutation.node_5209_5378
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5041_5209 eightEq_5209_5378
+
+def eightRefs_4705_5378 : List (ClauseReference 52) := eightRefs_4705_5041 ++ eightRefs_5041_5378
+
+def eightModel_4705_5378 : Sat.Fmla := eightModel_4705_5041 ++ eightModel_5041_5378
+
+theorem eightMap_4705_5378 : eightRefs_4705_5378.map eightInterpret = eightModel_4705_5378 := by
+  change (eightRefs_4705_5041 ++ eightRefs_5041_5378).map eightInterpret = eightModel_4705_5041 ++ eightModel_5041_5378
+  rw [List.map_append, eightMap_4705_5041, eightMap_5041_5378]
+
+theorem eightEq_4705_5378 : eightModel_4705_5378 = ThirteenPhaseSAT.eight_refutation.node_4705_5378 := by
+  change eightModel_4705_5041 ++ eightModel_5041_5378 =
+    ThirteenPhaseSAT.eight_refutation.node_4705_5041 ++
+      ThirteenPhaseSAT.eight_refutation.node_5041_5378
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4705_5041 eightEq_5041_5378
+
+def eightRefs_4033_5378 : List (ClauseReference 52) := eightRefs_4033_4705 ++ eightRefs_4705_5378
+
+def eightModel_4033_5378 : Sat.Fmla := eightModel_4033_4705 ++ eightModel_4705_5378
+
+theorem eightMap_4033_5378 : eightRefs_4033_5378.map eightInterpret = eightModel_4033_5378 := by
+  change (eightRefs_4033_4705 ++ eightRefs_4705_5378).map eightInterpret = eightModel_4033_4705 ++ eightModel_4705_5378
+  rw [List.map_append, eightMap_4033_4705, eightMap_4705_5378]
+
+theorem eightEq_4033_5378 : eightModel_4033_5378 = ThirteenPhaseSAT.eight_refutation.node_4033_5378 := by
+  change eightModel_4033_4705 ++ eightModel_4705_5378 =
+    ThirteenPhaseSAT.eight_refutation.node_4033_4705 ++
+      ThirteenPhaseSAT.eight_refutation.node_4705_5378
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_4033_4705 eightEq_4705_5378
+
+def eightRefs_2689_5378 : List (ClauseReference 52) := eightRefs_2689_4033 ++ eightRefs_4033_5378
+
+def eightModel_2689_5378 : Sat.Fmla := eightModel_2689_4033 ++ eightModel_4033_5378
+
+theorem eightMap_2689_5378 : eightRefs_2689_5378.map eightInterpret = eightModel_2689_5378 := by
+  change (eightRefs_2689_4033 ++ eightRefs_4033_5378).map eightInterpret = eightModel_2689_4033 ++ eightModel_4033_5378
+  rw [List.map_append, eightMap_2689_4033, eightMap_4033_5378]
+
+theorem eightEq_2689_5378 : eightModel_2689_5378 = ThirteenPhaseSAT.eight_refutation.node_2689_5378 := by
+  change eightModel_2689_4033 ++ eightModel_4033_5378 =
+    ThirteenPhaseSAT.eight_refutation.node_2689_4033 ++
+      ThirteenPhaseSAT.eight_refutation.node_4033_5378
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_2689_4033 eightEq_4033_5378
+
+def eightRefs_0_5378 : List (ClauseReference 52) := eightRefs_0_2689 ++ eightRefs_2689_5378
+
+def eightModel_0_5378 : Sat.Fmla := eightModel_0_2689 ++ eightModel_2689_5378
+
+theorem eightMap_0_5378 : eightRefs_0_5378.map eightInterpret = eightModel_0_5378 := by
+  change (eightRefs_0_2689 ++ eightRefs_2689_5378).map eightInterpret = eightModel_0_2689 ++ eightModel_2689_5378
+  rw [List.map_append, eightMap_0_2689, eightMap_2689_5378]
+
+theorem eightEq_0_5378 : eightModel_0_5378 = ThirteenPhaseSAT.eight_refutation.node_0_5378 := by
+  change eightModel_0_2689 ++ eightModel_2689_5378 =
+    ThirteenPhaseSAT.eight_refutation.node_0_2689 ++
+      ThirteenPhaseSAT.eight_refutation.node_2689_5378
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_2689 eightEq_2689_5378
+
+def eightRefs_5378_5462 : List (ClauseReference 52) := [
   .projected 42 2,
   .projected 42 3,
   .projected 42 4,
@@ -5515,7 +6936,16 @@ def eightReferences_5376 : List (ClauseReference 52) := [
   .projected 42 82,
   .projected 42 83,
   .projected 42 84,
-  .projected 42 85,
+  .projected 42 85]
+
+def eightModel_5378_5462 : Sat.Fmla := eightRefs_5378_5462.map eightInterpret
+
+theorem eightMap_5378_5462 : eightRefs_5378_5462.map eightInterpret = eightModel_5378_5462 := rfl
+
+theorem eightEq_5378_5462 : eightModel_5378_5462 = ThirteenPhaseSAT.eight_refutation.node_5378_5462 := by
+  rfl
+
+def eightRefs_5462_5546 : List (ClauseReference 52) := [
   .projected 42 86,
   .projected 42 87,
   .projected 42 88,
@@ -5599,7 +7029,30 @@ def eightReferences_5376 : List (ClauseReference 52) := [
   .projected 43 38,
   .projected 43 39,
   .projected 43 40,
-  .projected 43 41,
+  .projected 43 41]
+
+def eightModel_5462_5546 : Sat.Fmla := eightRefs_5462_5546.map eightInterpret
+
+theorem eightMap_5462_5546 : eightRefs_5462_5546.map eightInterpret = eightModel_5462_5546 := rfl
+
+theorem eightEq_5462_5546 : eightModel_5462_5546 = ThirteenPhaseSAT.eight_refutation.node_5462_5546 := by
+  rfl
+
+def eightRefs_5378_5546 : List (ClauseReference 52) := eightRefs_5378_5462 ++ eightRefs_5462_5546
+
+def eightModel_5378_5546 : Sat.Fmla := eightModel_5378_5462 ++ eightModel_5462_5546
+
+theorem eightMap_5378_5546 : eightRefs_5378_5546.map eightInterpret = eightModel_5378_5546 := by
+  change (eightRefs_5378_5462 ++ eightRefs_5462_5546).map eightInterpret = eightModel_5378_5462 ++ eightModel_5462_5546
+  rw [List.map_append, eightMap_5378_5462, eightMap_5462_5546]
+
+theorem eightEq_5378_5546 : eightModel_5378_5546 = ThirteenPhaseSAT.eight_refutation.node_5378_5546 := by
+  change eightModel_5378_5462 ++ eightModel_5462_5546 =
+    ThirteenPhaseSAT.eight_refutation.node_5378_5462 ++
+      ThirteenPhaseSAT.eight_refutation.node_5462_5546
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5378_5462 eightEq_5462_5546
+
+def eightRefs_5546_5630 : List (ClauseReference 52) := [
   .projected 43 42,
   .projected 43 43,
   .projected 43 44,
@@ -5683,11 +7136,18 @@ def eightReferences_5376 : List (ClauseReference 52) := [
   .projected 43 122,
   .projected 43 123,
   .projected 43 124,
-  .projected 43 125,
-  .projected 43 126,
-  .projected 43 127]
+  .projected 43 125]
 
-def eightReferences_5632 : List (ClauseReference 52) := [
+def eightModel_5546_5630 : Sat.Fmla := eightRefs_5546_5630.map eightInterpret
+
+theorem eightMap_5546_5630 : eightRefs_5546_5630.map eightInterpret = eightModel_5546_5630 := rfl
+
+theorem eightEq_5546_5630 : eightModel_5546_5630 = ThirteenPhaseSAT.eight_refutation.node_5546_5630 := by
+  rfl
+
+def eightRefs_5630_5714 : List (ClauseReference 52) := [
+  .projected 43 126,
+  .projected 43 127,
   .projected 44 0,
   .projected 44 1,
   .projected 44 2,
@@ -5769,7 +7229,44 @@ def eightReferences_5632 : List (ClauseReference 52) := [
   .projected 44 78,
   .projected 44 79,
   .projected 44 80,
-  .projected 44 81,
+  .projected 44 81]
+
+def eightModel_5630_5714 : Sat.Fmla := eightRefs_5630_5714.map eightInterpret
+
+theorem eightMap_5630_5714 : eightRefs_5630_5714.map eightInterpret = eightModel_5630_5714 := rfl
+
+theorem eightEq_5630_5714 : eightModel_5630_5714 = ThirteenPhaseSAT.eight_refutation.node_5630_5714 := by
+  rfl
+
+def eightRefs_5546_5714 : List (ClauseReference 52) := eightRefs_5546_5630 ++ eightRefs_5630_5714
+
+def eightModel_5546_5714 : Sat.Fmla := eightModel_5546_5630 ++ eightModel_5630_5714
+
+theorem eightMap_5546_5714 : eightRefs_5546_5714.map eightInterpret = eightModel_5546_5714 := by
+  change (eightRefs_5546_5630 ++ eightRefs_5630_5714).map eightInterpret = eightModel_5546_5630 ++ eightModel_5630_5714
+  rw [List.map_append, eightMap_5546_5630, eightMap_5630_5714]
+
+theorem eightEq_5546_5714 : eightModel_5546_5714 = ThirteenPhaseSAT.eight_refutation.node_5546_5714 := by
+  change eightModel_5546_5630 ++ eightModel_5630_5714 =
+    ThirteenPhaseSAT.eight_refutation.node_5546_5630 ++
+      ThirteenPhaseSAT.eight_refutation.node_5630_5714
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5546_5630 eightEq_5630_5714
+
+def eightRefs_5378_5714 : List (ClauseReference 52) := eightRefs_5378_5546 ++ eightRefs_5546_5714
+
+def eightModel_5378_5714 : Sat.Fmla := eightModel_5378_5546 ++ eightModel_5546_5714
+
+theorem eightMap_5378_5714 : eightRefs_5378_5714.map eightInterpret = eightModel_5378_5714 := by
+  change (eightRefs_5378_5546 ++ eightRefs_5546_5714).map eightInterpret = eightModel_5378_5546 ++ eightModel_5546_5714
+  rw [List.map_append, eightMap_5378_5546, eightMap_5546_5714]
+
+theorem eightEq_5378_5714 : eightModel_5378_5714 = ThirteenPhaseSAT.eight_refutation.node_5378_5714 := by
+  change eightModel_5378_5546 ++ eightModel_5546_5714 =
+    ThirteenPhaseSAT.eight_refutation.node_5378_5546 ++
+      ThirteenPhaseSAT.eight_refutation.node_5546_5714
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5378_5546 eightEq_5546_5714
+
+def eightRefs_5714_5798 : List (ClauseReference 52) := [
   .projected 44 82,
   .projected 44 83,
   .projected 44 84,
@@ -5853,7 +7350,16 @@ def eightReferences_5632 : List (ClauseReference 52) := [
   .projected 45 34,
   .projected 45 35,
   .projected 45 36,
-  .projected 45 37,
+  .projected 45 37]
+
+def eightModel_5714_5798 : Sat.Fmla := eightRefs_5714_5798.map eightInterpret
+
+theorem eightMap_5714_5798 : eightRefs_5714_5798.map eightInterpret = eightModel_5714_5798 := rfl
+
+theorem eightEq_5714_5798 : eightModel_5714_5798 = ThirteenPhaseSAT.eight_refutation.node_5714_5798 := by
+  rfl
+
+def eightRefs_5798_5882 : List (ClauseReference 52) := [
   .projected 45 38,
   .projected 45 39,
   .projected 45 40,
@@ -5937,15 +7443,36 @@ def eightReferences_5632 : List (ClauseReference 52) := [
   .projected 45 118,
   .projected 45 119,
   .projected 45 120,
-  .projected 45 121,
+  .projected 45 121]
+
+def eightModel_5798_5882 : Sat.Fmla := eightRefs_5798_5882.map eightInterpret
+
+theorem eightMap_5798_5882 : eightRefs_5798_5882.map eightInterpret = eightModel_5798_5882 := rfl
+
+theorem eightEq_5798_5882 : eightModel_5798_5882 = ThirteenPhaseSAT.eight_refutation.node_5798_5882 := by
+  rfl
+
+def eightRefs_5714_5882 : List (ClauseReference 52) := eightRefs_5714_5798 ++ eightRefs_5798_5882
+
+def eightModel_5714_5882 : Sat.Fmla := eightModel_5714_5798 ++ eightModel_5798_5882
+
+theorem eightMap_5714_5882 : eightRefs_5714_5882.map eightInterpret = eightModel_5714_5882 := by
+  change (eightRefs_5714_5798 ++ eightRefs_5798_5882).map eightInterpret = eightModel_5714_5798 ++ eightModel_5798_5882
+  rw [List.map_append, eightMap_5714_5798, eightMap_5798_5882]
+
+theorem eightEq_5714_5882 : eightModel_5714_5882 = ThirteenPhaseSAT.eight_refutation.node_5714_5882 := by
+  change eightModel_5714_5798 ++ eightModel_5798_5882 =
+    ThirteenPhaseSAT.eight_refutation.node_5714_5798 ++
+      ThirteenPhaseSAT.eight_refutation.node_5798_5882
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5714_5798 eightEq_5798_5882
+
+def eightRefs_5882_5966 : List (ClauseReference 52) := [
   .projected 45 122,
   .projected 45 123,
   .projected 45 124,
   .projected 45 125,
   .projected 45 126,
-  .projected 45 127]
-
-def eightReferences_5888 : List (ClauseReference 52) := [
+  .projected 45 127,
   .projected 46 0,
   .projected 46 1,
   .projected 46 2,
@@ -6023,7 +7550,16 @@ def eightReferences_5888 : List (ClauseReference 52) := [
   .projected 46 74,
   .projected 46 75,
   .projected 46 76,
-  .projected 46 77,
+  .projected 46 77]
+
+def eightModel_5882_5966 : Sat.Fmla := eightRefs_5882_5966.map eightInterpret
+
+theorem eightMap_5882_5966 : eightRefs_5882_5966.map eightInterpret = eightModel_5882_5966 := rfl
+
+theorem eightEq_5882_5966 : eightModel_5882_5966 = ThirteenPhaseSAT.eight_refutation.node_5882_5966 := by
+  rfl
+
+def eightRefs_5966_6050 : List (ClauseReference 52) := [
   .projected 46 78,
   .projected 46 79,
   .projected 46 80,
@@ -6107,7 +7643,58 @@ def eightReferences_5888 : List (ClauseReference 52) := [
   .projected 47 30,
   .projected 47 31,
   .projected 47 32,
-  .projected 47 33,
+  .projected 47 33]
+
+def eightModel_5966_6050 : Sat.Fmla := eightRefs_5966_6050.map eightInterpret
+
+theorem eightMap_5966_6050 : eightRefs_5966_6050.map eightInterpret = eightModel_5966_6050 := rfl
+
+theorem eightEq_5966_6050 : eightModel_5966_6050 = ThirteenPhaseSAT.eight_refutation.node_5966_6050 := by
+  rfl
+
+def eightRefs_5882_6050 : List (ClauseReference 52) := eightRefs_5882_5966 ++ eightRefs_5966_6050
+
+def eightModel_5882_6050 : Sat.Fmla := eightModel_5882_5966 ++ eightModel_5966_6050
+
+theorem eightMap_5882_6050 : eightRefs_5882_6050.map eightInterpret = eightModel_5882_6050 := by
+  change (eightRefs_5882_5966 ++ eightRefs_5966_6050).map eightInterpret = eightModel_5882_5966 ++ eightModel_5966_6050
+  rw [List.map_append, eightMap_5882_5966, eightMap_5966_6050]
+
+theorem eightEq_5882_6050 : eightModel_5882_6050 = ThirteenPhaseSAT.eight_refutation.node_5882_6050 := by
+  change eightModel_5882_5966 ++ eightModel_5966_6050 =
+    ThirteenPhaseSAT.eight_refutation.node_5882_5966 ++
+      ThirteenPhaseSAT.eight_refutation.node_5966_6050
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5882_5966 eightEq_5966_6050
+
+def eightRefs_5714_6050 : List (ClauseReference 52) := eightRefs_5714_5882 ++ eightRefs_5882_6050
+
+def eightModel_5714_6050 : Sat.Fmla := eightModel_5714_5882 ++ eightModel_5882_6050
+
+theorem eightMap_5714_6050 : eightRefs_5714_6050.map eightInterpret = eightModel_5714_6050 := by
+  change (eightRefs_5714_5882 ++ eightRefs_5882_6050).map eightInterpret = eightModel_5714_5882 ++ eightModel_5882_6050
+  rw [List.map_append, eightMap_5714_5882, eightMap_5882_6050]
+
+theorem eightEq_5714_6050 : eightModel_5714_6050 = ThirteenPhaseSAT.eight_refutation.node_5714_6050 := by
+  change eightModel_5714_5882 ++ eightModel_5882_6050 =
+    ThirteenPhaseSAT.eight_refutation.node_5714_5882 ++
+      ThirteenPhaseSAT.eight_refutation.node_5882_6050
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5714_5882 eightEq_5882_6050
+
+def eightRefs_5378_6050 : List (ClauseReference 52) := eightRefs_5378_5714 ++ eightRefs_5714_6050
+
+def eightModel_5378_6050 : Sat.Fmla := eightModel_5378_5714 ++ eightModel_5714_6050
+
+theorem eightMap_5378_6050 : eightRefs_5378_6050.map eightInterpret = eightModel_5378_6050 := by
+  change (eightRefs_5378_5714 ++ eightRefs_5714_6050).map eightInterpret = eightModel_5378_5714 ++ eightModel_5714_6050
+  rw [List.map_append, eightMap_5378_5714, eightMap_5714_6050]
+
+theorem eightEq_5378_6050 : eightModel_5378_6050 = ThirteenPhaseSAT.eight_refutation.node_5378_6050 := by
+  change eightModel_5378_5714 ++ eightModel_5714_6050 =
+    ThirteenPhaseSAT.eight_refutation.node_5378_5714 ++
+      ThirteenPhaseSAT.eight_refutation.node_5714_6050
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5378_5714 eightEq_5714_6050
+
+def eightRefs_6050_6134 : List (ClauseReference 52) := [
   .projected 47 34,
   .projected 47 35,
   .projected 47 36,
@@ -6191,7 +7778,16 @@ def eightReferences_5888 : List (ClauseReference 52) := [
   .projected 47 114,
   .projected 47 115,
   .projected 47 116,
-  .projected 47 117,
+  .projected 47 117]
+
+def eightModel_6050_6134 : Sat.Fmla := eightRefs_6050_6134.map eightInterpret
+
+theorem eightMap_6050_6134 : eightRefs_6050_6134.map eightInterpret = eightModel_6050_6134 := rfl
+
+theorem eightEq_6050_6134 : eightModel_6050_6134 = ThirteenPhaseSAT.eight_refutation.node_6050_6134 := by
+  rfl
+
+def eightRefs_6134_6218 : List (ClauseReference 52) := [
   .projected 47 118,
   .projected 47 119,
   .projected 47 120,
@@ -6201,9 +7797,7 @@ def eightReferences_5888 : List (ClauseReference 52) := [
   .projected 47 124,
   .projected 47 125,
   .projected 47 126,
-  .projected 47 127]
-
-def eightReferences_6144 : List (ClauseReference 52) := [
+  .projected 47 127,
   .projected 48 0,
   .projected 48 1,
   .projected 48 2,
@@ -6277,7 +7871,30 @@ def eightReferences_6144 : List (ClauseReference 52) := [
   .projected 48 70,
   .projected 48 71,
   .projected 48 72,
-  .projected 48 73,
+  .projected 48 73]
+
+def eightModel_6134_6218 : Sat.Fmla := eightRefs_6134_6218.map eightInterpret
+
+theorem eightMap_6134_6218 : eightRefs_6134_6218.map eightInterpret = eightModel_6134_6218 := rfl
+
+theorem eightEq_6134_6218 : eightModel_6134_6218 = ThirteenPhaseSAT.eight_refutation.node_6134_6218 := by
+  rfl
+
+def eightRefs_6050_6218 : List (ClauseReference 52) := eightRefs_6050_6134 ++ eightRefs_6134_6218
+
+def eightModel_6050_6218 : Sat.Fmla := eightModel_6050_6134 ++ eightModel_6134_6218
+
+theorem eightMap_6050_6218 : eightRefs_6050_6218.map eightInterpret = eightModel_6050_6218 := by
+  change (eightRefs_6050_6134 ++ eightRefs_6134_6218).map eightInterpret = eightModel_6050_6134 ++ eightModel_6134_6218
+  rw [List.map_append, eightMap_6050_6134, eightMap_6134_6218]
+
+theorem eightEq_6050_6218 : eightModel_6050_6218 = ThirteenPhaseSAT.eight_refutation.node_6050_6218 := by
+  change eightModel_6050_6134 ++ eightModel_6134_6218 =
+    ThirteenPhaseSAT.eight_refutation.node_6050_6134 ++
+      ThirteenPhaseSAT.eight_refutation.node_6134_6218
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6050_6134 eightEq_6134_6218
+
+def eightRefs_6218_6302 : List (ClauseReference 52) := [
   .projected 48 74,
   .projected 48 75,
   .projected 48 76,
@@ -6361,7 +7978,16 @@ def eightReferences_6144 : List (ClauseReference 52) := [
   .projected 49 26,
   .projected 49 27,
   .projected 49 28,
-  .projected 49 29,
+  .projected 49 29]
+
+def eightModel_6218_6302 : Sat.Fmla := eightRefs_6218_6302.map eightInterpret
+
+theorem eightMap_6218_6302 : eightRefs_6218_6302.map eightInterpret = eightModel_6218_6302 := rfl
+
+theorem eightEq_6218_6302 : eightModel_6218_6302 = ThirteenPhaseSAT.eight_refutation.node_6218_6302 := by
+  rfl
+
+def eightRefs_6302_6386 : List (ClauseReference 52) := [
   .projected 49 30,
   .projected 49 31,
   .projected 49 32,
@@ -6445,7 +8071,44 @@ def eightReferences_6144 : List (ClauseReference 52) := [
   .projected 49 110,
   .projected 49 111,
   .projected 49 112,
-  .projected 49 113,
+  .projected 49 113]
+
+def eightModel_6302_6386 : Sat.Fmla := eightRefs_6302_6386.map eightInterpret
+
+theorem eightMap_6302_6386 : eightRefs_6302_6386.map eightInterpret = eightModel_6302_6386 := rfl
+
+theorem eightEq_6302_6386 : eightModel_6302_6386 = ThirteenPhaseSAT.eight_refutation.node_6302_6386 := by
+  rfl
+
+def eightRefs_6218_6386 : List (ClauseReference 52) := eightRefs_6218_6302 ++ eightRefs_6302_6386
+
+def eightModel_6218_6386 : Sat.Fmla := eightModel_6218_6302 ++ eightModel_6302_6386
+
+theorem eightMap_6218_6386 : eightRefs_6218_6386.map eightInterpret = eightModel_6218_6386 := by
+  change (eightRefs_6218_6302 ++ eightRefs_6302_6386).map eightInterpret = eightModel_6218_6302 ++ eightModel_6302_6386
+  rw [List.map_append, eightMap_6218_6302, eightMap_6302_6386]
+
+theorem eightEq_6218_6386 : eightModel_6218_6386 = ThirteenPhaseSAT.eight_refutation.node_6218_6386 := by
+  change eightModel_6218_6302 ++ eightModel_6302_6386 =
+    ThirteenPhaseSAT.eight_refutation.node_6218_6302 ++
+      ThirteenPhaseSAT.eight_refutation.node_6302_6386
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6218_6302 eightEq_6302_6386
+
+def eightRefs_6050_6386 : List (ClauseReference 52) := eightRefs_6050_6218 ++ eightRefs_6218_6386
+
+def eightModel_6050_6386 : Sat.Fmla := eightModel_6050_6218 ++ eightModel_6218_6386
+
+theorem eightMap_6050_6386 : eightRefs_6050_6386.map eightInterpret = eightModel_6050_6386 := by
+  change (eightRefs_6050_6218 ++ eightRefs_6218_6386).map eightInterpret = eightModel_6050_6218 ++ eightModel_6218_6386
+  rw [List.map_append, eightMap_6050_6218, eightMap_6218_6386]
+
+theorem eightEq_6050_6386 : eightModel_6050_6386 = ThirteenPhaseSAT.eight_refutation.node_6050_6386 := by
+  change eightModel_6050_6218 ++ eightModel_6218_6386 =
+    ThirteenPhaseSAT.eight_refutation.node_6050_6218 ++
+      ThirteenPhaseSAT.eight_refutation.node_6218_6386
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6050_6218 eightEq_6218_6386
+
+def eightRefs_6386_6470 : List (ClauseReference 52) := [
   .projected 49 114,
   .projected 49 115,
   .projected 49 116,
@@ -6459,9 +8122,7 @@ def eightReferences_6144 : List (ClauseReference 52) := [
   .projected 49 124,
   .projected 49 125,
   .projected 49 126,
-  .projected 49 127]
-
-def eightReferences_6400 : List (ClauseReference 52) := [
+  .projected 49 127,
   .projected 50 0,
   .projected 50 1,
   .projected 50 2,
@@ -6531,7 +8192,16 @@ def eightReferences_6400 : List (ClauseReference 52) := [
   .projected 50 66,
   .projected 50 67,
   .projected 50 68,
-  .projected 50 69,
+  .projected 50 69]
+
+def eightModel_6386_6470 : Sat.Fmla := eightRefs_6386_6470.map eightInterpret
+
+theorem eightMap_6386_6470 : eightRefs_6386_6470.map eightInterpret = eightModel_6386_6470 := rfl
+
+theorem eightEq_6386_6470 : eightModel_6386_6470 = ThirteenPhaseSAT.eight_refutation.node_6386_6470 := by
+  rfl
+
+def eightRefs_6470_6554 : List (ClauseReference 52) := [
   .projected 50 70,
   .projected 50 71,
   .projected 50 72,
@@ -6615,7 +8285,30 @@ def eightReferences_6400 : List (ClauseReference 52) := [
   .projected 51 22,
   .projected 51 23,
   .projected 51 24,
-  .projected 51 25,
+  .projected 51 25]
+
+def eightModel_6470_6554 : Sat.Fmla := eightRefs_6470_6554.map eightInterpret
+
+theorem eightMap_6470_6554 : eightRefs_6470_6554.map eightInterpret = eightModel_6470_6554 := rfl
+
+theorem eightEq_6470_6554 : eightModel_6470_6554 = ThirteenPhaseSAT.eight_refutation.node_6470_6554 := by
+  rfl
+
+def eightRefs_6386_6554 : List (ClauseReference 52) := eightRefs_6386_6470 ++ eightRefs_6470_6554
+
+def eightModel_6386_6554 : Sat.Fmla := eightModel_6386_6470 ++ eightModel_6470_6554
+
+theorem eightMap_6386_6554 : eightRefs_6386_6554.map eightInterpret = eightModel_6386_6554 := by
+  change (eightRefs_6386_6470 ++ eightRefs_6470_6554).map eightInterpret = eightModel_6386_6470 ++ eightModel_6470_6554
+  rw [List.map_append, eightMap_6386_6470, eightMap_6470_6554]
+
+theorem eightEq_6386_6554 : eightModel_6386_6554 = ThirteenPhaseSAT.eight_refutation.node_6386_6554 := by
+  change eightModel_6386_6470 ++ eightModel_6470_6554 =
+    ThirteenPhaseSAT.eight_refutation.node_6386_6470 ++
+      ThirteenPhaseSAT.eight_refutation.node_6470_6554
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6386_6470 eightEq_6470_6554
+
+def eightRefs_6554_6638 : List (ClauseReference 52) := [
   .projected 51 26,
   .projected 51 27,
   .projected 51 28,
@@ -6699,7 +8392,16 @@ def eightReferences_6400 : List (ClauseReference 52) := [
   .projected 51 106,
   .projected 51 107,
   .projected 51 108,
-  .projected 51 109,
+  .projected 51 109]
+
+def eightModel_6554_6638 : Sat.Fmla := eightRefs_6554_6638.map eightInterpret
+
+theorem eightMap_6554_6638 : eightRefs_6554_6638.map eightInterpret = eightModel_6554_6638 := rfl
+
+theorem eightEq_6554_6638 : eightModel_6554_6638 = ThirteenPhaseSAT.eight_refutation.node_6554_6638 := by
+  rfl
+
+def eightRefs_6638_6722 : List (ClauseReference 52) := [
   .projected 51 110,
   .projected 51 111,
   .projected 51 112,
@@ -6717,9 +8419,7 @@ def eightReferences_6400 : List (ClauseReference 52) := [
   .projected 51 124,
   .projected 51 125,
   .projected 51 126,
-  .projected 51 127]
-
-def eightReferences_6656 : List (ClauseReference 52) := [
+  .projected 51 127,
   .projected 52 0,
   .projected 52 1,
   .projected 52 2,
@@ -6785,7 +8485,72 @@ def eightReferences_6656 : List (ClauseReference 52) := [
   .projected 52 62,
   .projected 52 63,
   .projected 52 64,
-  .projected 52 65,
+  .projected 52 65]
+
+def eightModel_6638_6722 : Sat.Fmla := eightRefs_6638_6722.map eightInterpret
+
+theorem eightMap_6638_6722 : eightRefs_6638_6722.map eightInterpret = eightModel_6638_6722 := rfl
+
+theorem eightEq_6638_6722 : eightModel_6638_6722 = ThirteenPhaseSAT.eight_refutation.node_6638_6722 := by
+  rfl
+
+def eightRefs_6554_6722 : List (ClauseReference 52) := eightRefs_6554_6638 ++ eightRefs_6638_6722
+
+def eightModel_6554_6722 : Sat.Fmla := eightModel_6554_6638 ++ eightModel_6638_6722
+
+theorem eightMap_6554_6722 : eightRefs_6554_6722.map eightInterpret = eightModel_6554_6722 := by
+  change (eightRefs_6554_6638 ++ eightRefs_6638_6722).map eightInterpret = eightModel_6554_6638 ++ eightModel_6638_6722
+  rw [List.map_append, eightMap_6554_6638, eightMap_6638_6722]
+
+theorem eightEq_6554_6722 : eightModel_6554_6722 = ThirteenPhaseSAT.eight_refutation.node_6554_6722 := by
+  change eightModel_6554_6638 ++ eightModel_6638_6722 =
+    ThirteenPhaseSAT.eight_refutation.node_6554_6638 ++
+      ThirteenPhaseSAT.eight_refutation.node_6638_6722
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6554_6638 eightEq_6638_6722
+
+def eightRefs_6386_6722 : List (ClauseReference 52) := eightRefs_6386_6554 ++ eightRefs_6554_6722
+
+def eightModel_6386_6722 : Sat.Fmla := eightModel_6386_6554 ++ eightModel_6554_6722
+
+theorem eightMap_6386_6722 : eightRefs_6386_6722.map eightInterpret = eightModel_6386_6722 := by
+  change (eightRefs_6386_6554 ++ eightRefs_6554_6722).map eightInterpret = eightModel_6386_6554 ++ eightModel_6554_6722
+  rw [List.map_append, eightMap_6386_6554, eightMap_6554_6722]
+
+theorem eightEq_6386_6722 : eightModel_6386_6722 = ThirteenPhaseSAT.eight_refutation.node_6386_6722 := by
+  change eightModel_6386_6554 ++ eightModel_6554_6722 =
+    ThirteenPhaseSAT.eight_refutation.node_6386_6554 ++
+      ThirteenPhaseSAT.eight_refutation.node_6554_6722
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6386_6554 eightEq_6554_6722
+
+def eightRefs_6050_6722 : List (ClauseReference 52) := eightRefs_6050_6386 ++ eightRefs_6386_6722
+
+def eightModel_6050_6722 : Sat.Fmla := eightModel_6050_6386 ++ eightModel_6386_6722
+
+theorem eightMap_6050_6722 : eightRefs_6050_6722.map eightInterpret = eightModel_6050_6722 := by
+  change (eightRefs_6050_6386 ++ eightRefs_6386_6722).map eightInterpret = eightModel_6050_6386 ++ eightModel_6386_6722
+  rw [List.map_append, eightMap_6050_6386, eightMap_6386_6722]
+
+theorem eightEq_6050_6722 : eightModel_6050_6722 = ThirteenPhaseSAT.eight_refutation.node_6050_6722 := by
+  change eightModel_6050_6386 ++ eightModel_6386_6722 =
+    ThirteenPhaseSAT.eight_refutation.node_6050_6386 ++
+      ThirteenPhaseSAT.eight_refutation.node_6386_6722
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6050_6386 eightEq_6386_6722
+
+def eightRefs_5378_6722 : List (ClauseReference 52) := eightRefs_5378_6050 ++ eightRefs_6050_6722
+
+def eightModel_5378_6722 : Sat.Fmla := eightModel_5378_6050 ++ eightModel_6050_6722
+
+theorem eightMap_5378_6722 : eightRefs_5378_6722.map eightInterpret = eightModel_5378_6722 := by
+  change (eightRefs_5378_6050 ++ eightRefs_6050_6722).map eightInterpret = eightModel_5378_6050 ++ eightModel_6050_6722
+  rw [List.map_append, eightMap_5378_6050, eightMap_6050_6722]
+
+theorem eightEq_5378_6722 : eightModel_5378_6722 = ThirteenPhaseSAT.eight_refutation.node_5378_6722 := by
+  change eightModel_5378_6050 ++ eightModel_6050_6722 =
+    ThirteenPhaseSAT.eight_refutation.node_5378_6050 ++
+      ThirteenPhaseSAT.eight_refutation.node_6050_6722
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5378_6050 eightEq_6050_6722
+
+def eightRefs_6722_6806 : List (ClauseReference 52) := [
   .projected 52 66,
   .projected 52 67,
   .projected 52 68,
@@ -6869,7 +8634,16 @@ def eightReferences_6656 : List (ClauseReference 52) := [
   .projected 53 18,
   .projected 53 19,
   .projected 53 20,
-  .projected 53 21,
+  .projected 53 21]
+
+def eightModel_6722_6806 : Sat.Fmla := eightRefs_6722_6806.map eightInterpret
+
+theorem eightMap_6722_6806 : eightRefs_6722_6806.map eightInterpret = eightModel_6722_6806 := rfl
+
+theorem eightEq_6722_6806 : eightModel_6722_6806 = ThirteenPhaseSAT.eight_refutation.node_6722_6806 := by
+  rfl
+
+def eightRefs_6806_6890 : List (ClauseReference 52) := [
   .projected 53 22,
   .projected 53 23,
   .projected 53 24,
@@ -6953,7 +8727,30 @@ def eightReferences_6656 : List (ClauseReference 52) := [
   .projected 53 102,
   .projected 53 103,
   .projected 53 104,
-  .projected 53 105,
+  .projected 53 105]
+
+def eightModel_6806_6890 : Sat.Fmla := eightRefs_6806_6890.map eightInterpret
+
+theorem eightMap_6806_6890 : eightRefs_6806_6890.map eightInterpret = eightModel_6806_6890 := rfl
+
+theorem eightEq_6806_6890 : eightModel_6806_6890 = ThirteenPhaseSAT.eight_refutation.node_6806_6890 := by
+  rfl
+
+def eightRefs_6722_6890 : List (ClauseReference 52) := eightRefs_6722_6806 ++ eightRefs_6806_6890
+
+def eightModel_6722_6890 : Sat.Fmla := eightModel_6722_6806 ++ eightModel_6806_6890
+
+theorem eightMap_6722_6890 : eightRefs_6722_6890.map eightInterpret = eightModel_6722_6890 := by
+  change (eightRefs_6722_6806 ++ eightRefs_6806_6890).map eightInterpret = eightModel_6722_6806 ++ eightModel_6806_6890
+  rw [List.map_append, eightMap_6722_6806, eightMap_6806_6890]
+
+theorem eightEq_6722_6890 : eightModel_6722_6890 = ThirteenPhaseSAT.eight_refutation.node_6722_6890 := by
+  change eightModel_6722_6806 ++ eightModel_6806_6890 =
+    ThirteenPhaseSAT.eight_refutation.node_6722_6806 ++
+      ThirteenPhaseSAT.eight_refutation.node_6806_6890
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6722_6806 eightEq_6806_6890
+
+def eightRefs_6890_6974 : List (ClauseReference 52) := [
   .projected 53 106,
   .projected 53 107,
   .projected 53 108,
@@ -6975,9 +8772,7 @@ def eightReferences_6656 : List (ClauseReference 52) := [
   .projected 53 124,
   .projected 53 125,
   .projected 53 126,
-  .projected 53 127]
-
-def eightReferences_6912 : List (ClauseReference 52) := [
+  .projected 53 127,
   .projected 54 0,
   .projected 54 1,
   .projected 54 2,
@@ -7039,7 +8834,16 @@ def eightReferences_6912 : List (ClauseReference 52) := [
   .projected 54 58,
   .projected 54 59,
   .projected 54 60,
-  .projected 54 61,
+  .projected 54 61]
+
+def eightModel_6890_6974 : Sat.Fmla := eightRefs_6890_6974.map eightInterpret
+
+theorem eightMap_6890_6974 : eightRefs_6890_6974.map eightInterpret = eightModel_6890_6974 := rfl
+
+theorem eightEq_6890_6974 : eightModel_6890_6974 = ThirteenPhaseSAT.eight_refutation.node_6890_6974 := by
+  rfl
+
+def eightRefs_6974_7058 : List (ClauseReference 52) := [
   .projected 54 62,
   .projected 54 63,
   .projected 54 64,
@@ -7123,7 +8927,44 @@ def eightReferences_6912 : List (ClauseReference 52) := [
   .projected 55 14,
   .projected 55 15,
   .projected 55 16,
-  .projected 55 17,
+  .projected 55 17]
+
+def eightModel_6974_7058 : Sat.Fmla := eightRefs_6974_7058.map eightInterpret
+
+theorem eightMap_6974_7058 : eightRefs_6974_7058.map eightInterpret = eightModel_6974_7058 := rfl
+
+theorem eightEq_6974_7058 : eightModel_6974_7058 = ThirteenPhaseSAT.eight_refutation.node_6974_7058 := by
+  rfl
+
+def eightRefs_6890_7058 : List (ClauseReference 52) := eightRefs_6890_6974 ++ eightRefs_6974_7058
+
+def eightModel_6890_7058 : Sat.Fmla := eightModel_6890_6974 ++ eightModel_6974_7058
+
+theorem eightMap_6890_7058 : eightRefs_6890_7058.map eightInterpret = eightModel_6890_7058 := by
+  change (eightRefs_6890_6974 ++ eightRefs_6974_7058).map eightInterpret = eightModel_6890_6974 ++ eightModel_6974_7058
+  rw [List.map_append, eightMap_6890_6974, eightMap_6974_7058]
+
+theorem eightEq_6890_7058 : eightModel_6890_7058 = ThirteenPhaseSAT.eight_refutation.node_6890_7058 := by
+  change eightModel_6890_6974 ++ eightModel_6974_7058 =
+    ThirteenPhaseSAT.eight_refutation.node_6890_6974 ++
+      ThirteenPhaseSAT.eight_refutation.node_6974_7058
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6890_6974 eightEq_6974_7058
+
+def eightRefs_6722_7058 : List (ClauseReference 52) := eightRefs_6722_6890 ++ eightRefs_6890_7058
+
+def eightModel_6722_7058 : Sat.Fmla := eightModel_6722_6890 ++ eightModel_6890_7058
+
+theorem eightMap_6722_7058 : eightRefs_6722_7058.map eightInterpret = eightModel_6722_7058 := by
+  change (eightRefs_6722_6890 ++ eightRefs_6890_7058).map eightInterpret = eightModel_6722_6890 ++ eightModel_6890_7058
+  rw [List.map_append, eightMap_6722_6890, eightMap_6890_7058]
+
+theorem eightEq_6722_7058 : eightModel_6722_7058 = ThirteenPhaseSAT.eight_refutation.node_6722_7058 := by
+  change eightModel_6722_6890 ++ eightModel_6890_7058 =
+    ThirteenPhaseSAT.eight_refutation.node_6722_6890 ++
+      ThirteenPhaseSAT.eight_refutation.node_6890_7058
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6722_6890 eightEq_6890_7058
+
+def eightRefs_7058_7142 : List (ClauseReference 52) := [
   .projected 55 18,
   .projected 55 19,
   .projected 55 20,
@@ -7207,7 +9048,16 @@ def eightReferences_6912 : List (ClauseReference 52) := [
   .projected 55 98,
   .projected 55 99,
   .projected 55 100,
-  .projected 55 101,
+  .projected 55 101]
+
+def eightModel_7058_7142 : Sat.Fmla := eightRefs_7058_7142.map eightInterpret
+
+theorem eightMap_7058_7142 : eightRefs_7058_7142.map eightInterpret = eightModel_7058_7142 := rfl
+
+theorem eightEq_7058_7142 : eightModel_7058_7142 = ThirteenPhaseSAT.eight_refutation.node_7058_7142 := by
+  rfl
+
+def eightRefs_7142_7226 : List (ClauseReference 52) := [
   .projected 55 102,
   .projected 55 103,
   .projected 55 104,
@@ -7233,9 +9083,7 @@ def eightReferences_6912 : List (ClauseReference 52) := [
   .projected 55 124,
   .projected 55 125,
   .projected 55 126,
-  .projected 55 127]
-
-def eightReferences_7168 : List (ClauseReference 52) := [
+  .projected 55 127,
   .projected 56 0,
   .projected 56 1,
   .projected 56 2,
@@ -7293,7 +9141,30 @@ def eightReferences_7168 : List (ClauseReference 52) := [
   .projected 56 54,
   .projected 56 55,
   .projected 56 56,
-  .projected 56 57,
+  .projected 56 57]
+
+def eightModel_7142_7226 : Sat.Fmla := eightRefs_7142_7226.map eightInterpret
+
+theorem eightMap_7142_7226 : eightRefs_7142_7226.map eightInterpret = eightModel_7142_7226 := rfl
+
+theorem eightEq_7142_7226 : eightModel_7142_7226 = ThirteenPhaseSAT.eight_refutation.node_7142_7226 := by
+  rfl
+
+def eightRefs_7058_7226 : List (ClauseReference 52) := eightRefs_7058_7142 ++ eightRefs_7142_7226
+
+def eightModel_7058_7226 : Sat.Fmla := eightModel_7058_7142 ++ eightModel_7142_7226
+
+theorem eightMap_7058_7226 : eightRefs_7058_7226.map eightInterpret = eightModel_7058_7226 := by
+  change (eightRefs_7058_7142 ++ eightRefs_7142_7226).map eightInterpret = eightModel_7058_7142 ++ eightModel_7142_7226
+  rw [List.map_append, eightMap_7058_7142, eightMap_7142_7226]
+
+theorem eightEq_7058_7226 : eightModel_7058_7226 = ThirteenPhaseSAT.eight_refutation.node_7058_7226 := by
+  change eightModel_7058_7142 ++ eightModel_7142_7226 =
+    ThirteenPhaseSAT.eight_refutation.node_7058_7142 ++
+      ThirteenPhaseSAT.eight_refutation.node_7142_7226
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7058_7142 eightEq_7142_7226
+
+def eightRefs_7226_7310 : List (ClauseReference 52) := [
   .projected 56 58,
   .projected 56 59,
   .projected 56 60,
@@ -7377,7 +9248,16 @@ def eightReferences_7168 : List (ClauseReference 52) := [
   .projected 57 10,
   .projected 57 11,
   .projected 57 12,
-  .projected 57 13,
+  .projected 57 13]
+
+def eightModel_7226_7310 : Sat.Fmla := eightRefs_7226_7310.map eightInterpret
+
+theorem eightMap_7226_7310 : eightRefs_7226_7310.map eightInterpret = eightModel_7226_7310 := rfl
+
+theorem eightEq_7226_7310 : eightModel_7226_7310 = ThirteenPhaseSAT.eight_refutation.node_7226_7310 := by
+  rfl
+
+def eightRefs_7310_7394 : List (ClauseReference 52) := [
   .projected 57 14,
   .projected 57 15,
   .projected 57 16,
@@ -7461,7 +9341,58 @@ def eightReferences_7168 : List (ClauseReference 52) := [
   .projected 57 94,
   .projected 57 95,
   .projected 57 96,
-  .projected 57 97,
+  .projected 57 97]
+
+def eightModel_7310_7394 : Sat.Fmla := eightRefs_7310_7394.map eightInterpret
+
+theorem eightMap_7310_7394 : eightRefs_7310_7394.map eightInterpret = eightModel_7310_7394 := rfl
+
+theorem eightEq_7310_7394 : eightModel_7310_7394 = ThirteenPhaseSAT.eight_refutation.node_7310_7394 := by
+  rfl
+
+def eightRefs_7226_7394 : List (ClauseReference 52) := eightRefs_7226_7310 ++ eightRefs_7310_7394
+
+def eightModel_7226_7394 : Sat.Fmla := eightModel_7226_7310 ++ eightModel_7310_7394
+
+theorem eightMap_7226_7394 : eightRefs_7226_7394.map eightInterpret = eightModel_7226_7394 := by
+  change (eightRefs_7226_7310 ++ eightRefs_7310_7394).map eightInterpret = eightModel_7226_7310 ++ eightModel_7310_7394
+  rw [List.map_append, eightMap_7226_7310, eightMap_7310_7394]
+
+theorem eightEq_7226_7394 : eightModel_7226_7394 = ThirteenPhaseSAT.eight_refutation.node_7226_7394 := by
+  change eightModel_7226_7310 ++ eightModel_7310_7394 =
+    ThirteenPhaseSAT.eight_refutation.node_7226_7310 ++
+      ThirteenPhaseSAT.eight_refutation.node_7310_7394
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7226_7310 eightEq_7310_7394
+
+def eightRefs_7058_7394 : List (ClauseReference 52) := eightRefs_7058_7226 ++ eightRefs_7226_7394
+
+def eightModel_7058_7394 : Sat.Fmla := eightModel_7058_7226 ++ eightModel_7226_7394
+
+theorem eightMap_7058_7394 : eightRefs_7058_7394.map eightInterpret = eightModel_7058_7394 := by
+  change (eightRefs_7058_7226 ++ eightRefs_7226_7394).map eightInterpret = eightModel_7058_7226 ++ eightModel_7226_7394
+  rw [List.map_append, eightMap_7058_7226, eightMap_7226_7394]
+
+theorem eightEq_7058_7394 : eightModel_7058_7394 = ThirteenPhaseSAT.eight_refutation.node_7058_7394 := by
+  change eightModel_7058_7226 ++ eightModel_7226_7394 =
+    ThirteenPhaseSAT.eight_refutation.node_7058_7226 ++
+      ThirteenPhaseSAT.eight_refutation.node_7226_7394
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7058_7226 eightEq_7226_7394
+
+def eightRefs_6722_7394 : List (ClauseReference 52) := eightRefs_6722_7058 ++ eightRefs_7058_7394
+
+def eightModel_6722_7394 : Sat.Fmla := eightModel_6722_7058 ++ eightModel_7058_7394
+
+theorem eightMap_6722_7394 : eightRefs_6722_7394.map eightInterpret = eightModel_6722_7394 := by
+  change (eightRefs_6722_7058 ++ eightRefs_7058_7394).map eightInterpret = eightModel_6722_7058 ++ eightModel_7058_7394
+  rw [List.map_append, eightMap_6722_7058, eightMap_7058_7394]
+
+theorem eightEq_6722_7394 : eightModel_6722_7394 = ThirteenPhaseSAT.eight_refutation.node_6722_7394 := by
+  change eightModel_6722_7058 ++ eightModel_7058_7394 =
+    ThirteenPhaseSAT.eight_refutation.node_6722_7058 ++
+      ThirteenPhaseSAT.eight_refutation.node_7058_7394
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6722_7058 eightEq_7058_7394
+
+def eightRefs_7394_7478 : List (ClauseReference 52) := [
   .projected 57 98,
   .projected 57 99,
   .projected 57 100,
@@ -7491,9 +9422,7 @@ def eightReferences_7168 : List (ClauseReference 52) := [
   .projected 57 124,
   .projected 57 125,
   .projected 57 126,
-  .projected 57 127]
-
-def eightReferences_7424 : List (ClauseReference 52) := [
+  .projected 57 127,
   .projected 58 0,
   .projected 58 1,
   .projected 58 2,
@@ -7547,7 +9476,16 @@ def eightReferences_7424 : List (ClauseReference 52) := [
   .projected 58 50,
   .projected 58 51,
   .projected 58 52,
-  .projected 58 53,
+  .projected 58 53]
+
+def eightModel_7394_7478 : Sat.Fmla := eightRefs_7394_7478.map eightInterpret
+
+theorem eightMap_7394_7478 : eightRefs_7394_7478.map eightInterpret = eightModel_7394_7478 := rfl
+
+theorem eightEq_7394_7478 : eightModel_7394_7478 = ThirteenPhaseSAT.eight_refutation.node_7394_7478 := by
+  rfl
+
+def eightRefs_7478_7562 : List (ClauseReference 52) := [
   .projected 58 54,
   .projected 58 55,
   .projected 58 56,
@@ -7631,7 +9569,30 @@ def eightReferences_7424 : List (ClauseReference 52) := [
   .projected 59 6,
   .projected 59 7,
   .projected 59 8,
-  .projected 59 9,
+  .projected 59 9]
+
+def eightModel_7478_7562 : Sat.Fmla := eightRefs_7478_7562.map eightInterpret
+
+theorem eightMap_7478_7562 : eightRefs_7478_7562.map eightInterpret = eightModel_7478_7562 := rfl
+
+theorem eightEq_7478_7562 : eightModel_7478_7562 = ThirteenPhaseSAT.eight_refutation.node_7478_7562 := by
+  rfl
+
+def eightRefs_7394_7562 : List (ClauseReference 52) := eightRefs_7394_7478 ++ eightRefs_7478_7562
+
+def eightModel_7394_7562 : Sat.Fmla := eightModel_7394_7478 ++ eightModel_7478_7562
+
+theorem eightMap_7394_7562 : eightRefs_7394_7562.map eightInterpret = eightModel_7394_7562 := by
+  change (eightRefs_7394_7478 ++ eightRefs_7478_7562).map eightInterpret = eightModel_7394_7478 ++ eightModel_7478_7562
+  rw [List.map_append, eightMap_7394_7478, eightMap_7478_7562]
+
+theorem eightEq_7394_7562 : eightModel_7394_7562 = ThirteenPhaseSAT.eight_refutation.node_7394_7562 := by
+  change eightModel_7394_7478 ++ eightModel_7478_7562 =
+    ThirteenPhaseSAT.eight_refutation.node_7394_7478 ++
+      ThirteenPhaseSAT.eight_refutation.node_7478_7562
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7394_7478 eightEq_7478_7562
+
+def eightRefs_7562_7646 : List (ClauseReference 52) := [
   .projected 59 10,
   .projected 59 11,
   .projected 59 12,
@@ -7715,7 +9676,16 @@ def eightReferences_7424 : List (ClauseReference 52) := [
   .projected 59 90,
   .projected 59 91,
   .projected 59 92,
-  .projected 59 93,
+  .projected 59 93]
+
+def eightModel_7562_7646 : Sat.Fmla := eightRefs_7562_7646.map eightInterpret
+
+theorem eightMap_7562_7646 : eightRefs_7562_7646.map eightInterpret = eightModel_7562_7646 := rfl
+
+theorem eightEq_7562_7646 : eightModel_7562_7646 = ThirteenPhaseSAT.eight_refutation.node_7562_7646 := by
+  rfl
+
+def eightRefs_7646_7730 : List (ClauseReference 52) := [
   .projected 59 94,
   .projected 59 95,
   .projected 59 96,
@@ -7749,9 +9719,7 @@ def eightReferences_7424 : List (ClauseReference 52) := [
   .projected 59 124,
   .projected 59 125,
   .projected 59 126,
-  .projected 59 127]
-
-def eightReferences_7680 : List (ClauseReference 52) := [
+  .projected 59 127,
   .projected 60 0,
   .projected 60 1,
   .projected 60 2,
@@ -7801,7 +9769,44 @@ def eightReferences_7680 : List (ClauseReference 52) := [
   .projected 60 46,
   .projected 60 47,
   .projected 60 48,
-  .projected 60 49,
+  .projected 60 49]
+
+def eightModel_7646_7730 : Sat.Fmla := eightRefs_7646_7730.map eightInterpret
+
+theorem eightMap_7646_7730 : eightRefs_7646_7730.map eightInterpret = eightModel_7646_7730 := rfl
+
+theorem eightEq_7646_7730 : eightModel_7646_7730 = ThirteenPhaseSAT.eight_refutation.node_7646_7730 := by
+  rfl
+
+def eightRefs_7562_7730 : List (ClauseReference 52) := eightRefs_7562_7646 ++ eightRefs_7646_7730
+
+def eightModel_7562_7730 : Sat.Fmla := eightModel_7562_7646 ++ eightModel_7646_7730
+
+theorem eightMap_7562_7730 : eightRefs_7562_7730.map eightInterpret = eightModel_7562_7730 := by
+  change (eightRefs_7562_7646 ++ eightRefs_7646_7730).map eightInterpret = eightModel_7562_7646 ++ eightModel_7646_7730
+  rw [List.map_append, eightMap_7562_7646, eightMap_7646_7730]
+
+theorem eightEq_7562_7730 : eightModel_7562_7730 = ThirteenPhaseSAT.eight_refutation.node_7562_7730 := by
+  change eightModel_7562_7646 ++ eightModel_7646_7730 =
+    ThirteenPhaseSAT.eight_refutation.node_7562_7646 ++
+      ThirteenPhaseSAT.eight_refutation.node_7646_7730
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7562_7646 eightEq_7646_7730
+
+def eightRefs_7394_7730 : List (ClauseReference 52) := eightRefs_7394_7562 ++ eightRefs_7562_7730
+
+def eightModel_7394_7730 : Sat.Fmla := eightModel_7394_7562 ++ eightModel_7562_7730
+
+theorem eightMap_7394_7730 : eightRefs_7394_7730.map eightInterpret = eightModel_7394_7730 := by
+  change (eightRefs_7394_7562 ++ eightRefs_7562_7730).map eightInterpret = eightModel_7394_7562 ++ eightModel_7562_7730
+  rw [List.map_append, eightMap_7394_7562, eightMap_7562_7730]
+
+theorem eightEq_7394_7730 : eightModel_7394_7730 = ThirteenPhaseSAT.eight_refutation.node_7394_7730 := by
+  change eightModel_7394_7562 ++ eightModel_7562_7730 =
+    ThirteenPhaseSAT.eight_refutation.node_7394_7562 ++
+      ThirteenPhaseSAT.eight_refutation.node_7562_7730
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7394_7562 eightEq_7562_7730
+
+def eightRefs_7730_7814 : List (ClauseReference 52) := [
   .projected 60 50,
   .projected 60 51,
   .projected 60 52,
@@ -7885,7 +9890,16 @@ def eightReferences_7680 : List (ClauseReference 52) := [
   .projected 61 2,
   .projected 61 3,
   .projected 61 4,
-  .projected 61 5,
+  .projected 61 5]
+
+def eightModel_7730_7814 : Sat.Fmla := eightRefs_7730_7814.map eightInterpret
+
+theorem eightMap_7730_7814 : eightRefs_7730_7814.map eightInterpret = eightModel_7730_7814 := rfl
+
+theorem eightEq_7730_7814 : eightModel_7730_7814 = ThirteenPhaseSAT.eight_refutation.node_7730_7814 := by
+  rfl
+
+def eightRefs_7814_7898 : List (ClauseReference 52) := [
   .projected 61 6,
   .projected 61 7,
   .projected 61 8,
@@ -7969,7 +9983,30 @@ def eightReferences_7680 : List (ClauseReference 52) := [
   .projected 61 86,
   .projected 61 87,
   .projected 61 88,
-  .projected 61 89,
+  .projected 61 89]
+
+def eightModel_7814_7898 : Sat.Fmla := eightRefs_7814_7898.map eightInterpret
+
+theorem eightMap_7814_7898 : eightRefs_7814_7898.map eightInterpret = eightModel_7814_7898 := rfl
+
+theorem eightEq_7814_7898 : eightModel_7814_7898 = ThirteenPhaseSAT.eight_refutation.node_7814_7898 := by
+  rfl
+
+def eightRefs_7730_7898 : List (ClauseReference 52) := eightRefs_7730_7814 ++ eightRefs_7814_7898
+
+def eightModel_7730_7898 : Sat.Fmla := eightModel_7730_7814 ++ eightModel_7814_7898
+
+theorem eightMap_7730_7898 : eightRefs_7730_7898.map eightInterpret = eightModel_7730_7898 := by
+  change (eightRefs_7730_7814 ++ eightRefs_7814_7898).map eightInterpret = eightModel_7730_7814 ++ eightModel_7814_7898
+  rw [List.map_append, eightMap_7730_7814, eightMap_7814_7898]
+
+theorem eightEq_7730_7898 : eightModel_7730_7898 = ThirteenPhaseSAT.eight_refutation.node_7730_7898 := by
+  change eightModel_7730_7814 ++ eightModel_7814_7898 =
+    ThirteenPhaseSAT.eight_refutation.node_7730_7814 ++
+      ThirteenPhaseSAT.eight_refutation.node_7814_7898
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7730_7814 eightEq_7814_7898
+
+def eightRefs_7898_7982 : List (ClauseReference 52) := [
   .projected 61 90,
   .projected 61 91,
   .projected 61 92,
@@ -8007,9 +10044,7 @@ def eightReferences_7680 : List (ClauseReference 52) := [
   .projected 61 124,
   .projected 61 125,
   .projected 61 126,
-  .projected 61 127]
-
-def eightReferences_7936 : List (ClauseReference 52) := [
+  .projected 61 127,
   .projected 62 0,
   .projected 62 1,
   .projected 62 2,
@@ -8055,7 +10090,16 @@ def eightReferences_7936 : List (ClauseReference 52) := [
   .projected 62 42,
   .projected 62 43,
   .projected 62 44,
-  .projected 62 45,
+  .projected 62 45]
+
+def eightModel_7898_7982 : Sat.Fmla := eightRefs_7898_7982.map eightInterpret
+
+theorem eightMap_7898_7982 : eightRefs_7898_7982.map eightInterpret = eightModel_7898_7982 := rfl
+
+theorem eightEq_7898_7982 : eightModel_7898_7982 = ThirteenPhaseSAT.eight_refutation.node_7898_7982 := by
+  rfl
+
+def eightRefs_7982_8067 : List (ClauseReference 52) := [
   .projected 62 46,
   .projected 62 47,
   .projected 62 48,
@@ -8140,7 +10184,86 @@ def eightReferences_7936 : List (ClauseReference 52) := [
   .projected 62 127,
   .projected 63 0,
   .projected 63 1,
-  .projected 63 2,
+  .projected 63 2]
+
+def eightModel_7982_8067 : Sat.Fmla := eightRefs_7982_8067.map eightInterpret
+
+theorem eightMap_7982_8067 : eightRefs_7982_8067.map eightInterpret = eightModel_7982_8067 := rfl
+
+theorem eightEq_7982_8067 : eightModel_7982_8067 = ThirteenPhaseSAT.eight_refutation.node_7982_8067 := by
+  rfl
+
+def eightRefs_7898_8067 : List (ClauseReference 52) := eightRefs_7898_7982 ++ eightRefs_7982_8067
+
+def eightModel_7898_8067 : Sat.Fmla := eightModel_7898_7982 ++ eightModel_7982_8067
+
+theorem eightMap_7898_8067 : eightRefs_7898_8067.map eightInterpret = eightModel_7898_8067 := by
+  change (eightRefs_7898_7982 ++ eightRefs_7982_8067).map eightInterpret = eightModel_7898_7982 ++ eightModel_7982_8067
+  rw [List.map_append, eightMap_7898_7982, eightMap_7982_8067]
+
+theorem eightEq_7898_8067 : eightModel_7898_8067 = ThirteenPhaseSAT.eight_refutation.node_7898_8067 := by
+  change eightModel_7898_7982 ++ eightModel_7982_8067 =
+    ThirteenPhaseSAT.eight_refutation.node_7898_7982 ++
+      ThirteenPhaseSAT.eight_refutation.node_7982_8067
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7898_7982 eightEq_7982_8067
+
+def eightRefs_7730_8067 : List (ClauseReference 52) := eightRefs_7730_7898 ++ eightRefs_7898_8067
+
+def eightModel_7730_8067 : Sat.Fmla := eightModel_7730_7898 ++ eightModel_7898_8067
+
+theorem eightMap_7730_8067 : eightRefs_7730_8067.map eightInterpret = eightModel_7730_8067 := by
+  change (eightRefs_7730_7898 ++ eightRefs_7898_8067).map eightInterpret = eightModel_7730_7898 ++ eightModel_7898_8067
+  rw [List.map_append, eightMap_7730_7898, eightMap_7898_8067]
+
+theorem eightEq_7730_8067 : eightModel_7730_8067 = ThirteenPhaseSAT.eight_refutation.node_7730_8067 := by
+  change eightModel_7730_7898 ++ eightModel_7898_8067 =
+    ThirteenPhaseSAT.eight_refutation.node_7730_7898 ++
+      ThirteenPhaseSAT.eight_refutation.node_7898_8067
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7730_7898 eightEq_7898_8067
+
+def eightRefs_7394_8067 : List (ClauseReference 52) := eightRefs_7394_7730 ++ eightRefs_7730_8067
+
+def eightModel_7394_8067 : Sat.Fmla := eightModel_7394_7730 ++ eightModel_7730_8067
+
+theorem eightMap_7394_8067 : eightRefs_7394_8067.map eightInterpret = eightModel_7394_8067 := by
+  change (eightRefs_7394_7730 ++ eightRefs_7730_8067).map eightInterpret = eightModel_7394_7730 ++ eightModel_7730_8067
+  rw [List.map_append, eightMap_7394_7730, eightMap_7730_8067]
+
+theorem eightEq_7394_8067 : eightModel_7394_8067 = ThirteenPhaseSAT.eight_refutation.node_7394_8067 := by
+  change eightModel_7394_7730 ++ eightModel_7730_8067 =
+    ThirteenPhaseSAT.eight_refutation.node_7394_7730 ++
+      ThirteenPhaseSAT.eight_refutation.node_7730_8067
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_7394_7730 eightEq_7730_8067
+
+def eightRefs_6722_8067 : List (ClauseReference 52) := eightRefs_6722_7394 ++ eightRefs_7394_8067
+
+def eightModel_6722_8067 : Sat.Fmla := eightModel_6722_7394 ++ eightModel_7394_8067
+
+theorem eightMap_6722_8067 : eightRefs_6722_8067.map eightInterpret = eightModel_6722_8067 := by
+  change (eightRefs_6722_7394 ++ eightRefs_7394_8067).map eightInterpret = eightModel_6722_7394 ++ eightModel_7394_8067
+  rw [List.map_append, eightMap_6722_7394, eightMap_7394_8067]
+
+theorem eightEq_6722_8067 : eightModel_6722_8067 = ThirteenPhaseSAT.eight_refutation.node_6722_8067 := by
+  change eightModel_6722_7394 ++ eightModel_7394_8067 =
+    ThirteenPhaseSAT.eight_refutation.node_6722_7394 ++
+      ThirteenPhaseSAT.eight_refutation.node_7394_8067
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_6722_7394 eightEq_7394_8067
+
+def eightRefs_5378_8067 : List (ClauseReference 52) := eightRefs_5378_6722 ++ eightRefs_6722_8067
+
+def eightModel_5378_8067 : Sat.Fmla := eightModel_5378_6722 ++ eightModel_6722_8067
+
+theorem eightMap_5378_8067 : eightRefs_5378_8067.map eightInterpret = eightModel_5378_8067 := by
+  change (eightRefs_5378_6722 ++ eightRefs_6722_8067).map eightInterpret = eightModel_5378_6722 ++ eightModel_6722_8067
+  rw [List.map_append, eightMap_5378_6722, eightMap_6722_8067]
+
+theorem eightEq_5378_8067 : eightModel_5378_8067 = ThirteenPhaseSAT.eight_refutation.node_5378_8067 := by
+  change eightModel_5378_6722 ++ eightModel_6722_8067 =
+    ThirteenPhaseSAT.eight_refutation.node_5378_6722 ++
+      ThirteenPhaseSAT.eight_refutation.node_6722_8067
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5378_6722 eightEq_6722_8067
+
+def eightRefs_8067_8151 : List (ClauseReference 52) := [
   .projected 63 3,
   .projected 63 4,
   .projected 63 5,
@@ -8224,7 +10347,16 @@ def eightReferences_7936 : List (ClauseReference 52) := [
   .projected 63 83,
   .projected 63 84,
   .projected 63 85,
-  .projected 63 86,
+  .projected 63 86]
+
+def eightModel_8067_8151 : Sat.Fmla := eightRefs_8067_8151.map eightInterpret
+
+theorem eightMap_8067_8151 : eightRefs_8067_8151.map eightInterpret = eightModel_8067_8151 := rfl
+
+theorem eightEq_8067_8151 : eightModel_8067_8151 = ThirteenPhaseSAT.eight_refutation.node_8067_8151 := by
+  rfl
+
+def eightRefs_8151_8235 : List (ClauseReference 52) := [
   .projected 63 87,
   .projected 63 88,
   .projected 63 89,
@@ -8265,9 +10397,7 @@ def eightReferences_7936 : List (ClauseReference 52) := [
   .projected 63 124,
   .projected 63 125,
   .projected 63 126,
-  .projected 63 127]
-
-def eightReferences_8192 : List (ClauseReference 52) := [
+  .projected 63 127,
   .projected 64 0,
   .projected 64 1,
   .projected 64 2,
@@ -8310,7 +10440,30 @@ def eightReferences_8192 : List (ClauseReference 52) := [
   .projected 64 39,
   .projected 64 40,
   .projected 64 41,
-  .projected 64 42,
+  .projected 64 42]
+
+def eightModel_8151_8235 : Sat.Fmla := eightRefs_8151_8235.map eightInterpret
+
+theorem eightMap_8151_8235 : eightRefs_8151_8235.map eightInterpret = eightModel_8151_8235 := rfl
+
+theorem eightEq_8151_8235 : eightModel_8151_8235 = ThirteenPhaseSAT.eight_refutation.node_8151_8235 := by
+  rfl
+
+def eightRefs_8067_8235 : List (ClauseReference 52) := eightRefs_8067_8151 ++ eightRefs_8151_8235
+
+def eightModel_8067_8235 : Sat.Fmla := eightModel_8067_8151 ++ eightModel_8151_8235
+
+theorem eightMap_8067_8235 : eightRefs_8067_8235.map eightInterpret = eightModel_8067_8235 := by
+  change (eightRefs_8067_8151 ++ eightRefs_8151_8235).map eightInterpret = eightModel_8067_8151 ++ eightModel_8151_8235
+  rw [List.map_append, eightMap_8067_8151, eightMap_8151_8235]
+
+theorem eightEq_8067_8235 : eightModel_8067_8235 = ThirteenPhaseSAT.eight_refutation.node_8067_8235 := by
+  change eightModel_8067_8151 ++ eightModel_8151_8235 =
+    ThirteenPhaseSAT.eight_refutation.node_8067_8151 ++
+      ThirteenPhaseSAT.eight_refutation.node_8151_8235
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8067_8151 eightEq_8151_8235
+
+def eightRefs_8235_8319 : List (ClauseReference 52) := [
   .projected 64 43,
   .projected 64 44,
   .projected 64 45,
@@ -8394,7 +10547,16 @@ def eightReferences_8192 : List (ClauseReference 52) := [
   .projected 64 123,
   .projected 64 124,
   .projected 64 125,
-  .projected 64 126,
+  .projected 64 126]
+
+def eightModel_8235_8319 : Sat.Fmla := eightRefs_8235_8319.map eightInterpret
+
+theorem eightMap_8235_8319 : eightRefs_8235_8319.map eightInterpret = eightModel_8235_8319 := rfl
+
+theorem eightEq_8235_8319 : eightModel_8235_8319 = ThirteenPhaseSAT.eight_refutation.node_8235_8319 := by
+  rfl
+
+def eightRefs_8319_8403 : List (ClauseReference 52) := [
   .projected 64 127,
   .projected 65 0,
   .projected 65 1,
@@ -8478,7 +10640,44 @@ def eightReferences_8192 : List (ClauseReference 52) := [
   .projected 65 79,
   .projected 65 80,
   .projected 65 81,
-  .projected 65 82,
+  .projected 65 82]
+
+def eightModel_8319_8403 : Sat.Fmla := eightRefs_8319_8403.map eightInterpret
+
+theorem eightMap_8319_8403 : eightRefs_8319_8403.map eightInterpret = eightModel_8319_8403 := rfl
+
+theorem eightEq_8319_8403 : eightModel_8319_8403 = ThirteenPhaseSAT.eight_refutation.node_8319_8403 := by
+  rfl
+
+def eightRefs_8235_8403 : List (ClauseReference 52) := eightRefs_8235_8319 ++ eightRefs_8319_8403
+
+def eightModel_8235_8403 : Sat.Fmla := eightModel_8235_8319 ++ eightModel_8319_8403
+
+theorem eightMap_8235_8403 : eightRefs_8235_8403.map eightInterpret = eightModel_8235_8403 := by
+  change (eightRefs_8235_8319 ++ eightRefs_8319_8403).map eightInterpret = eightModel_8235_8319 ++ eightModel_8319_8403
+  rw [List.map_append, eightMap_8235_8319, eightMap_8319_8403]
+
+theorem eightEq_8235_8403 : eightModel_8235_8403 = ThirteenPhaseSAT.eight_refutation.node_8235_8403 := by
+  change eightModel_8235_8319 ++ eightModel_8319_8403 =
+    ThirteenPhaseSAT.eight_refutation.node_8235_8319 ++
+      ThirteenPhaseSAT.eight_refutation.node_8319_8403
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8235_8319 eightEq_8319_8403
+
+def eightRefs_8067_8403 : List (ClauseReference 52) := eightRefs_8067_8235 ++ eightRefs_8235_8403
+
+def eightModel_8067_8403 : Sat.Fmla := eightModel_8067_8235 ++ eightModel_8235_8403
+
+theorem eightMap_8067_8403 : eightRefs_8067_8403.map eightInterpret = eightModel_8067_8403 := by
+  change (eightRefs_8067_8235 ++ eightRefs_8235_8403).map eightInterpret = eightModel_8067_8235 ++ eightModel_8235_8403
+  rw [List.map_append, eightMap_8067_8235, eightMap_8235_8403]
+
+theorem eightEq_8067_8403 : eightModel_8067_8403 = ThirteenPhaseSAT.eight_refutation.node_8067_8403 := by
+  change eightModel_8067_8235 ++ eightModel_8235_8403 =
+    ThirteenPhaseSAT.eight_refutation.node_8067_8235 ++
+      ThirteenPhaseSAT.eight_refutation.node_8235_8403
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8067_8235 eightEq_8235_8403
+
+def eightRefs_8403_8487 : List (ClauseReference 52) := [
   .projected 65 83,
   .projected 65 84,
   .projected 65 85,
@@ -8523,9 +10722,7 @@ def eightReferences_8192 : List (ClauseReference 52) := [
   .projected 65 124,
   .projected 65 125,
   .projected 65 126,
-  .projected 65 127]
-
-def eightReferences_8448 : List (ClauseReference 52) := [
+  .projected 65 127,
   .projected 66 0,
   .projected 66 1,
   .projected 66 2,
@@ -8564,7 +10761,16 @@ def eightReferences_8448 : List (ClauseReference 52) := [
   .projected 66 35,
   .projected 66 36,
   .projected 66 37,
-  .projected 66 38,
+  .projected 66 38]
+
+def eightModel_8403_8487 : Sat.Fmla := eightRefs_8403_8487.map eightInterpret
+
+theorem eightMap_8403_8487 : eightRefs_8403_8487.map eightInterpret = eightModel_8403_8487 := rfl
+
+theorem eightEq_8403_8487 : eightModel_8403_8487 = ThirteenPhaseSAT.eight_refutation.node_8403_8487 := by
+  rfl
+
+def eightRefs_8487_8571 : List (ClauseReference 52) := [
   .projected 66 39,
   .projected 66 40,
   .projected 66 41,
@@ -8648,7 +10854,30 @@ def eightReferences_8448 : List (ClauseReference 52) := [
   .projected 66 119,
   .projected 66 120,
   .projected 66 121,
-  .projected 66 122,
+  .projected 66 122]
+
+def eightModel_8487_8571 : Sat.Fmla := eightRefs_8487_8571.map eightInterpret
+
+theorem eightMap_8487_8571 : eightRefs_8487_8571.map eightInterpret = eightModel_8487_8571 := rfl
+
+theorem eightEq_8487_8571 : eightModel_8487_8571 = ThirteenPhaseSAT.eight_refutation.node_8487_8571 := by
+  rfl
+
+def eightRefs_8403_8571 : List (ClauseReference 52) := eightRefs_8403_8487 ++ eightRefs_8487_8571
+
+def eightModel_8403_8571 : Sat.Fmla := eightModel_8403_8487 ++ eightModel_8487_8571
+
+theorem eightMap_8403_8571 : eightRefs_8403_8571.map eightInterpret = eightModel_8403_8571 := by
+  change (eightRefs_8403_8487 ++ eightRefs_8487_8571).map eightInterpret = eightModel_8403_8487 ++ eightModel_8487_8571
+  rw [List.map_append, eightMap_8403_8487, eightMap_8487_8571]
+
+theorem eightEq_8403_8571 : eightModel_8403_8571 = ThirteenPhaseSAT.eight_refutation.node_8403_8571 := by
+  change eightModel_8403_8487 ++ eightModel_8487_8571 =
+    ThirteenPhaseSAT.eight_refutation.node_8403_8487 ++
+      ThirteenPhaseSAT.eight_refutation.node_8487_8571
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8403_8487 eightEq_8487_8571
+
+def eightRefs_8571_8655 : List (ClauseReference 52) := [
   .projected 66 123,
   .projected 66 124,
   .projected 66 125,
@@ -8732,7 +10961,16 @@ def eightReferences_8448 : List (ClauseReference 52) := [
   .projected 67 75,
   .projected 67 76,
   .projected 67 77,
-  .projected 67 78,
+  .projected 67 78]
+
+def eightModel_8571_8655 : Sat.Fmla := eightRefs_8571_8655.map eightInterpret
+
+theorem eightMap_8571_8655 : eightRefs_8571_8655.map eightInterpret = eightModel_8571_8655 := rfl
+
+theorem eightEq_8571_8655 : eightModel_8571_8655 = ThirteenPhaseSAT.eight_refutation.node_8571_8655 := by
+  rfl
+
+def eightRefs_8655_8739 : List (ClauseReference 52) := [
   .projected 67 79,
   .projected 67 80,
   .projected 67 81,
@@ -8781,9 +11019,7 @@ def eightReferences_8448 : List (ClauseReference 52) := [
   .projected 67 124,
   .projected 67 125,
   .projected 67 126,
-  .projected 67 127]
-
-def eightReferences_8704 : List (ClauseReference 52) := [
+  .projected 67 127,
   .projected 68 0,
   .projected 68 1,
   .projected 68 2,
@@ -8818,7 +11054,58 @@ def eightReferences_8704 : List (ClauseReference 52) := [
   .projected 68 31,
   .projected 68 32,
   .projected 68 33,
-  .projected 68 34,
+  .projected 68 34]
+
+def eightModel_8655_8739 : Sat.Fmla := eightRefs_8655_8739.map eightInterpret
+
+theorem eightMap_8655_8739 : eightRefs_8655_8739.map eightInterpret = eightModel_8655_8739 := rfl
+
+theorem eightEq_8655_8739 : eightModel_8655_8739 = ThirteenPhaseSAT.eight_refutation.node_8655_8739 := by
+  rfl
+
+def eightRefs_8571_8739 : List (ClauseReference 52) := eightRefs_8571_8655 ++ eightRefs_8655_8739
+
+def eightModel_8571_8739 : Sat.Fmla := eightModel_8571_8655 ++ eightModel_8655_8739
+
+theorem eightMap_8571_8739 : eightRefs_8571_8739.map eightInterpret = eightModel_8571_8739 := by
+  change (eightRefs_8571_8655 ++ eightRefs_8655_8739).map eightInterpret = eightModel_8571_8655 ++ eightModel_8655_8739
+  rw [List.map_append, eightMap_8571_8655, eightMap_8655_8739]
+
+theorem eightEq_8571_8739 : eightModel_8571_8739 = ThirteenPhaseSAT.eight_refutation.node_8571_8739 := by
+  change eightModel_8571_8655 ++ eightModel_8655_8739 =
+    ThirteenPhaseSAT.eight_refutation.node_8571_8655 ++
+      ThirteenPhaseSAT.eight_refutation.node_8655_8739
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8571_8655 eightEq_8655_8739
+
+def eightRefs_8403_8739 : List (ClauseReference 52) := eightRefs_8403_8571 ++ eightRefs_8571_8739
+
+def eightModel_8403_8739 : Sat.Fmla := eightModel_8403_8571 ++ eightModel_8571_8739
+
+theorem eightMap_8403_8739 : eightRefs_8403_8739.map eightInterpret = eightModel_8403_8739 := by
+  change (eightRefs_8403_8571 ++ eightRefs_8571_8739).map eightInterpret = eightModel_8403_8571 ++ eightModel_8571_8739
+  rw [List.map_append, eightMap_8403_8571, eightMap_8571_8739]
+
+theorem eightEq_8403_8739 : eightModel_8403_8739 = ThirteenPhaseSAT.eight_refutation.node_8403_8739 := by
+  change eightModel_8403_8571 ++ eightModel_8571_8739 =
+    ThirteenPhaseSAT.eight_refutation.node_8403_8571 ++
+      ThirteenPhaseSAT.eight_refutation.node_8571_8739
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8403_8571 eightEq_8571_8739
+
+def eightRefs_8067_8739 : List (ClauseReference 52) := eightRefs_8067_8403 ++ eightRefs_8403_8739
+
+def eightModel_8067_8739 : Sat.Fmla := eightModel_8067_8403 ++ eightModel_8403_8739
+
+theorem eightMap_8067_8739 : eightRefs_8067_8739.map eightInterpret = eightModel_8067_8739 := by
+  change (eightRefs_8067_8403 ++ eightRefs_8403_8739).map eightInterpret = eightModel_8067_8403 ++ eightModel_8403_8739
+  rw [List.map_append, eightMap_8067_8403, eightMap_8403_8739]
+
+theorem eightEq_8067_8739 : eightModel_8067_8739 = ThirteenPhaseSAT.eight_refutation.node_8067_8739 := by
+  change eightModel_8067_8403 ++ eightModel_8403_8739 =
+    ThirteenPhaseSAT.eight_refutation.node_8067_8403 ++
+      ThirteenPhaseSAT.eight_refutation.node_8403_8739
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8067_8403 eightEq_8403_8739
+
+def eightRefs_8739_8823 : List (ClauseReference 52) := [
   .projected 68 35,
   .projected 68 36,
   .projected 68 37,
@@ -8902,7 +11189,16 @@ def eightReferences_8704 : List (ClauseReference 52) := [
   .projected 68 115,
   .projected 68 116,
   .projected 68 117,
-  .projected 68 118,
+  .projected 68 118]
+
+def eightModel_8739_8823 : Sat.Fmla := eightRefs_8739_8823.map eightInterpret
+
+theorem eightMap_8739_8823 : eightRefs_8739_8823.map eightInterpret = eightModel_8739_8823 := rfl
+
+theorem eightEq_8739_8823 : eightModel_8739_8823 = ThirteenPhaseSAT.eight_refutation.node_8739_8823 := by
+  rfl
+
+def eightRefs_8823_8907 : List (ClauseReference 52) := [
   .projected 68 119,
   .projected 68 120,
   .projected 68 121,
@@ -8986,7 +11282,30 @@ def eightReferences_8704 : List (ClauseReference 52) := [
   .projected 69 71,
   .projected 69 72,
   .projected 69 73,
-  .projected 69 74,
+  .projected 69 74]
+
+def eightModel_8823_8907 : Sat.Fmla := eightRefs_8823_8907.map eightInterpret
+
+theorem eightMap_8823_8907 : eightRefs_8823_8907.map eightInterpret = eightModel_8823_8907 := rfl
+
+theorem eightEq_8823_8907 : eightModel_8823_8907 = ThirteenPhaseSAT.eight_refutation.node_8823_8907 := by
+  rfl
+
+def eightRefs_8739_8907 : List (ClauseReference 52) := eightRefs_8739_8823 ++ eightRefs_8823_8907
+
+def eightModel_8739_8907 : Sat.Fmla := eightModel_8739_8823 ++ eightModel_8823_8907
+
+theorem eightMap_8739_8907 : eightRefs_8739_8907.map eightInterpret = eightModel_8739_8907 := by
+  change (eightRefs_8739_8823 ++ eightRefs_8823_8907).map eightInterpret = eightModel_8739_8823 ++ eightModel_8823_8907
+  rw [List.map_append, eightMap_8739_8823, eightMap_8823_8907]
+
+theorem eightEq_8739_8907 : eightModel_8739_8907 = ThirteenPhaseSAT.eight_refutation.node_8739_8907 := by
+  change eightModel_8739_8823 ++ eightModel_8823_8907 =
+    ThirteenPhaseSAT.eight_refutation.node_8739_8823 ++
+      ThirteenPhaseSAT.eight_refutation.node_8823_8907
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8739_8823 eightEq_8823_8907
+
+def eightRefs_8907_8991 : List (ClauseReference 52) := [
   .projected 69 75,
   .projected 69 76,
   .projected 69 77,
@@ -9039,9 +11358,7 @@ def eightReferences_8704 : List (ClauseReference 52) := [
   .projected 69 124,
   .projected 69 125,
   .projected 69 126,
-  .projected 69 127]
-
-def eightReferences_8960 : List (ClauseReference 52) := [
+  .projected 69 127,
   .projected 70 0,
   .projected 70 1,
   .projected 70 2,
@@ -9072,7 +11389,16 @@ def eightReferences_8960 : List (ClauseReference 52) := [
   .projected 70 27,
   .projected 70 28,
   .projected 70 29,
-  .projected 70 30,
+  .projected 70 30]
+
+def eightModel_8907_8991 : Sat.Fmla := eightRefs_8907_8991.map eightInterpret
+
+theorem eightMap_8907_8991 : eightRefs_8907_8991.map eightInterpret = eightModel_8907_8991 := rfl
+
+theorem eightEq_8907_8991 : eightModel_8907_8991 = ThirteenPhaseSAT.eight_refutation.node_8907_8991 := by
+  rfl
+
+def eightRefs_8991_9075 : List (ClauseReference 52) := [
   .projected 70 31,
   .projected 70 32,
   .projected 70 33,
@@ -9156,7 +11482,44 @@ def eightReferences_8960 : List (ClauseReference 52) := [
   .projected 70 111,
   .projected 70 112,
   .projected 70 113,
-  .projected 70 114,
+  .projected 70 114]
+
+def eightModel_8991_9075 : Sat.Fmla := eightRefs_8991_9075.map eightInterpret
+
+theorem eightMap_8991_9075 : eightRefs_8991_9075.map eightInterpret = eightModel_8991_9075 := rfl
+
+theorem eightEq_8991_9075 : eightModel_8991_9075 = ThirteenPhaseSAT.eight_refutation.node_8991_9075 := by
+  rfl
+
+def eightRefs_8907_9075 : List (ClauseReference 52) := eightRefs_8907_8991 ++ eightRefs_8991_9075
+
+def eightModel_8907_9075 : Sat.Fmla := eightModel_8907_8991 ++ eightModel_8991_9075
+
+theorem eightMap_8907_9075 : eightRefs_8907_9075.map eightInterpret = eightModel_8907_9075 := by
+  change (eightRefs_8907_8991 ++ eightRefs_8991_9075).map eightInterpret = eightModel_8907_8991 ++ eightModel_8991_9075
+  rw [List.map_append, eightMap_8907_8991, eightMap_8991_9075]
+
+theorem eightEq_8907_9075 : eightModel_8907_9075 = ThirteenPhaseSAT.eight_refutation.node_8907_9075 := by
+  change eightModel_8907_8991 ++ eightModel_8991_9075 =
+    ThirteenPhaseSAT.eight_refutation.node_8907_8991 ++
+      ThirteenPhaseSAT.eight_refutation.node_8991_9075
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8907_8991 eightEq_8991_9075
+
+def eightRefs_8739_9075 : List (ClauseReference 52) := eightRefs_8739_8907 ++ eightRefs_8907_9075
+
+def eightModel_8739_9075 : Sat.Fmla := eightModel_8739_8907 ++ eightModel_8907_9075
+
+theorem eightMap_8739_9075 : eightRefs_8739_9075.map eightInterpret = eightModel_8739_9075 := by
+  change (eightRefs_8739_8907 ++ eightRefs_8907_9075).map eightInterpret = eightModel_8739_8907 ++ eightModel_8907_9075
+  rw [List.map_append, eightMap_8739_8907, eightMap_8907_9075]
+
+theorem eightEq_8739_9075 : eightModel_8739_9075 = ThirteenPhaseSAT.eight_refutation.node_8739_9075 := by
+  change eightModel_8739_8907 ++ eightModel_8907_9075 =
+    ThirteenPhaseSAT.eight_refutation.node_8739_8907 ++
+      ThirteenPhaseSAT.eight_refutation.node_8907_9075
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8739_8907 eightEq_8907_9075
+
+def eightRefs_9075_9159 : List (ClauseReference 52) := [
   .projected 70 115,
   .projected 70 116,
   .projected 70 117,
@@ -9240,7 +11603,16 @@ def eightReferences_8960 : List (ClauseReference 52) := [
   .projected 71 67,
   .projected 71 68,
   .projected 71 69,
-  .projected 71 70,
+  .projected 71 70]
+
+def eightModel_9075_9159 : Sat.Fmla := eightRefs_9075_9159.map eightInterpret
+
+theorem eightMap_9075_9159 : eightRefs_9075_9159.map eightInterpret = eightModel_9075_9159 := rfl
+
+theorem eightEq_9075_9159 : eightModel_9075_9159 = ThirteenPhaseSAT.eight_refutation.node_9075_9159 := by
+  rfl
+
+def eightRefs_9159_9243 : List (ClauseReference 52) := [
   .projected 71 71,
   .projected 71 72,
   .projected 71 73,
@@ -9297,9 +11669,7 @@ def eightReferences_8960 : List (ClauseReference 52) := [
   .projected 71 124,
   .projected 71 125,
   .projected 71 126,
-  .projected 71 127]
-
-def eightReferences_9216 : List (ClauseReference 52) := [
+  .projected 71 127,
   .projected 72 0,
   .projected 72 1,
   .projected 72 2,
@@ -9326,7 +11696,30 @@ def eightReferences_9216 : List (ClauseReference 52) := [
   .projected 72 23,
   .projected 72 24,
   .projected 72 25,
-  .projected 72 26,
+  .projected 72 26]
+
+def eightModel_9159_9243 : Sat.Fmla := eightRefs_9159_9243.map eightInterpret
+
+theorem eightMap_9159_9243 : eightRefs_9159_9243.map eightInterpret = eightModel_9159_9243 := rfl
+
+theorem eightEq_9159_9243 : eightModel_9159_9243 = ThirteenPhaseSAT.eight_refutation.node_9159_9243 := by
+  rfl
+
+def eightRefs_9075_9243 : List (ClauseReference 52) := eightRefs_9075_9159 ++ eightRefs_9159_9243
+
+def eightModel_9075_9243 : Sat.Fmla := eightModel_9075_9159 ++ eightModel_9159_9243
+
+theorem eightMap_9075_9243 : eightRefs_9075_9243.map eightInterpret = eightModel_9075_9243 := by
+  change (eightRefs_9075_9159 ++ eightRefs_9159_9243).map eightInterpret = eightModel_9075_9159 ++ eightModel_9159_9243
+  rw [List.map_append, eightMap_9075_9159, eightMap_9159_9243]
+
+theorem eightEq_9075_9243 : eightModel_9075_9243 = ThirteenPhaseSAT.eight_refutation.node_9075_9243 := by
+  change eightModel_9075_9159 ++ eightModel_9159_9243 =
+    ThirteenPhaseSAT.eight_refutation.node_9075_9159 ++
+      ThirteenPhaseSAT.eight_refutation.node_9159_9243
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9075_9159 eightEq_9159_9243
+
+def eightRefs_9243_9327 : List (ClauseReference 52) := [
   .projected 72 27,
   .projected 72 28,
   .projected 72 29,
@@ -9410,7 +11803,16 @@ def eightReferences_9216 : List (ClauseReference 52) := [
   .projected 72 107,
   .projected 72 108,
   .projected 72 109,
-  .projected 72 110,
+  .projected 72 110]
+
+def eightModel_9243_9327 : Sat.Fmla := eightRefs_9243_9327.map eightInterpret
+
+theorem eightMap_9243_9327 : eightRefs_9243_9327.map eightInterpret = eightModel_9243_9327 := rfl
+
+theorem eightEq_9243_9327 : eightModel_9243_9327 = ThirteenPhaseSAT.eight_refutation.node_9243_9327 := by
+  rfl
+
+def eightRefs_9327_9412 : List (ClauseReference 52) := [
   .projected 72 111,
   .projected 72 112,
   .projected 72 113,
@@ -9495,7 +11897,72 @@ def eightReferences_9216 : List (ClauseReference 52) := [
   .projected 73 64,
   .projected 73 65,
   .projected 73 66,
-  .projected 73 67,
+  .projected 73 67]
+
+def eightModel_9327_9412 : Sat.Fmla := eightRefs_9327_9412.map eightInterpret
+
+theorem eightMap_9327_9412 : eightRefs_9327_9412.map eightInterpret = eightModel_9327_9412 := rfl
+
+theorem eightEq_9327_9412 : eightModel_9327_9412 = ThirteenPhaseSAT.eight_refutation.node_9327_9412 := by
+  rfl
+
+def eightRefs_9243_9412 : List (ClauseReference 52) := eightRefs_9243_9327 ++ eightRefs_9327_9412
+
+def eightModel_9243_9412 : Sat.Fmla := eightModel_9243_9327 ++ eightModel_9327_9412
+
+theorem eightMap_9243_9412 : eightRefs_9243_9412.map eightInterpret = eightModel_9243_9412 := by
+  change (eightRefs_9243_9327 ++ eightRefs_9327_9412).map eightInterpret = eightModel_9243_9327 ++ eightModel_9327_9412
+  rw [List.map_append, eightMap_9243_9327, eightMap_9327_9412]
+
+theorem eightEq_9243_9412 : eightModel_9243_9412 = ThirteenPhaseSAT.eight_refutation.node_9243_9412 := by
+  change eightModel_9243_9327 ++ eightModel_9327_9412 =
+    ThirteenPhaseSAT.eight_refutation.node_9243_9327 ++
+      ThirteenPhaseSAT.eight_refutation.node_9327_9412
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9243_9327 eightEq_9327_9412
+
+def eightRefs_9075_9412 : List (ClauseReference 52) := eightRefs_9075_9243 ++ eightRefs_9243_9412
+
+def eightModel_9075_9412 : Sat.Fmla := eightModel_9075_9243 ++ eightModel_9243_9412
+
+theorem eightMap_9075_9412 : eightRefs_9075_9412.map eightInterpret = eightModel_9075_9412 := by
+  change (eightRefs_9075_9243 ++ eightRefs_9243_9412).map eightInterpret = eightModel_9075_9243 ++ eightModel_9243_9412
+  rw [List.map_append, eightMap_9075_9243, eightMap_9243_9412]
+
+theorem eightEq_9075_9412 : eightModel_9075_9412 = ThirteenPhaseSAT.eight_refutation.node_9075_9412 := by
+  change eightModel_9075_9243 ++ eightModel_9243_9412 =
+    ThirteenPhaseSAT.eight_refutation.node_9075_9243 ++
+      ThirteenPhaseSAT.eight_refutation.node_9243_9412
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9075_9243 eightEq_9243_9412
+
+def eightRefs_8739_9412 : List (ClauseReference 52) := eightRefs_8739_9075 ++ eightRefs_9075_9412
+
+def eightModel_8739_9412 : Sat.Fmla := eightModel_8739_9075 ++ eightModel_9075_9412
+
+theorem eightMap_8739_9412 : eightRefs_8739_9412.map eightInterpret = eightModel_8739_9412 := by
+  change (eightRefs_8739_9075 ++ eightRefs_9075_9412).map eightInterpret = eightModel_8739_9075 ++ eightModel_9075_9412
+  rw [List.map_append, eightMap_8739_9075, eightMap_9075_9412]
+
+theorem eightEq_8739_9412 : eightModel_8739_9412 = ThirteenPhaseSAT.eight_refutation.node_8739_9412 := by
+  change eightModel_8739_9075 ++ eightModel_9075_9412 =
+    ThirteenPhaseSAT.eight_refutation.node_8739_9075 ++
+      ThirteenPhaseSAT.eight_refutation.node_9075_9412
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8739_9075 eightEq_9075_9412
+
+def eightRefs_8067_9412 : List (ClauseReference 52) := eightRefs_8067_8739 ++ eightRefs_8739_9412
+
+def eightModel_8067_9412 : Sat.Fmla := eightModel_8067_8739 ++ eightModel_8739_9412
+
+theorem eightMap_8067_9412 : eightRefs_8067_9412.map eightInterpret = eightModel_8067_9412 := by
+  change (eightRefs_8067_8739 ++ eightRefs_8739_9412).map eightInterpret = eightModel_8067_8739 ++ eightModel_8739_9412
+  rw [List.map_append, eightMap_8067_8739, eightMap_8739_9412]
+
+theorem eightEq_8067_9412 : eightModel_8067_9412 = ThirteenPhaseSAT.eight_refutation.node_8067_9412 := by
+  change eightModel_8067_8739 ++ eightModel_8739_9412 =
+    ThirteenPhaseSAT.eight_refutation.node_8067_8739 ++
+      ThirteenPhaseSAT.eight_refutation.node_8739_9412
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8067_8739 eightEq_8739_9412
+
+def eightRefs_9412_9496 : List (ClauseReference 52) := [
   .projected 73 68,
   .projected 73 69,
   .projected 73 70,
@@ -9555,9 +12022,7 @@ def eightReferences_9216 : List (ClauseReference 52) := [
   .projected 73 124,
   .projected 73 125,
   .projected 73 126,
-  .projected 73 127]
-
-def eightReferences_9472 : List (ClauseReference 52) := [
+  .projected 73 127,
   .projected 74 0,
   .projected 74 1,
   .projected 74 2,
@@ -9581,7 +12046,16 @@ def eightReferences_9472 : List (ClauseReference 52) := [
   .projected 74 20,
   .projected 74 21,
   .projected 74 22,
-  .projected 74 23,
+  .projected 74 23]
+
+def eightModel_9412_9496 : Sat.Fmla := eightRefs_9412_9496.map eightInterpret
+
+theorem eightMap_9412_9496 : eightRefs_9412_9496.map eightInterpret = eightModel_9412_9496 := rfl
+
+theorem eightEq_9412_9496 : eightModel_9412_9496 = ThirteenPhaseSAT.eight_refutation.node_9412_9496 := by
+  rfl
+
+def eightRefs_9496_9580 : List (ClauseReference 52) := [
   .projected 74 24,
   .projected 74 25,
   .projected 74 26,
@@ -9665,7 +12139,30 @@ def eightReferences_9472 : List (ClauseReference 52) := [
   .projected 74 104,
   .projected 74 105,
   .projected 74 106,
-  .projected 74 107,
+  .projected 74 107]
+
+def eightModel_9496_9580 : Sat.Fmla := eightRefs_9496_9580.map eightInterpret
+
+theorem eightMap_9496_9580 : eightRefs_9496_9580.map eightInterpret = eightModel_9496_9580 := rfl
+
+theorem eightEq_9496_9580 : eightModel_9496_9580 = ThirteenPhaseSAT.eight_refutation.node_9496_9580 := by
+  rfl
+
+def eightRefs_9412_9580 : List (ClauseReference 52) := eightRefs_9412_9496 ++ eightRefs_9496_9580
+
+def eightModel_9412_9580 : Sat.Fmla := eightModel_9412_9496 ++ eightModel_9496_9580
+
+theorem eightMap_9412_9580 : eightRefs_9412_9580.map eightInterpret = eightModel_9412_9580 := by
+  change (eightRefs_9412_9496 ++ eightRefs_9496_9580).map eightInterpret = eightModel_9412_9496 ++ eightModel_9496_9580
+  rw [List.map_append, eightMap_9412_9496, eightMap_9496_9580]
+
+theorem eightEq_9412_9580 : eightModel_9412_9580 = ThirteenPhaseSAT.eight_refutation.node_9412_9580 := by
+  change eightModel_9412_9496 ++ eightModel_9496_9580 =
+    ThirteenPhaseSAT.eight_refutation.node_9412_9496 ++
+      ThirteenPhaseSAT.eight_refutation.node_9496_9580
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9412_9496 eightEq_9496_9580
+
+def eightRefs_9580_9664 : List (ClauseReference 52) := [
   .projected 74 108,
   .projected 74 109,
   .projected 74 110,
@@ -9749,7 +12246,16 @@ def eightReferences_9472 : List (ClauseReference 52) := [
   .projected 75 60,
   .projected 75 61,
   .projected 75 62,
-  .projected 75 63,
+  .projected 75 63]
+
+def eightModel_9580_9664 : Sat.Fmla := eightRefs_9580_9664.map eightInterpret
+
+theorem eightMap_9580_9664 : eightRefs_9580_9664.map eightInterpret = eightModel_9580_9664 := rfl
+
+theorem eightEq_9580_9664 : eightModel_9580_9664 = ThirteenPhaseSAT.eight_refutation.node_9580_9664 := by
+  rfl
+
+def eightRefs_9664_9748 : List (ClauseReference 52) := [
   .projected 75 64,
   .projected 75 65,
   .projected 75 66,
@@ -9813,9 +12319,7 @@ def eightReferences_9472 : List (ClauseReference 52) := [
   .projected 75 124,
   .projected 75 125,
   .projected 75 126,
-  .projected 75 127]
-
-def eightReferences_9728 : List (ClauseReference 52) := [
+  .projected 75 127,
   .projected 76 0,
   .projected 76 1,
   .projected 76 2,
@@ -9835,7 +12339,44 @@ def eightReferences_9728 : List (ClauseReference 52) := [
   .projected 76 16,
   .projected 76 17,
   .projected 76 18,
-  .projected 76 19,
+  .projected 76 19]
+
+def eightModel_9664_9748 : Sat.Fmla := eightRefs_9664_9748.map eightInterpret
+
+theorem eightMap_9664_9748 : eightRefs_9664_9748.map eightInterpret = eightModel_9664_9748 := rfl
+
+theorem eightEq_9664_9748 : eightModel_9664_9748 = ThirteenPhaseSAT.eight_refutation.node_9664_9748 := by
+  rfl
+
+def eightRefs_9580_9748 : List (ClauseReference 52) := eightRefs_9580_9664 ++ eightRefs_9664_9748
+
+def eightModel_9580_9748 : Sat.Fmla := eightModel_9580_9664 ++ eightModel_9664_9748
+
+theorem eightMap_9580_9748 : eightRefs_9580_9748.map eightInterpret = eightModel_9580_9748 := by
+  change (eightRefs_9580_9664 ++ eightRefs_9664_9748).map eightInterpret = eightModel_9580_9664 ++ eightModel_9664_9748
+  rw [List.map_append, eightMap_9580_9664, eightMap_9664_9748]
+
+theorem eightEq_9580_9748 : eightModel_9580_9748 = ThirteenPhaseSAT.eight_refutation.node_9580_9748 := by
+  change eightModel_9580_9664 ++ eightModel_9664_9748 =
+    ThirteenPhaseSAT.eight_refutation.node_9580_9664 ++
+      ThirteenPhaseSAT.eight_refutation.node_9664_9748
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9580_9664 eightEq_9664_9748
+
+def eightRefs_9412_9748 : List (ClauseReference 52) := eightRefs_9412_9580 ++ eightRefs_9580_9748
+
+def eightModel_9412_9748 : Sat.Fmla := eightModel_9412_9580 ++ eightModel_9580_9748
+
+theorem eightMap_9412_9748 : eightRefs_9412_9748.map eightInterpret = eightModel_9412_9748 := by
+  change (eightRefs_9412_9580 ++ eightRefs_9580_9748).map eightInterpret = eightModel_9412_9580 ++ eightModel_9580_9748
+  rw [List.map_append, eightMap_9412_9580, eightMap_9580_9748]
+
+theorem eightEq_9412_9748 : eightModel_9412_9748 = ThirteenPhaseSAT.eight_refutation.node_9412_9748 := by
+  change eightModel_9412_9580 ++ eightModel_9580_9748 =
+    ThirteenPhaseSAT.eight_refutation.node_9412_9580 ++
+      ThirteenPhaseSAT.eight_refutation.node_9580_9748
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9412_9580 eightEq_9580_9748
+
+def eightRefs_9748_9832 : List (ClauseReference 52) := [
   .projected 76 20,
   .projected 76 21,
   .projected 76 22,
@@ -9919,7 +12460,16 @@ def eightReferences_9728 : List (ClauseReference 52) := [
   .projected 76 100,
   .projected 76 101,
   .projected 76 102,
-  .projected 76 103,
+  .projected 76 103]
+
+def eightModel_9748_9832 : Sat.Fmla := eightRefs_9748_9832.map eightInterpret
+
+theorem eightMap_9748_9832 : eightRefs_9748_9832.map eightInterpret = eightModel_9748_9832 := rfl
+
+theorem eightEq_9748_9832 : eightModel_9748_9832 = ThirteenPhaseSAT.eight_refutation.node_9748_9832 := by
+  rfl
+
+def eightRefs_9832_9916 : List (ClauseReference 52) := [
   .projected 76 104,
   .projected 76 105,
   .projected 76 106,
@@ -10003,7 +12553,30 @@ def eightReferences_9728 : List (ClauseReference 52) := [
   .projected 77 56,
   .projected 77 57,
   .projected 77 58,
-  .projected 77 59,
+  .projected 77 59]
+
+def eightModel_9832_9916 : Sat.Fmla := eightRefs_9832_9916.map eightInterpret
+
+theorem eightMap_9832_9916 : eightRefs_9832_9916.map eightInterpret = eightModel_9832_9916 := rfl
+
+theorem eightEq_9832_9916 : eightModel_9832_9916 = ThirteenPhaseSAT.eight_refutation.node_9832_9916 := by
+  rfl
+
+def eightRefs_9748_9916 : List (ClauseReference 52) := eightRefs_9748_9832 ++ eightRefs_9832_9916
+
+def eightModel_9748_9916 : Sat.Fmla := eightModel_9748_9832 ++ eightModel_9832_9916
+
+theorem eightMap_9748_9916 : eightRefs_9748_9916.map eightInterpret = eightModel_9748_9916 := by
+  change (eightRefs_9748_9832 ++ eightRefs_9832_9916).map eightInterpret = eightModel_9748_9832 ++ eightModel_9832_9916
+  rw [List.map_append, eightMap_9748_9832, eightMap_9832_9916]
+
+theorem eightEq_9748_9916 : eightModel_9748_9916 = ThirteenPhaseSAT.eight_refutation.node_9748_9916 := by
+  change eightModel_9748_9832 ++ eightModel_9832_9916 =
+    ThirteenPhaseSAT.eight_refutation.node_9748_9832 ++
+      ThirteenPhaseSAT.eight_refutation.node_9832_9916
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9748_9832 eightEq_9832_9916
+
+def eightRefs_9916_10000 : List (ClauseReference 52) := [
   .projected 77 60,
   .projected 77 61,
   .projected 77 62,
@@ -10071,9 +12644,7 @@ def eightReferences_9728 : List (ClauseReference 52) := [
   .projected 77 124,
   .projected 77 125,
   .projected 77 126,
-  .projected 77 127]
-
-def eightReferences_9984 : List (ClauseReference 52) := [
+  .projected 77 127,
   .projected 78 0,
   .projected 78 1,
   .projected 78 2,
@@ -10089,7 +12660,16 @@ def eightReferences_9984 : List (ClauseReference 52) := [
   .projected 78 12,
   .projected 78 13,
   .projected 78 14,
-  .projected 78 15,
+  .projected 78 15]
+
+def eightModel_9916_10000 : Sat.Fmla := eightRefs_9916_10000.map eightInterpret
+
+theorem eightMap_9916_10000 : eightRefs_9916_10000.map eightInterpret = eightModel_9916_10000 := rfl
+
+theorem eightEq_9916_10000 : eightModel_9916_10000 = ThirteenPhaseSAT.eight_refutation.node_9916_10000 := by
+  rfl
+
+def eightRefs_10000_10084 : List (ClauseReference 52) := [
   .projected 78 16,
   .projected 78 17,
   .projected 78 18,
@@ -10173,7 +12753,58 @@ def eightReferences_9984 : List (ClauseReference 52) := [
   .projected 78 96,
   .projected 78 97,
   .projected 78 98,
-  .projected 78 99,
+  .projected 78 99]
+
+def eightModel_10000_10084 : Sat.Fmla := eightRefs_10000_10084.map eightInterpret
+
+theorem eightMap_10000_10084 : eightRefs_10000_10084.map eightInterpret = eightModel_10000_10084 := rfl
+
+theorem eightEq_10000_10084 : eightModel_10000_10084 = ThirteenPhaseSAT.eight_refutation.node_10000_10084 := by
+  rfl
+
+def eightRefs_9916_10084 : List (ClauseReference 52) := eightRefs_9916_10000 ++ eightRefs_10000_10084
+
+def eightModel_9916_10084 : Sat.Fmla := eightModel_9916_10000 ++ eightModel_10000_10084
+
+theorem eightMap_9916_10084 : eightRefs_9916_10084.map eightInterpret = eightModel_9916_10084 := by
+  change (eightRefs_9916_10000 ++ eightRefs_10000_10084).map eightInterpret = eightModel_9916_10000 ++ eightModel_10000_10084
+  rw [List.map_append, eightMap_9916_10000, eightMap_10000_10084]
+
+theorem eightEq_9916_10084 : eightModel_9916_10084 = ThirteenPhaseSAT.eight_refutation.node_9916_10084 := by
+  change eightModel_9916_10000 ++ eightModel_10000_10084 =
+    ThirteenPhaseSAT.eight_refutation.node_9916_10000 ++
+      ThirteenPhaseSAT.eight_refutation.node_10000_10084
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9916_10000 eightEq_10000_10084
+
+def eightRefs_9748_10084 : List (ClauseReference 52) := eightRefs_9748_9916 ++ eightRefs_9916_10084
+
+def eightModel_9748_10084 : Sat.Fmla := eightModel_9748_9916 ++ eightModel_9916_10084
+
+theorem eightMap_9748_10084 : eightRefs_9748_10084.map eightInterpret = eightModel_9748_10084 := by
+  change (eightRefs_9748_9916 ++ eightRefs_9916_10084).map eightInterpret = eightModel_9748_9916 ++ eightModel_9916_10084
+  rw [List.map_append, eightMap_9748_9916, eightMap_9916_10084]
+
+theorem eightEq_9748_10084 : eightModel_9748_10084 = ThirteenPhaseSAT.eight_refutation.node_9748_10084 := by
+  change eightModel_9748_9916 ++ eightModel_9916_10084 =
+    ThirteenPhaseSAT.eight_refutation.node_9748_9916 ++
+      ThirteenPhaseSAT.eight_refutation.node_9916_10084
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9748_9916 eightEq_9916_10084
+
+def eightRefs_9412_10084 : List (ClauseReference 52) := eightRefs_9412_9748 ++ eightRefs_9748_10084
+
+def eightModel_9412_10084 : Sat.Fmla := eightModel_9412_9748 ++ eightModel_9748_10084
+
+theorem eightMap_9412_10084 : eightRefs_9412_10084.map eightInterpret = eightModel_9412_10084 := by
+  change (eightRefs_9412_9748 ++ eightRefs_9748_10084).map eightInterpret = eightModel_9412_9748 ++ eightModel_9748_10084
+  rw [List.map_append, eightMap_9412_9748, eightMap_9748_10084]
+
+theorem eightEq_9412_10084 : eightModel_9412_10084 = ThirteenPhaseSAT.eight_refutation.node_9412_10084 := by
+  change eightModel_9412_9748 ++ eightModel_9748_10084 =
+    ThirteenPhaseSAT.eight_refutation.node_9412_9748 ++
+      ThirteenPhaseSAT.eight_refutation.node_9748_10084
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9412_9748 eightEq_9748_10084
+
+def eightRefs_10084_10168 : List (ClauseReference 52) := [
   .projected 78 100,
   .projected 78 101,
   .projected 78 102,
@@ -10257,7 +12888,16 @@ def eightReferences_9984 : List (ClauseReference 52) := [
   .projected 79 52,
   .projected 79 53,
   .projected 79 54,
-  .projected 79 55,
+  .projected 79 55]
+
+def eightModel_10084_10168 : Sat.Fmla := eightRefs_10084_10168.map eightInterpret
+
+theorem eightMap_10084_10168 : eightRefs_10084_10168.map eightInterpret = eightModel_10084_10168 := rfl
+
+theorem eightEq_10084_10168 : eightModel_10084_10168 = ThirteenPhaseSAT.eight_refutation.node_10084_10168 := by
+  rfl
+
+def eightRefs_10168_10252 : List (ClauseReference 52) := [
   .projected 79 56,
   .projected 79 57,
   .projected 79 58,
@@ -10329,9 +12969,7 @@ def eightReferences_9984 : List (ClauseReference 52) := [
   .projected 79 124,
   .projected 79 125,
   .projected 79 126,
-  .projected 79 127]
-
-def eightReferences_10240 : List (ClauseReference 52) := [
+  .projected 79 127,
   .projected 80 0,
   .projected 80 1,
   .projected 80 2,
@@ -10343,7 +12981,30 @@ def eightReferences_10240 : List (ClauseReference 52) := [
   .projected 80 8,
   .projected 80 9,
   .projected 80 10,
-  .projected 80 11,
+  .projected 80 11]
+
+def eightModel_10168_10252 : Sat.Fmla := eightRefs_10168_10252.map eightInterpret
+
+theorem eightMap_10168_10252 : eightRefs_10168_10252.map eightInterpret = eightModel_10168_10252 := rfl
+
+theorem eightEq_10168_10252 : eightModel_10168_10252 = ThirteenPhaseSAT.eight_refutation.node_10168_10252 := by
+  rfl
+
+def eightRefs_10084_10252 : List (ClauseReference 52) := eightRefs_10084_10168 ++ eightRefs_10168_10252
+
+def eightModel_10084_10252 : Sat.Fmla := eightModel_10084_10168 ++ eightModel_10168_10252
+
+theorem eightMap_10084_10252 : eightRefs_10084_10252.map eightInterpret = eightModel_10084_10252 := by
+  change (eightRefs_10084_10168 ++ eightRefs_10168_10252).map eightInterpret = eightModel_10084_10168 ++ eightModel_10168_10252
+  rw [List.map_append, eightMap_10084_10168, eightMap_10168_10252]
+
+theorem eightEq_10084_10252 : eightModel_10084_10252 = ThirteenPhaseSAT.eight_refutation.node_10084_10252 := by
+  change eightModel_10084_10168 ++ eightModel_10168_10252 =
+    ThirteenPhaseSAT.eight_refutation.node_10084_10168 ++
+      ThirteenPhaseSAT.eight_refutation.node_10168_10252
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10084_10168 eightEq_10168_10252
+
+def eightRefs_10252_10336 : List (ClauseReference 52) := [
   .projected 80 12,
   .projected 80 13,
   .projected 80 14,
@@ -10427,7 +13088,16 @@ def eightReferences_10240 : List (ClauseReference 52) := [
   .projected 80 92,
   .projected 80 93,
   .projected 80 94,
-  .projected 80 95,
+  .projected 80 95]
+
+def eightModel_10252_10336 : Sat.Fmla := eightRefs_10252_10336.map eightInterpret
+
+theorem eightMap_10252_10336 : eightRefs_10252_10336.map eightInterpret = eightModel_10252_10336 := rfl
+
+theorem eightEq_10252_10336 : eightModel_10252_10336 = ThirteenPhaseSAT.eight_refutation.node_10252_10336 := by
+  rfl
+
+def eightRefs_10336_10420 : List (ClauseReference 52) := [
   .projected 80 96,
   .projected 80 97,
   .projected 80 98,
@@ -10511,7 +13181,44 @@ def eightReferences_10240 : List (ClauseReference 52) := [
   .projected 81 48,
   .projected 81 49,
   .projected 81 50,
-  .projected 81 51,
+  .projected 81 51]
+
+def eightModel_10336_10420 : Sat.Fmla := eightRefs_10336_10420.map eightInterpret
+
+theorem eightMap_10336_10420 : eightRefs_10336_10420.map eightInterpret = eightModel_10336_10420 := rfl
+
+theorem eightEq_10336_10420 : eightModel_10336_10420 = ThirteenPhaseSAT.eight_refutation.node_10336_10420 := by
+  rfl
+
+def eightRefs_10252_10420 : List (ClauseReference 52) := eightRefs_10252_10336 ++ eightRefs_10336_10420
+
+def eightModel_10252_10420 : Sat.Fmla := eightModel_10252_10336 ++ eightModel_10336_10420
+
+theorem eightMap_10252_10420 : eightRefs_10252_10420.map eightInterpret = eightModel_10252_10420 := by
+  change (eightRefs_10252_10336 ++ eightRefs_10336_10420).map eightInterpret = eightModel_10252_10336 ++ eightModel_10336_10420
+  rw [List.map_append, eightMap_10252_10336, eightMap_10336_10420]
+
+theorem eightEq_10252_10420 : eightModel_10252_10420 = ThirteenPhaseSAT.eight_refutation.node_10252_10420 := by
+  change eightModel_10252_10336 ++ eightModel_10336_10420 =
+    ThirteenPhaseSAT.eight_refutation.node_10252_10336 ++
+      ThirteenPhaseSAT.eight_refutation.node_10336_10420
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10252_10336 eightEq_10336_10420
+
+def eightRefs_10084_10420 : List (ClauseReference 52) := eightRefs_10084_10252 ++ eightRefs_10252_10420
+
+def eightModel_10084_10420 : Sat.Fmla := eightModel_10084_10252 ++ eightModel_10252_10420
+
+theorem eightMap_10084_10420 : eightRefs_10084_10420.map eightInterpret = eightModel_10084_10420 := by
+  change (eightRefs_10084_10252 ++ eightRefs_10252_10420).map eightInterpret = eightModel_10084_10252 ++ eightModel_10252_10420
+  rw [List.map_append, eightMap_10084_10252, eightMap_10252_10420]
+
+theorem eightEq_10084_10420 : eightModel_10084_10420 = ThirteenPhaseSAT.eight_refutation.node_10084_10420 := by
+  change eightModel_10084_10252 ++ eightModel_10252_10420 =
+    ThirteenPhaseSAT.eight_refutation.node_10084_10252 ++
+      ThirteenPhaseSAT.eight_refutation.node_10252_10420
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10084_10252 eightEq_10252_10420
+
+def eightRefs_10420_10504 : List (ClauseReference 52) := [
   .projected 81 52,
   .projected 81 53,
   .projected 81 54,
@@ -10587,9 +13294,7 @@ def eightReferences_10240 : List (ClauseReference 52) := [
   .projected 81 124,
   .projected 81 125,
   .projected 81 126,
-  .projected 81 127]
-
-def eightReferences_10496 : List (ClauseReference 52) := [
+  .projected 81 127,
   .projected 82 0,
   .projected 82 1,
   .projected 82 2,
@@ -10597,7 +13302,16 @@ def eightReferences_10496 : List (ClauseReference 52) := [
   .projected 82 4,
   .projected 82 5,
   .projected 82 6,
-  .projected 82 7,
+  .projected 82 7]
+
+def eightModel_10420_10504 : Sat.Fmla := eightRefs_10420_10504.map eightInterpret
+
+theorem eightMap_10420_10504 : eightRefs_10420_10504.map eightInterpret = eightModel_10420_10504 := rfl
+
+theorem eightEq_10420_10504 : eightModel_10420_10504 = ThirteenPhaseSAT.eight_refutation.node_10420_10504 := by
+  rfl
+
+def eightRefs_10504_10588 : List (ClauseReference 52) := [
   .projected 82 8,
   .projected 82 9,
   .projected 82 10,
@@ -10681,7 +13395,30 @@ def eightReferences_10496 : List (ClauseReference 52) := [
   .projected 82 88,
   .projected 82 89,
   .projected 82 90,
-  .projected 82 91,
+  .projected 82 91]
+
+def eightModel_10504_10588 : Sat.Fmla := eightRefs_10504_10588.map eightInterpret
+
+theorem eightMap_10504_10588 : eightRefs_10504_10588.map eightInterpret = eightModel_10504_10588 := rfl
+
+theorem eightEq_10504_10588 : eightModel_10504_10588 = ThirteenPhaseSAT.eight_refutation.node_10504_10588 := by
+  rfl
+
+def eightRefs_10420_10588 : List (ClauseReference 52) := eightRefs_10420_10504 ++ eightRefs_10504_10588
+
+def eightModel_10420_10588 : Sat.Fmla := eightModel_10420_10504 ++ eightModel_10504_10588
+
+theorem eightMap_10420_10588 : eightRefs_10420_10588.map eightInterpret = eightModel_10420_10588 := by
+  change (eightRefs_10420_10504 ++ eightRefs_10504_10588).map eightInterpret = eightModel_10420_10504 ++ eightModel_10504_10588
+  rw [List.map_append, eightMap_10420_10504, eightMap_10504_10588]
+
+theorem eightEq_10420_10588 : eightModel_10420_10588 = ThirteenPhaseSAT.eight_refutation.node_10420_10588 := by
+  change eightModel_10420_10504 ++ eightModel_10504_10588 =
+    ThirteenPhaseSAT.eight_refutation.node_10420_10504 ++
+      ThirteenPhaseSAT.eight_refutation.node_10504_10588
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10420_10504 eightEq_10504_10588
+
+def eightRefs_10588_10672 : List (ClauseReference 52) := [
   .projected 82 92,
   .projected 82 93,
   .projected 82 94,
@@ -10765,7 +13502,16 @@ def eightReferences_10496 : List (ClauseReference 52) := [
   .projected 83 44,
   .projected 83 45,
   .projected 83 46,
-  .projected 83 47,
+  .projected 83 47]
+
+def eightModel_10588_10672 : Sat.Fmla := eightRefs_10588_10672.map eightInterpret
+
+theorem eightMap_10588_10672 : eightRefs_10588_10672.map eightInterpret = eightModel_10588_10672 := rfl
+
+theorem eightEq_10588_10672 : eightModel_10588_10672 = ThirteenPhaseSAT.eight_refutation.node_10588_10672 := by
+  rfl
+
+def eightRefs_10672_10757 : List (ClauseReference 52) := [
   .projected 83 48,
   .projected 83 49,
   .projected 83 50,
@@ -10845,14 +13591,119 @@ def eightReferences_10496 : List (ClauseReference 52) := [
   .projected 83 124,
   .projected 83 125,
   .projected 83 126,
-  .projected 83 127]
-
-def eightReferences_10752 : List (ClauseReference 52) := [
+  .projected 83 127,
   .projected 84 0,
   .projected 84 1,
   .projected 84 2,
   .projected 84 3,
-  .projected 84 4,
+  .projected 84 4]
+
+def eightModel_10672_10757 : Sat.Fmla := eightRefs_10672_10757.map eightInterpret
+
+theorem eightMap_10672_10757 : eightRefs_10672_10757.map eightInterpret = eightModel_10672_10757 := rfl
+
+theorem eightEq_10672_10757 : eightModel_10672_10757 = ThirteenPhaseSAT.eight_refutation.node_10672_10757 := by
+  rfl
+
+def eightRefs_10588_10757 : List (ClauseReference 52) := eightRefs_10588_10672 ++ eightRefs_10672_10757
+
+def eightModel_10588_10757 : Sat.Fmla := eightModel_10588_10672 ++ eightModel_10672_10757
+
+theorem eightMap_10588_10757 : eightRefs_10588_10757.map eightInterpret = eightModel_10588_10757 := by
+  change (eightRefs_10588_10672 ++ eightRefs_10672_10757).map eightInterpret = eightModel_10588_10672 ++ eightModel_10672_10757
+  rw [List.map_append, eightMap_10588_10672, eightMap_10672_10757]
+
+theorem eightEq_10588_10757 : eightModel_10588_10757 = ThirteenPhaseSAT.eight_refutation.node_10588_10757 := by
+  change eightModel_10588_10672 ++ eightModel_10672_10757 =
+    ThirteenPhaseSAT.eight_refutation.node_10588_10672 ++
+      ThirteenPhaseSAT.eight_refutation.node_10672_10757
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10588_10672 eightEq_10672_10757
+
+def eightRefs_10420_10757 : List (ClauseReference 52) := eightRefs_10420_10588 ++ eightRefs_10588_10757
+
+def eightModel_10420_10757 : Sat.Fmla := eightModel_10420_10588 ++ eightModel_10588_10757
+
+theorem eightMap_10420_10757 : eightRefs_10420_10757.map eightInterpret = eightModel_10420_10757 := by
+  change (eightRefs_10420_10588 ++ eightRefs_10588_10757).map eightInterpret = eightModel_10420_10588 ++ eightModel_10588_10757
+  rw [List.map_append, eightMap_10420_10588, eightMap_10588_10757]
+
+theorem eightEq_10420_10757 : eightModel_10420_10757 = ThirteenPhaseSAT.eight_refutation.node_10420_10757 := by
+  change eightModel_10420_10588 ++ eightModel_10588_10757 =
+    ThirteenPhaseSAT.eight_refutation.node_10420_10588 ++
+      ThirteenPhaseSAT.eight_refutation.node_10588_10757
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10420_10588 eightEq_10588_10757
+
+def eightRefs_10084_10757 : List (ClauseReference 52) := eightRefs_10084_10420 ++ eightRefs_10420_10757
+
+def eightModel_10084_10757 : Sat.Fmla := eightModel_10084_10420 ++ eightModel_10420_10757
+
+theorem eightMap_10084_10757 : eightRefs_10084_10757.map eightInterpret = eightModel_10084_10757 := by
+  change (eightRefs_10084_10420 ++ eightRefs_10420_10757).map eightInterpret = eightModel_10084_10420 ++ eightModel_10420_10757
+  rw [List.map_append, eightMap_10084_10420, eightMap_10420_10757]
+
+theorem eightEq_10084_10757 : eightModel_10084_10757 = ThirteenPhaseSAT.eight_refutation.node_10084_10757 := by
+  change eightModel_10084_10420 ++ eightModel_10420_10757 =
+    ThirteenPhaseSAT.eight_refutation.node_10084_10420 ++
+      ThirteenPhaseSAT.eight_refutation.node_10420_10757
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10084_10420 eightEq_10420_10757
+
+def eightRefs_9412_10757 : List (ClauseReference 52) := eightRefs_9412_10084 ++ eightRefs_10084_10757
+
+def eightModel_9412_10757 : Sat.Fmla := eightModel_9412_10084 ++ eightModel_10084_10757
+
+theorem eightMap_9412_10757 : eightRefs_9412_10757.map eightInterpret = eightModel_9412_10757 := by
+  change (eightRefs_9412_10084 ++ eightRefs_10084_10757).map eightInterpret = eightModel_9412_10084 ++ eightModel_10084_10757
+  rw [List.map_append, eightMap_9412_10084, eightMap_10084_10757]
+
+theorem eightEq_9412_10757 : eightModel_9412_10757 = ThirteenPhaseSAT.eight_refutation.node_9412_10757 := by
+  change eightModel_9412_10084 ++ eightModel_10084_10757 =
+    ThirteenPhaseSAT.eight_refutation.node_9412_10084 ++
+      ThirteenPhaseSAT.eight_refutation.node_10084_10757
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_9412_10084 eightEq_10084_10757
+
+def eightRefs_8067_10757 : List (ClauseReference 52) := eightRefs_8067_9412 ++ eightRefs_9412_10757
+
+def eightModel_8067_10757 : Sat.Fmla := eightModel_8067_9412 ++ eightModel_9412_10757
+
+theorem eightMap_8067_10757 : eightRefs_8067_10757.map eightInterpret = eightModel_8067_10757 := by
+  change (eightRefs_8067_9412 ++ eightRefs_9412_10757).map eightInterpret = eightModel_8067_9412 ++ eightModel_9412_10757
+  rw [List.map_append, eightMap_8067_9412, eightMap_9412_10757]
+
+theorem eightEq_8067_10757 : eightModel_8067_10757 = ThirteenPhaseSAT.eight_refutation.node_8067_10757 := by
+  change eightModel_8067_9412 ++ eightModel_9412_10757 =
+    ThirteenPhaseSAT.eight_refutation.node_8067_9412 ++
+      ThirteenPhaseSAT.eight_refutation.node_9412_10757
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_8067_9412 eightEq_9412_10757
+
+def eightRefs_5378_10757 : List (ClauseReference 52) := eightRefs_5378_8067 ++ eightRefs_8067_10757
+
+def eightModel_5378_10757 : Sat.Fmla := eightModel_5378_8067 ++ eightModel_8067_10757
+
+theorem eightMap_5378_10757 : eightRefs_5378_10757.map eightInterpret = eightModel_5378_10757 := by
+  change (eightRefs_5378_8067 ++ eightRefs_8067_10757).map eightInterpret = eightModel_5378_8067 ++ eightModel_8067_10757
+  rw [List.map_append, eightMap_5378_8067, eightMap_8067_10757]
+
+theorem eightEq_5378_10757 : eightModel_5378_10757 = ThirteenPhaseSAT.eight_refutation.node_5378_10757 := by
+  change eightModel_5378_8067 ++ eightModel_8067_10757 =
+    ThirteenPhaseSAT.eight_refutation.node_5378_8067 ++
+      ThirteenPhaseSAT.eight_refutation.node_8067_10757
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_5378_8067 eightEq_8067_10757
+
+def eightRefs_0_10757 : List (ClauseReference 52) := eightRefs_0_5378 ++ eightRefs_5378_10757
+
+def eightModel_0_10757 : Sat.Fmla := eightModel_0_5378 ++ eightModel_5378_10757
+
+theorem eightMap_0_10757 : eightRefs_0_10757.map eightInterpret = eightModel_0_10757 := by
+  change (eightRefs_0_5378 ++ eightRefs_5378_10757).map eightInterpret = eightModel_0_5378 ++ eightModel_5378_10757
+  rw [List.map_append, eightMap_0_5378, eightMap_5378_10757]
+
+theorem eightEq_0_10757 : eightModel_0_10757 = ThirteenPhaseSAT.eight_refutation.node_0_10757 := by
+  change eightModel_0_5378 ++ eightModel_5378_10757 =
+    ThirteenPhaseSAT.eight_refutation.node_0_5378 ++
+      ThirteenPhaseSAT.eight_refutation.node_5378_10757
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_5378 eightEq_5378_10757
+
+def eightRefs_10757_10841 : List (ClauseReference 52) := [
   .projected 84 5,
   .projected 84 6,
   .projected 84 7,
@@ -10936,7 +13787,16 @@ def eightReferences_10752 : List (ClauseReference 52) := [
   .projected 84 85,
   .projected 84 86,
   .projected 84 87,
-  .projected 84 88,
+  .projected 84 88]
+
+def eightModel_10757_10841 : Sat.Fmla := eightRefs_10757_10841.map eightInterpret
+
+theorem eightMap_10757_10841 : eightRefs_10757_10841.map eightInterpret = eightModel_10757_10841 := rfl
+
+theorem eightEq_10757_10841 : eightModel_10757_10841 = ThirteenPhaseSAT.eight_refutation.node_10757_10841 := by
+  rfl
+
+def eightRefs_10841_10925 : List (ClauseReference 52) := [
   .projected 84 89,
   .projected 84 90,
   .projected 84 91,
@@ -11020,7 +13880,30 @@ def eightReferences_10752 : List (ClauseReference 52) := [
   .projected 85 41,
   .projected 85 42,
   .projected 85 43,
-  .projected 85 44,
+  .projected 85 44]
+
+def eightModel_10841_10925 : Sat.Fmla := eightRefs_10841_10925.map eightInterpret
+
+theorem eightMap_10841_10925 : eightRefs_10841_10925.map eightInterpret = eightModel_10841_10925 := rfl
+
+theorem eightEq_10841_10925 : eightModel_10841_10925 = ThirteenPhaseSAT.eight_refutation.node_10841_10925 := by
+  rfl
+
+def eightRefs_10757_10925 : List (ClauseReference 52) := eightRefs_10757_10841 ++ eightRefs_10841_10925
+
+def eightModel_10757_10925 : Sat.Fmla := eightModel_10757_10841 ++ eightModel_10841_10925
+
+theorem eightMap_10757_10925 : eightRefs_10757_10925.map eightInterpret = eightModel_10757_10925 := by
+  change (eightRefs_10757_10841 ++ eightRefs_10841_10925).map eightInterpret = eightModel_10757_10841 ++ eightModel_10841_10925
+  rw [List.map_append, eightMap_10757_10841, eightMap_10841_10925]
+
+theorem eightEq_10757_10925 : eightModel_10757_10925 = ThirteenPhaseSAT.eight_refutation.node_10757_10925 := by
+  change eightModel_10757_10841 ++ eightModel_10841_10925 =
+    ThirteenPhaseSAT.eight_refutation.node_10757_10841 ++
+      ThirteenPhaseSAT.eight_refutation.node_10841_10925
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10757_10841 eightEq_10841_10925
+
+def eightRefs_10925_11009 : List (ClauseReference 52) := [
   .projected 85 45,
   .projected 85 46,
   .projected 85 47,
@@ -11103,10 +13986,17 @@ def eightReferences_10752 : List (ClauseReference 52) := [
   .projected 85 124,
   .projected 85 125,
   .projected 85 126,
-  .projected 85 127]
+  .projected 85 127,
+  .projected 86 0]
 
-def eightReferences_11008 : List (ClauseReference 52) := [
-  .projected 86 0,
+def eightModel_10925_11009 : Sat.Fmla := eightRefs_10925_11009.map eightInterpret
+
+theorem eightMap_10925_11009 : eightRefs_10925_11009.map eightInterpret = eightModel_10925_11009 := rfl
+
+theorem eightEq_10925_11009 : eightModel_10925_11009 = ThirteenPhaseSAT.eight_refutation.node_10925_11009 := by
+  rfl
+
+def eightRefs_11009_11093 : List (ClauseReference 52) := [
   .projected 86 1,
   .projected 86 2,
   .projected 86 3,
@@ -11190,7 +14080,44 @@ def eightReferences_11008 : List (ClauseReference 52) := [
   .projected 86 81,
   .projected 86 82,
   .projected 86 83,
-  .projected 86 84,
+  .projected 86 84]
+
+def eightModel_11009_11093 : Sat.Fmla := eightRefs_11009_11093.map eightInterpret
+
+theorem eightMap_11009_11093 : eightRefs_11009_11093.map eightInterpret = eightModel_11009_11093 := rfl
+
+theorem eightEq_11009_11093 : eightModel_11009_11093 = ThirteenPhaseSAT.eight_refutation.node_11009_11093 := by
+  rfl
+
+def eightRefs_10925_11093 : List (ClauseReference 52) := eightRefs_10925_11009 ++ eightRefs_11009_11093
+
+def eightModel_10925_11093 : Sat.Fmla := eightModel_10925_11009 ++ eightModel_11009_11093
+
+theorem eightMap_10925_11093 : eightRefs_10925_11093.map eightInterpret = eightModel_10925_11093 := by
+  change (eightRefs_10925_11009 ++ eightRefs_11009_11093).map eightInterpret = eightModel_10925_11009 ++ eightModel_11009_11093
+  rw [List.map_append, eightMap_10925_11009, eightMap_11009_11093]
+
+theorem eightEq_10925_11093 : eightModel_10925_11093 = ThirteenPhaseSAT.eight_refutation.node_10925_11093 := by
+  change eightModel_10925_11009 ++ eightModel_11009_11093 =
+    ThirteenPhaseSAT.eight_refutation.node_10925_11009 ++
+      ThirteenPhaseSAT.eight_refutation.node_11009_11093
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10925_11009 eightEq_11009_11093
+
+def eightRefs_10757_11093 : List (ClauseReference 52) := eightRefs_10757_10925 ++ eightRefs_10925_11093
+
+def eightModel_10757_11093 : Sat.Fmla := eightModel_10757_10925 ++ eightModel_10925_11093
+
+theorem eightMap_10757_11093 : eightRefs_10757_11093.map eightInterpret = eightModel_10757_11093 := by
+  change (eightRefs_10757_10925 ++ eightRefs_10925_11093).map eightInterpret = eightModel_10757_10925 ++ eightModel_10925_11093
+  rw [List.map_append, eightMap_10757_10925, eightMap_10925_11093]
+
+theorem eightEq_10757_11093 : eightModel_10757_11093 = ThirteenPhaseSAT.eight_refutation.node_10757_11093 := by
+  change eightModel_10757_10925 ++ eightModel_10925_11093 =
+    ThirteenPhaseSAT.eight_refutation.node_10757_10925 ++
+      ThirteenPhaseSAT.eight_refutation.node_10925_11093
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10757_10925 eightEq_10925_11093
+
+def eightRefs_11093_11177 : List (ClauseReference 52) := [
   .projected 86 85,
   .projected 86 86,
   .projected 86 87,
@@ -11274,7 +14201,16 @@ def eightReferences_11008 : List (ClauseReference 52) := [
   .projected 87 37,
   .projected 87 38,
   .projected 87 39,
-  .projected 87 40,
+  .projected 87 40]
+
+def eightModel_11093_11177 : Sat.Fmla := eightRefs_11093_11177.map eightInterpret
+
+theorem eightMap_11093_11177 : eightRefs_11093_11177.map eightInterpret = eightModel_11093_11177 := rfl
+
+theorem eightEq_11093_11177 : eightModel_11093_11177 = ThirteenPhaseSAT.eight_refutation.node_11093_11177 := by
+  rfl
+
+def eightRefs_11177_11261 : List (ClauseReference 52) := [
   .projected 87 41,
   .projected 87 42,
   .projected 87 43,
@@ -11358,12 +14294,33 @@ def eightReferences_11008 : List (ClauseReference 52) := [
   .projected 87 121,
   .projected 87 122,
   .projected 87 123,
-  .projected 87 124,
+  .projected 87 124]
+
+def eightModel_11177_11261 : Sat.Fmla := eightRefs_11177_11261.map eightInterpret
+
+theorem eightMap_11177_11261 : eightRefs_11177_11261.map eightInterpret = eightModel_11177_11261 := rfl
+
+theorem eightEq_11177_11261 : eightModel_11177_11261 = ThirteenPhaseSAT.eight_refutation.node_11177_11261 := by
+  rfl
+
+def eightRefs_11093_11261 : List (ClauseReference 52) := eightRefs_11093_11177 ++ eightRefs_11177_11261
+
+def eightModel_11093_11261 : Sat.Fmla := eightModel_11093_11177 ++ eightModel_11177_11261
+
+theorem eightMap_11093_11261 : eightRefs_11093_11261.map eightInterpret = eightModel_11093_11261 := by
+  change (eightRefs_11093_11177 ++ eightRefs_11177_11261).map eightInterpret = eightModel_11093_11177 ++ eightModel_11177_11261
+  rw [List.map_append, eightMap_11093_11177, eightMap_11177_11261]
+
+theorem eightEq_11093_11261 : eightModel_11093_11261 = ThirteenPhaseSAT.eight_refutation.node_11093_11261 := by
+  change eightModel_11093_11177 ++ eightModel_11177_11261 =
+    ThirteenPhaseSAT.eight_refutation.node_11093_11177 ++
+      ThirteenPhaseSAT.eight_refutation.node_11177_11261
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11093_11177 eightEq_11177_11261
+
+def eightRefs_11261_11345 : List (ClauseReference 52) := [
   .projected 87 125,
   .projected 87 126,
-  .projected 87 127]
-
-def eightReferences_11264 : List (ClauseReference 52) := [
+  .projected 87 127,
   .projected 88 0,
   .projected 88 1,
   .projected 88 2,
@@ -11444,7 +14401,16 @@ def eightReferences_11264 : List (ClauseReference 52) := [
   .projected 88 77,
   .projected 88 78,
   .projected 88 79,
-  .projected 88 80,
+  .projected 88 80]
+
+def eightModel_11261_11345 : Sat.Fmla := eightRefs_11261_11345.map eightInterpret
+
+theorem eightMap_11261_11345 : eightRefs_11261_11345.map eightInterpret = eightModel_11261_11345 := rfl
+
+theorem eightEq_11261_11345 : eightModel_11261_11345 = ThirteenPhaseSAT.eight_refutation.node_11261_11345 := by
+  rfl
+
+def eightRefs_11345_11429 : List (ClauseReference 52) := [
   .projected 88 81,
   .projected 88 82,
   .projected 88 83,
@@ -11528,7 +14494,58 @@ def eightReferences_11264 : List (ClauseReference 52) := [
   .projected 89 33,
   .projected 89 34,
   .projected 89 35,
-  .projected 89 36,
+  .projected 89 36]
+
+def eightModel_11345_11429 : Sat.Fmla := eightRefs_11345_11429.map eightInterpret
+
+theorem eightMap_11345_11429 : eightRefs_11345_11429.map eightInterpret = eightModel_11345_11429 := rfl
+
+theorem eightEq_11345_11429 : eightModel_11345_11429 = ThirteenPhaseSAT.eight_refutation.node_11345_11429 := by
+  rfl
+
+def eightRefs_11261_11429 : List (ClauseReference 52) := eightRefs_11261_11345 ++ eightRefs_11345_11429
+
+def eightModel_11261_11429 : Sat.Fmla := eightModel_11261_11345 ++ eightModel_11345_11429
+
+theorem eightMap_11261_11429 : eightRefs_11261_11429.map eightInterpret = eightModel_11261_11429 := by
+  change (eightRefs_11261_11345 ++ eightRefs_11345_11429).map eightInterpret = eightModel_11261_11345 ++ eightModel_11345_11429
+  rw [List.map_append, eightMap_11261_11345, eightMap_11345_11429]
+
+theorem eightEq_11261_11429 : eightModel_11261_11429 = ThirteenPhaseSAT.eight_refutation.node_11261_11429 := by
+  change eightModel_11261_11345 ++ eightModel_11345_11429 =
+    ThirteenPhaseSAT.eight_refutation.node_11261_11345 ++
+      ThirteenPhaseSAT.eight_refutation.node_11345_11429
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11261_11345 eightEq_11345_11429
+
+def eightRefs_11093_11429 : List (ClauseReference 52) := eightRefs_11093_11261 ++ eightRefs_11261_11429
+
+def eightModel_11093_11429 : Sat.Fmla := eightModel_11093_11261 ++ eightModel_11261_11429
+
+theorem eightMap_11093_11429 : eightRefs_11093_11429.map eightInterpret = eightModel_11093_11429 := by
+  change (eightRefs_11093_11261 ++ eightRefs_11261_11429).map eightInterpret = eightModel_11093_11261 ++ eightModel_11261_11429
+  rw [List.map_append, eightMap_11093_11261, eightMap_11261_11429]
+
+theorem eightEq_11093_11429 : eightModel_11093_11429 = ThirteenPhaseSAT.eight_refutation.node_11093_11429 := by
+  change eightModel_11093_11261 ++ eightModel_11261_11429 =
+    ThirteenPhaseSAT.eight_refutation.node_11093_11261 ++
+      ThirteenPhaseSAT.eight_refutation.node_11261_11429
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11093_11261 eightEq_11261_11429
+
+def eightRefs_10757_11429 : List (ClauseReference 52) := eightRefs_10757_11093 ++ eightRefs_11093_11429
+
+def eightModel_10757_11429 : Sat.Fmla := eightModel_10757_11093 ++ eightModel_11093_11429
+
+theorem eightMap_10757_11429 : eightRefs_10757_11429.map eightInterpret = eightModel_10757_11429 := by
+  change (eightRefs_10757_11093 ++ eightRefs_11093_11429).map eightInterpret = eightModel_10757_11093 ++ eightModel_11093_11429
+  rw [List.map_append, eightMap_10757_11093, eightMap_11093_11429]
+
+theorem eightEq_10757_11429 : eightModel_10757_11429 = ThirteenPhaseSAT.eight_refutation.node_10757_11429 := by
+  change eightModel_10757_11093 ++ eightModel_11093_11429 =
+    ThirteenPhaseSAT.eight_refutation.node_10757_11093 ++
+      ThirteenPhaseSAT.eight_refutation.node_11093_11429
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10757_11093 eightEq_11093_11429
+
+def eightRefs_11429_11513 : List (ClauseReference 52) := [
   .projected 89 37,
   .projected 89 38,
   .projected 89 39,
@@ -11612,16 +14629,23 @@ def eightReferences_11264 : List (ClauseReference 52) := [
   .projected 89 117,
   .projected 89 118,
   .projected 89 119,
-  .projected 89 120,
+  .projected 89 120]
+
+def eightModel_11429_11513 : Sat.Fmla := eightRefs_11429_11513.map eightInterpret
+
+theorem eightMap_11429_11513 : eightRefs_11429_11513.map eightInterpret = eightModel_11429_11513 := rfl
+
+theorem eightEq_11429_11513 : eightModel_11429_11513 = ThirteenPhaseSAT.eight_refutation.node_11429_11513 := by
+  rfl
+
+def eightRefs_11513_11597 : List (ClauseReference 52) := [
   .projected 89 121,
   .projected 89 122,
   .projected 89 123,
   .projected 89 124,
   .projected 89 125,
   .projected 89 126,
-  .projected 89 127]
-
-def eightReferences_11520 : List (ClauseReference 52) := [
+  .projected 89 127,
   .projected 90 0,
   .projected 90 1,
   .projected 90 2,
@@ -11698,7 +14722,30 @@ def eightReferences_11520 : List (ClauseReference 52) := [
   .projected 90 73,
   .projected 90 74,
   .projected 90 75,
-  .projected 90 76,
+  .projected 90 76]
+
+def eightModel_11513_11597 : Sat.Fmla := eightRefs_11513_11597.map eightInterpret
+
+theorem eightMap_11513_11597 : eightRefs_11513_11597.map eightInterpret = eightModel_11513_11597 := rfl
+
+theorem eightEq_11513_11597 : eightModel_11513_11597 = ThirteenPhaseSAT.eight_refutation.node_11513_11597 := by
+  rfl
+
+def eightRefs_11429_11597 : List (ClauseReference 52) := eightRefs_11429_11513 ++ eightRefs_11513_11597
+
+def eightModel_11429_11597 : Sat.Fmla := eightModel_11429_11513 ++ eightModel_11513_11597
+
+theorem eightMap_11429_11597 : eightRefs_11429_11597.map eightInterpret = eightModel_11429_11597 := by
+  change (eightRefs_11429_11513 ++ eightRefs_11513_11597).map eightInterpret = eightModel_11429_11513 ++ eightModel_11513_11597
+  rw [List.map_append, eightMap_11429_11513, eightMap_11513_11597]
+
+theorem eightEq_11429_11597 : eightModel_11429_11597 = ThirteenPhaseSAT.eight_refutation.node_11429_11597 := by
+  change eightModel_11429_11513 ++ eightModel_11513_11597 =
+    ThirteenPhaseSAT.eight_refutation.node_11429_11513 ++
+      ThirteenPhaseSAT.eight_refutation.node_11513_11597
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11429_11513 eightEq_11513_11597
+
+def eightRefs_11597_11681 : List (ClauseReference 52) := [
   .projected 90 77,
   .projected 90 78,
   .projected 90 79,
@@ -11782,7 +14829,16 @@ def eightReferences_11520 : List (ClauseReference 52) := [
   .projected 91 29,
   .projected 91 30,
   .projected 91 31,
-  .projected 91 32,
+  .projected 91 32]
+
+def eightModel_11597_11681 : Sat.Fmla := eightRefs_11597_11681.map eightInterpret
+
+theorem eightMap_11597_11681 : eightRefs_11597_11681.map eightInterpret = eightModel_11597_11681 := rfl
+
+theorem eightEq_11597_11681 : eightModel_11597_11681 = ThirteenPhaseSAT.eight_refutation.node_11597_11681 := by
+  rfl
+
+def eightRefs_11681_11765 : List (ClauseReference 52) := [
   .projected 91 33,
   .projected 91 34,
   .projected 91 35,
@@ -11866,7 +14922,44 @@ def eightReferences_11520 : List (ClauseReference 52) := [
   .projected 91 113,
   .projected 91 114,
   .projected 91 115,
-  .projected 91 116,
+  .projected 91 116]
+
+def eightModel_11681_11765 : Sat.Fmla := eightRefs_11681_11765.map eightInterpret
+
+theorem eightMap_11681_11765 : eightRefs_11681_11765.map eightInterpret = eightModel_11681_11765 := rfl
+
+theorem eightEq_11681_11765 : eightModel_11681_11765 = ThirteenPhaseSAT.eight_refutation.node_11681_11765 := by
+  rfl
+
+def eightRefs_11597_11765 : List (ClauseReference 52) := eightRefs_11597_11681 ++ eightRefs_11681_11765
+
+def eightModel_11597_11765 : Sat.Fmla := eightModel_11597_11681 ++ eightModel_11681_11765
+
+theorem eightMap_11597_11765 : eightRefs_11597_11765.map eightInterpret = eightModel_11597_11765 := by
+  change (eightRefs_11597_11681 ++ eightRefs_11681_11765).map eightInterpret = eightModel_11597_11681 ++ eightModel_11681_11765
+  rw [List.map_append, eightMap_11597_11681, eightMap_11681_11765]
+
+theorem eightEq_11597_11765 : eightModel_11597_11765 = ThirteenPhaseSAT.eight_refutation.node_11597_11765 := by
+  change eightModel_11597_11681 ++ eightModel_11681_11765 =
+    ThirteenPhaseSAT.eight_refutation.node_11597_11681 ++
+      ThirteenPhaseSAT.eight_refutation.node_11681_11765
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11597_11681 eightEq_11681_11765
+
+def eightRefs_11429_11765 : List (ClauseReference 52) := eightRefs_11429_11597 ++ eightRefs_11597_11765
+
+def eightModel_11429_11765 : Sat.Fmla := eightModel_11429_11597 ++ eightModel_11597_11765
+
+theorem eightMap_11429_11765 : eightRefs_11429_11765.map eightInterpret = eightModel_11429_11765 := by
+  change (eightRefs_11429_11597 ++ eightRefs_11597_11765).map eightInterpret = eightModel_11429_11597 ++ eightModel_11597_11765
+  rw [List.map_append, eightMap_11429_11597, eightMap_11597_11765]
+
+theorem eightEq_11429_11765 : eightModel_11429_11765 = ThirteenPhaseSAT.eight_refutation.node_11429_11765 := by
+  change eightModel_11429_11597 ++ eightModel_11597_11765 =
+    ThirteenPhaseSAT.eight_refutation.node_11429_11597 ++
+      ThirteenPhaseSAT.eight_refutation.node_11597_11765
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11429_11597 eightEq_11597_11765
+
+def eightRefs_11765_11849 : List (ClauseReference 52) := [
   .projected 91 117,
   .projected 91 118,
   .projected 91 119,
@@ -11877,9 +14970,7 @@ def eightReferences_11520 : List (ClauseReference 52) := [
   .projected 91 124,
   .projected 91 125,
   .projected 91 126,
-  .projected 91 127]
-
-def eightReferences_11776 : List (ClauseReference 52) := [
+  .projected 91 127,
   .projected 92 0,
   .projected 92 1,
   .projected 92 2,
@@ -11952,7 +15043,16 @@ def eightReferences_11776 : List (ClauseReference 52) := [
   .projected 92 69,
   .projected 92 70,
   .projected 92 71,
-  .projected 92 72,
+  .projected 92 72]
+
+def eightModel_11765_11849 : Sat.Fmla := eightRefs_11765_11849.map eightInterpret
+
+theorem eightMap_11765_11849 : eightRefs_11765_11849.map eightInterpret = eightModel_11765_11849 := rfl
+
+theorem eightEq_11765_11849 : eightModel_11765_11849 = ThirteenPhaseSAT.eight_refutation.node_11765_11849 := by
+  rfl
+
+def eightRefs_11849_11933 : List (ClauseReference 52) := [
   .projected 92 73,
   .projected 92 74,
   .projected 92 75,
@@ -12036,7 +15136,30 @@ def eightReferences_11776 : List (ClauseReference 52) := [
   .projected 93 25,
   .projected 93 26,
   .projected 93 27,
-  .projected 93 28,
+  .projected 93 28]
+
+def eightModel_11849_11933 : Sat.Fmla := eightRefs_11849_11933.map eightInterpret
+
+theorem eightMap_11849_11933 : eightRefs_11849_11933.map eightInterpret = eightModel_11849_11933 := rfl
+
+theorem eightEq_11849_11933 : eightModel_11849_11933 = ThirteenPhaseSAT.eight_refutation.node_11849_11933 := by
+  rfl
+
+def eightRefs_11765_11933 : List (ClauseReference 52) := eightRefs_11765_11849 ++ eightRefs_11849_11933
+
+def eightModel_11765_11933 : Sat.Fmla := eightModel_11765_11849 ++ eightModel_11849_11933
+
+theorem eightMap_11765_11933 : eightRefs_11765_11933.map eightInterpret = eightModel_11765_11933 := by
+  change (eightRefs_11765_11849 ++ eightRefs_11849_11933).map eightInterpret = eightModel_11765_11849 ++ eightModel_11849_11933
+  rw [List.map_append, eightMap_11765_11849, eightMap_11849_11933]
+
+theorem eightEq_11765_11933 : eightModel_11765_11933 = ThirteenPhaseSAT.eight_refutation.node_11765_11933 := by
+  change eightModel_11765_11849 ++ eightModel_11849_11933 =
+    ThirteenPhaseSAT.eight_refutation.node_11765_11849 ++
+      ThirteenPhaseSAT.eight_refutation.node_11849_11933
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11765_11849 eightEq_11849_11933
+
+def eightRefs_11933_12017 : List (ClauseReference 52) := [
   .projected 93 29,
   .projected 93 30,
   .projected 93 31,
@@ -12120,7 +15243,16 @@ def eightReferences_11776 : List (ClauseReference 52) := [
   .projected 93 109,
   .projected 93 110,
   .projected 93 111,
-  .projected 93 112,
+  .projected 93 112]
+
+def eightModel_11933_12017 : Sat.Fmla := eightRefs_11933_12017.map eightInterpret
+
+theorem eightMap_11933_12017 : eightRefs_11933_12017.map eightInterpret = eightModel_11933_12017 := rfl
+
+theorem eightEq_11933_12017 : eightModel_11933_12017 = ThirteenPhaseSAT.eight_refutation.node_11933_12017 := by
+  rfl
+
+def eightRefs_12017_12101 : List (ClauseReference 52) := [
   .projected 93 113,
   .projected 93 114,
   .projected 93 115,
@@ -12135,9 +15267,7 @@ def eightReferences_11776 : List (ClauseReference 52) := [
   .projected 93 124,
   .projected 93 125,
   .projected 93 126,
-  .projected 93 127]
-
-def eightReferences_12032 : List (ClauseReference 52) := [
+  .projected 93 127,
   .projected 94 0,
   .projected 94 1,
   .projected 94 2,
@@ -12206,7 +15336,72 @@ def eightReferences_12032 : List (ClauseReference 52) := [
   .projected 94 65,
   .projected 94 66,
   .projected 94 67,
-  .projected 94 68,
+  .projected 94 68]
+
+def eightModel_12017_12101 : Sat.Fmla := eightRefs_12017_12101.map eightInterpret
+
+theorem eightMap_12017_12101 : eightRefs_12017_12101.map eightInterpret = eightModel_12017_12101 := rfl
+
+theorem eightEq_12017_12101 : eightModel_12017_12101 = ThirteenPhaseSAT.eight_refutation.node_12017_12101 := by
+  rfl
+
+def eightRefs_11933_12101 : List (ClauseReference 52) := eightRefs_11933_12017 ++ eightRefs_12017_12101
+
+def eightModel_11933_12101 : Sat.Fmla := eightModel_11933_12017 ++ eightModel_12017_12101
+
+theorem eightMap_11933_12101 : eightRefs_11933_12101.map eightInterpret = eightModel_11933_12101 := by
+  change (eightRefs_11933_12017 ++ eightRefs_12017_12101).map eightInterpret = eightModel_11933_12017 ++ eightModel_12017_12101
+  rw [List.map_append, eightMap_11933_12017, eightMap_12017_12101]
+
+theorem eightEq_11933_12101 : eightModel_11933_12101 = ThirteenPhaseSAT.eight_refutation.node_11933_12101 := by
+  change eightModel_11933_12017 ++ eightModel_12017_12101 =
+    ThirteenPhaseSAT.eight_refutation.node_11933_12017 ++
+      ThirteenPhaseSAT.eight_refutation.node_12017_12101
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11933_12017 eightEq_12017_12101
+
+def eightRefs_11765_12101 : List (ClauseReference 52) := eightRefs_11765_11933 ++ eightRefs_11933_12101
+
+def eightModel_11765_12101 : Sat.Fmla := eightModel_11765_11933 ++ eightModel_11933_12101
+
+theorem eightMap_11765_12101 : eightRefs_11765_12101.map eightInterpret = eightModel_11765_12101 := by
+  change (eightRefs_11765_11933 ++ eightRefs_11933_12101).map eightInterpret = eightModel_11765_11933 ++ eightModel_11933_12101
+  rw [List.map_append, eightMap_11765_11933, eightMap_11933_12101]
+
+theorem eightEq_11765_12101 : eightModel_11765_12101 = ThirteenPhaseSAT.eight_refutation.node_11765_12101 := by
+  change eightModel_11765_11933 ++ eightModel_11933_12101 =
+    ThirteenPhaseSAT.eight_refutation.node_11765_11933 ++
+      ThirteenPhaseSAT.eight_refutation.node_11933_12101
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11765_11933 eightEq_11933_12101
+
+def eightRefs_11429_12101 : List (ClauseReference 52) := eightRefs_11429_11765 ++ eightRefs_11765_12101
+
+def eightModel_11429_12101 : Sat.Fmla := eightModel_11429_11765 ++ eightModel_11765_12101
+
+theorem eightMap_11429_12101 : eightRefs_11429_12101.map eightInterpret = eightModel_11429_12101 := by
+  change (eightRefs_11429_11765 ++ eightRefs_11765_12101).map eightInterpret = eightModel_11429_11765 ++ eightModel_11765_12101
+  rw [List.map_append, eightMap_11429_11765, eightMap_11765_12101]
+
+theorem eightEq_11429_12101 : eightModel_11429_12101 = ThirteenPhaseSAT.eight_refutation.node_11429_12101 := by
+  change eightModel_11429_11765 ++ eightModel_11765_12101 =
+    ThirteenPhaseSAT.eight_refutation.node_11429_11765 ++
+      ThirteenPhaseSAT.eight_refutation.node_11765_12101
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_11429_11765 eightEq_11765_12101
+
+def eightRefs_10757_12101 : List (ClauseReference 52) := eightRefs_10757_11429 ++ eightRefs_11429_12101
+
+def eightModel_10757_12101 : Sat.Fmla := eightModel_10757_11429 ++ eightModel_11429_12101
+
+theorem eightMap_10757_12101 : eightRefs_10757_12101.map eightInterpret = eightModel_10757_12101 := by
+  change (eightRefs_10757_11429 ++ eightRefs_11429_12101).map eightInterpret = eightModel_10757_11429 ++ eightModel_11429_12101
+  rw [List.map_append, eightMap_10757_11429, eightMap_11429_12101]
+
+theorem eightEq_10757_12101 : eightModel_10757_12101 = ThirteenPhaseSAT.eight_refutation.node_10757_12101 := by
+  change eightModel_10757_11429 ++ eightModel_11429_12101 =
+    ThirteenPhaseSAT.eight_refutation.node_10757_11429 ++
+      ThirteenPhaseSAT.eight_refutation.node_11429_12101
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10757_11429 eightEq_11429_12101
+
+def eightRefs_12101_12185 : List (ClauseReference 52) := [
   .projected 94 69,
   .projected 94 70,
   .projected 94 71,
@@ -12290,7 +15485,16 @@ def eightReferences_12032 : List (ClauseReference 52) := [
   .projected 95 21,
   .projected 95 22,
   .projected 95 23,
-  .projected 95 24,
+  .projected 95 24]
+
+def eightModel_12101_12185 : Sat.Fmla := eightRefs_12101_12185.map eightInterpret
+
+theorem eightMap_12101_12185 : eightRefs_12101_12185.map eightInterpret = eightModel_12101_12185 := rfl
+
+theorem eightEq_12101_12185 : eightModel_12101_12185 = ThirteenPhaseSAT.eight_refutation.node_12101_12185 := by
+  rfl
+
+def eightRefs_12185_12269 : List (ClauseReference 52) := [
   .projected 95 25,
   .projected 95 26,
   .projected 95 27,
@@ -12374,7 +15578,30 @@ def eightReferences_12032 : List (ClauseReference 52) := [
   .projected 95 105,
   .projected 95 106,
   .projected 95 107,
-  .projected 95 108,
+  .projected 95 108]
+
+def eightModel_12185_12269 : Sat.Fmla := eightRefs_12185_12269.map eightInterpret
+
+theorem eightMap_12185_12269 : eightRefs_12185_12269.map eightInterpret = eightModel_12185_12269 := rfl
+
+theorem eightEq_12185_12269 : eightModel_12185_12269 = ThirteenPhaseSAT.eight_refutation.node_12185_12269 := by
+  rfl
+
+def eightRefs_12101_12269 : List (ClauseReference 52) := eightRefs_12101_12185 ++ eightRefs_12185_12269
+
+def eightModel_12101_12269 : Sat.Fmla := eightModel_12101_12185 ++ eightModel_12185_12269
+
+theorem eightMap_12101_12269 : eightRefs_12101_12269.map eightInterpret = eightModel_12101_12269 := by
+  change (eightRefs_12101_12185 ++ eightRefs_12185_12269).map eightInterpret = eightModel_12101_12185 ++ eightModel_12185_12269
+  rw [List.map_append, eightMap_12101_12185, eightMap_12185_12269]
+
+theorem eightEq_12101_12269 : eightModel_12101_12269 = ThirteenPhaseSAT.eight_refutation.node_12101_12269 := by
+  change eightModel_12101_12185 ++ eightModel_12185_12269 =
+    ThirteenPhaseSAT.eight_refutation.node_12101_12185 ++
+      ThirteenPhaseSAT.eight_refutation.node_12185_12269
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12101_12185 eightEq_12185_12269
+
+def eightRefs_12269_12353 : List (ClauseReference 52) := [
   .projected 95 109,
   .projected 95 110,
   .projected 95 111,
@@ -12393,9 +15620,7 @@ def eightReferences_12032 : List (ClauseReference 52) := [
   .projected 95 124,
   .projected 95 125,
   .projected 95 126,
-  .projected 95 127]
-
-def eightReferences_12288 : List (ClauseReference 52) := [
+  .projected 95 127,
   .projected 96 0,
   .projected 96 1,
   .projected 96 2,
@@ -12460,7 +15685,16 @@ def eightReferences_12288 : List (ClauseReference 52) := [
   .projected 96 61,
   .projected 96 62,
   .projected 96 63,
-  .projected 96 64,
+  .projected 96 64]
+
+def eightModel_12269_12353 : Sat.Fmla := eightRefs_12269_12353.map eightInterpret
+
+theorem eightMap_12269_12353 : eightRefs_12269_12353.map eightInterpret = eightModel_12269_12353 := rfl
+
+theorem eightEq_12269_12353 : eightModel_12269_12353 = ThirteenPhaseSAT.eight_refutation.node_12269_12353 := by
+  rfl
+
+def eightRefs_12353_12437 : List (ClauseReference 52) := [
   .projected 96 65,
   .projected 96 66,
   .projected 96 67,
@@ -12544,7 +15778,44 @@ def eightReferences_12288 : List (ClauseReference 52) := [
   .projected 97 17,
   .projected 97 18,
   .projected 97 19,
-  .projected 97 20,
+  .projected 97 20]
+
+def eightModel_12353_12437 : Sat.Fmla := eightRefs_12353_12437.map eightInterpret
+
+theorem eightMap_12353_12437 : eightRefs_12353_12437.map eightInterpret = eightModel_12353_12437 := rfl
+
+theorem eightEq_12353_12437 : eightModel_12353_12437 = ThirteenPhaseSAT.eight_refutation.node_12353_12437 := by
+  rfl
+
+def eightRefs_12269_12437 : List (ClauseReference 52) := eightRefs_12269_12353 ++ eightRefs_12353_12437
+
+def eightModel_12269_12437 : Sat.Fmla := eightModel_12269_12353 ++ eightModel_12353_12437
+
+theorem eightMap_12269_12437 : eightRefs_12269_12437.map eightInterpret = eightModel_12269_12437 := by
+  change (eightRefs_12269_12353 ++ eightRefs_12353_12437).map eightInterpret = eightModel_12269_12353 ++ eightModel_12353_12437
+  rw [List.map_append, eightMap_12269_12353, eightMap_12353_12437]
+
+theorem eightEq_12269_12437 : eightModel_12269_12437 = ThirteenPhaseSAT.eight_refutation.node_12269_12437 := by
+  change eightModel_12269_12353 ++ eightModel_12353_12437 =
+    ThirteenPhaseSAT.eight_refutation.node_12269_12353 ++
+      ThirteenPhaseSAT.eight_refutation.node_12353_12437
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12269_12353 eightEq_12353_12437
+
+def eightRefs_12101_12437 : List (ClauseReference 52) := eightRefs_12101_12269 ++ eightRefs_12269_12437
+
+def eightModel_12101_12437 : Sat.Fmla := eightModel_12101_12269 ++ eightModel_12269_12437
+
+theorem eightMap_12101_12437 : eightRefs_12101_12437.map eightInterpret = eightModel_12101_12437 := by
+  change (eightRefs_12101_12269 ++ eightRefs_12269_12437).map eightInterpret = eightModel_12101_12269 ++ eightModel_12269_12437
+  rw [List.map_append, eightMap_12101_12269, eightMap_12269_12437]
+
+theorem eightEq_12101_12437 : eightModel_12101_12437 = ThirteenPhaseSAT.eight_refutation.node_12101_12437 := by
+  change eightModel_12101_12269 ++ eightModel_12269_12437 =
+    ThirteenPhaseSAT.eight_refutation.node_12101_12269 ++
+      ThirteenPhaseSAT.eight_refutation.node_12269_12437
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12101_12269 eightEq_12269_12437
+
+def eightRefs_12437_12521 : List (ClauseReference 52) := [
   .projected 97 21,
   .projected 97 22,
   .projected 97 23,
@@ -12628,7 +15899,16 @@ def eightReferences_12288 : List (ClauseReference 52) := [
   .projected 97 101,
   .projected 97 102,
   .projected 97 103,
-  .projected 97 104,
+  .projected 97 104]
+
+def eightModel_12437_12521 : Sat.Fmla := eightRefs_12437_12521.map eightInterpret
+
+theorem eightMap_12437_12521 : eightRefs_12437_12521.map eightInterpret = eightModel_12437_12521 := rfl
+
+theorem eightEq_12437_12521 : eightModel_12437_12521 = ThirteenPhaseSAT.eight_refutation.node_12437_12521 := by
+  rfl
+
+def eightRefs_12521_12605 : List (ClauseReference 52) := [
   .projected 97 105,
   .projected 97 106,
   .projected 97 107,
@@ -12651,9 +15931,7 @@ def eightReferences_12288 : List (ClauseReference 52) := [
   .projected 97 124,
   .projected 97 125,
   .projected 97 126,
-  .projected 97 127]
-
-def eightReferences_12544 : List (ClauseReference 52) := [
+  .projected 97 127,
   .projected 98 0,
   .projected 98 1,
   .projected 98 2,
@@ -12714,7 +15992,30 @@ def eightReferences_12544 : List (ClauseReference 52) := [
   .projected 98 57,
   .projected 98 58,
   .projected 98 59,
-  .projected 98 60,
+  .projected 98 60]
+
+def eightModel_12521_12605 : Sat.Fmla := eightRefs_12521_12605.map eightInterpret
+
+theorem eightMap_12521_12605 : eightRefs_12521_12605.map eightInterpret = eightModel_12521_12605 := rfl
+
+theorem eightEq_12521_12605 : eightModel_12521_12605 = ThirteenPhaseSAT.eight_refutation.node_12521_12605 := by
+  rfl
+
+def eightRefs_12437_12605 : List (ClauseReference 52) := eightRefs_12437_12521 ++ eightRefs_12521_12605
+
+def eightModel_12437_12605 : Sat.Fmla := eightModel_12437_12521 ++ eightModel_12521_12605
+
+theorem eightMap_12437_12605 : eightRefs_12437_12605.map eightInterpret = eightModel_12437_12605 := by
+  change (eightRefs_12437_12521 ++ eightRefs_12521_12605).map eightInterpret = eightModel_12437_12521 ++ eightModel_12521_12605
+  rw [List.map_append, eightMap_12437_12521, eightMap_12521_12605]
+
+theorem eightEq_12437_12605 : eightModel_12437_12605 = ThirteenPhaseSAT.eight_refutation.node_12437_12605 := by
+  change eightModel_12437_12521 ++ eightModel_12521_12605 =
+    ThirteenPhaseSAT.eight_refutation.node_12437_12521 ++
+      ThirteenPhaseSAT.eight_refutation.node_12521_12605
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12437_12521 eightEq_12521_12605
+
+def eightRefs_12605_12689 : List (ClauseReference 52) := [
   .projected 98 61,
   .projected 98 62,
   .projected 98 63,
@@ -12798,7 +16099,16 @@ def eightReferences_12544 : List (ClauseReference 52) := [
   .projected 99 13,
   .projected 99 14,
   .projected 99 15,
-  .projected 99 16,
+  .projected 99 16]
+
+def eightModel_12605_12689 : Sat.Fmla := eightRefs_12605_12689.map eightInterpret
+
+theorem eightMap_12605_12689 : eightRefs_12605_12689.map eightInterpret = eightModel_12605_12689 := rfl
+
+theorem eightEq_12605_12689 : eightModel_12605_12689 = ThirteenPhaseSAT.eight_refutation.node_12605_12689 := by
+  rfl
+
+def eightRefs_12689_12773 : List (ClauseReference 52) := [
   .projected 99 17,
   .projected 99 18,
   .projected 99 19,
@@ -12882,7 +16192,58 @@ def eightReferences_12544 : List (ClauseReference 52) := [
   .projected 99 97,
   .projected 99 98,
   .projected 99 99,
-  .projected 99 100,
+  .projected 99 100]
+
+def eightModel_12689_12773 : Sat.Fmla := eightRefs_12689_12773.map eightInterpret
+
+theorem eightMap_12689_12773 : eightRefs_12689_12773.map eightInterpret = eightModel_12689_12773 := rfl
+
+theorem eightEq_12689_12773 : eightModel_12689_12773 = ThirteenPhaseSAT.eight_refutation.node_12689_12773 := by
+  rfl
+
+def eightRefs_12605_12773 : List (ClauseReference 52) := eightRefs_12605_12689 ++ eightRefs_12689_12773
+
+def eightModel_12605_12773 : Sat.Fmla := eightModel_12605_12689 ++ eightModel_12689_12773
+
+theorem eightMap_12605_12773 : eightRefs_12605_12773.map eightInterpret = eightModel_12605_12773 := by
+  change (eightRefs_12605_12689 ++ eightRefs_12689_12773).map eightInterpret = eightModel_12605_12689 ++ eightModel_12689_12773
+  rw [List.map_append, eightMap_12605_12689, eightMap_12689_12773]
+
+theorem eightEq_12605_12773 : eightModel_12605_12773 = ThirteenPhaseSAT.eight_refutation.node_12605_12773 := by
+  change eightModel_12605_12689 ++ eightModel_12689_12773 =
+    ThirteenPhaseSAT.eight_refutation.node_12605_12689 ++
+      ThirteenPhaseSAT.eight_refutation.node_12689_12773
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12605_12689 eightEq_12689_12773
+
+def eightRefs_12437_12773 : List (ClauseReference 52) := eightRefs_12437_12605 ++ eightRefs_12605_12773
+
+def eightModel_12437_12773 : Sat.Fmla := eightModel_12437_12605 ++ eightModel_12605_12773
+
+theorem eightMap_12437_12773 : eightRefs_12437_12773.map eightInterpret = eightModel_12437_12773 := by
+  change (eightRefs_12437_12605 ++ eightRefs_12605_12773).map eightInterpret = eightModel_12437_12605 ++ eightModel_12605_12773
+  rw [List.map_append, eightMap_12437_12605, eightMap_12605_12773]
+
+theorem eightEq_12437_12773 : eightModel_12437_12773 = ThirteenPhaseSAT.eight_refutation.node_12437_12773 := by
+  change eightModel_12437_12605 ++ eightModel_12605_12773 =
+    ThirteenPhaseSAT.eight_refutation.node_12437_12605 ++
+      ThirteenPhaseSAT.eight_refutation.node_12605_12773
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12437_12605 eightEq_12605_12773
+
+def eightRefs_12101_12773 : List (ClauseReference 52) := eightRefs_12101_12437 ++ eightRefs_12437_12773
+
+def eightModel_12101_12773 : Sat.Fmla := eightModel_12101_12437 ++ eightModel_12437_12773
+
+theorem eightMap_12101_12773 : eightRefs_12101_12773.map eightInterpret = eightModel_12101_12773 := by
+  change (eightRefs_12101_12437 ++ eightRefs_12437_12773).map eightInterpret = eightModel_12101_12437 ++ eightModel_12437_12773
+  rw [List.map_append, eightMap_12101_12437, eightMap_12437_12773]
+
+theorem eightEq_12101_12773 : eightModel_12101_12773 = ThirteenPhaseSAT.eight_refutation.node_12101_12773 := by
+  change eightModel_12101_12437 ++ eightModel_12437_12773 =
+    ThirteenPhaseSAT.eight_refutation.node_12101_12437 ++
+      ThirteenPhaseSAT.eight_refutation.node_12437_12773
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12101_12437 eightEq_12437_12773
+
+def eightRefs_12773_12857 : List (ClauseReference 52) := [
   .projected 99 101,
   .projected 99 102,
   .projected 99 103,
@@ -12909,9 +16270,7 @@ def eightReferences_12544 : List (ClauseReference 52) := [
   .projected 99 124,
   .projected 99 125,
   .projected 99 126,
-  .projected 99 127]
-
-def eightReferences_12800 : List (ClauseReference 52) := [
+  .projected 99 127,
   .projected 100 0,
   .projected 100 1,
   .projected 100 2,
@@ -12968,7 +16327,16 @@ def eightReferences_12800 : List (ClauseReference 52) := [
   .projected 100 53,
   .projected 100 54,
   .projected 100 55,
-  .projected 100 56,
+  .projected 100 56]
+
+def eightModel_12773_12857 : Sat.Fmla := eightRefs_12773_12857.map eightInterpret
+
+theorem eightMap_12773_12857 : eightRefs_12773_12857.map eightInterpret = eightModel_12773_12857 := rfl
+
+theorem eightEq_12773_12857 : eightModel_12773_12857 = ThirteenPhaseSAT.eight_refutation.node_12773_12857 := by
+  rfl
+
+def eightRefs_12857_12941 : List (ClauseReference 52) := [
   .projected 100 57,
   .projected 100 58,
   .projected 100 59,
@@ -13052,7 +16420,30 @@ def eightReferences_12800 : List (ClauseReference 52) := [
   .projected 101 9,
   .projected 101 10,
   .projected 101 11,
-  .projected 101 12,
+  .projected 101 12]
+
+def eightModel_12857_12941 : Sat.Fmla := eightRefs_12857_12941.map eightInterpret
+
+theorem eightMap_12857_12941 : eightRefs_12857_12941.map eightInterpret = eightModel_12857_12941 := rfl
+
+theorem eightEq_12857_12941 : eightModel_12857_12941 = ThirteenPhaseSAT.eight_refutation.node_12857_12941 := by
+  rfl
+
+def eightRefs_12773_12941 : List (ClauseReference 52) := eightRefs_12773_12857 ++ eightRefs_12857_12941
+
+def eightModel_12773_12941 : Sat.Fmla := eightModel_12773_12857 ++ eightModel_12857_12941
+
+theorem eightMap_12773_12941 : eightRefs_12773_12941.map eightInterpret = eightModel_12773_12941 := by
+  change (eightRefs_12773_12857 ++ eightRefs_12857_12941).map eightInterpret = eightModel_12773_12857 ++ eightModel_12857_12941
+  rw [List.map_append, eightMap_12773_12857, eightMap_12857_12941]
+
+theorem eightEq_12773_12941 : eightModel_12773_12941 = ThirteenPhaseSAT.eight_refutation.node_12773_12941 := by
+  change eightModel_12773_12857 ++ eightModel_12857_12941 =
+    ThirteenPhaseSAT.eight_refutation.node_12773_12857 ++
+      ThirteenPhaseSAT.eight_refutation.node_12857_12941
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12773_12857 eightEq_12857_12941
+
+def eightRefs_12941_13025 : List (ClauseReference 52) := [
   .projected 101 13,
   .projected 101 14,
   .projected 101 15,
@@ -13136,7 +16527,16 @@ def eightReferences_12800 : List (ClauseReference 52) := [
   .projected 101 93,
   .projected 101 94,
   .projected 101 95,
-  .projected 101 96,
+  .projected 101 96]
+
+def eightModel_12941_13025 : Sat.Fmla := eightRefs_12941_13025.map eightInterpret
+
+theorem eightMap_12941_13025 : eightRefs_12941_13025.map eightInterpret = eightModel_12941_13025 := rfl
+
+theorem eightEq_12941_13025 : eightModel_12941_13025 = ThirteenPhaseSAT.eight_refutation.node_12941_13025 := by
+  rfl
+
+def eightRefs_13025_13109 : List (ClauseReference 52) := [
   .projected 101 97,
   .projected 101 98,
   .projected 101 99,
@@ -13167,9 +16567,7 @@ def eightReferences_12800 : List (ClauseReference 52) := [
   .projected 101 124,
   .projected 101 125,
   .projected 101 126,
-  .projected 101 127]
-
-def eightReferences_13056 : List (ClauseReference 52) := [
+  .projected 101 127,
   .projected 102 0,
   .projected 102 1,
   .projected 102 2,
@@ -13222,7 +16620,44 @@ def eightReferences_13056 : List (ClauseReference 52) := [
   .projected 102 49,
   .projected 102 50,
   .projected 102 51,
-  .projected 102 52,
+  .projected 102 52]
+
+def eightModel_13025_13109 : Sat.Fmla := eightRefs_13025_13109.map eightInterpret
+
+theorem eightMap_13025_13109 : eightRefs_13025_13109.map eightInterpret = eightModel_13025_13109 := rfl
+
+theorem eightEq_13025_13109 : eightModel_13025_13109 = ThirteenPhaseSAT.eight_refutation.node_13025_13109 := by
+  rfl
+
+def eightRefs_12941_13109 : List (ClauseReference 52) := eightRefs_12941_13025 ++ eightRefs_13025_13109
+
+def eightModel_12941_13109 : Sat.Fmla := eightModel_12941_13025 ++ eightModel_13025_13109
+
+theorem eightMap_12941_13109 : eightRefs_12941_13109.map eightInterpret = eightModel_12941_13109 := by
+  change (eightRefs_12941_13025 ++ eightRefs_13025_13109).map eightInterpret = eightModel_12941_13025 ++ eightModel_13025_13109
+  rw [List.map_append, eightMap_12941_13025, eightMap_13025_13109]
+
+theorem eightEq_12941_13109 : eightModel_12941_13109 = ThirteenPhaseSAT.eight_refutation.node_12941_13109 := by
+  change eightModel_12941_13025 ++ eightModel_13025_13109 =
+    ThirteenPhaseSAT.eight_refutation.node_12941_13025 ++
+      ThirteenPhaseSAT.eight_refutation.node_13025_13109
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12941_13025 eightEq_13025_13109
+
+def eightRefs_12773_13109 : List (ClauseReference 52) := eightRefs_12773_12941 ++ eightRefs_12941_13109
+
+def eightModel_12773_13109 : Sat.Fmla := eightModel_12773_12941 ++ eightModel_12941_13109
+
+theorem eightMap_12773_13109 : eightRefs_12773_13109.map eightInterpret = eightModel_12773_13109 := by
+  change (eightRefs_12773_12941 ++ eightRefs_12941_13109).map eightInterpret = eightModel_12773_12941 ++ eightModel_12941_13109
+  rw [List.map_append, eightMap_12773_12941, eightMap_12941_13109]
+
+theorem eightEq_12773_13109 : eightModel_12773_13109 = ThirteenPhaseSAT.eight_refutation.node_12773_13109 := by
+  change eightModel_12773_12941 ++ eightModel_12941_13109 =
+    ThirteenPhaseSAT.eight_refutation.node_12773_12941 ++
+      ThirteenPhaseSAT.eight_refutation.node_12941_13109
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12773_12941 eightEq_12941_13109
+
+def eightRefs_13109_13193 : List (ClauseReference 52) := [
   .projected 102 53,
   .projected 102 54,
   .projected 102 55,
@@ -13306,7 +16741,16 @@ def eightReferences_13056 : List (ClauseReference 52) := [
   .projected 103 5,
   .projected 103 6,
   .projected 103 7,
-  .projected 103 8,
+  .projected 103 8]
+
+def eightModel_13109_13193 : Sat.Fmla := eightRefs_13109_13193.map eightInterpret
+
+theorem eightMap_13109_13193 : eightRefs_13109_13193.map eightInterpret = eightModel_13109_13193 := rfl
+
+theorem eightEq_13109_13193 : eightModel_13109_13193 = ThirteenPhaseSAT.eight_refutation.node_13109_13193 := by
+  rfl
+
+def eightRefs_13193_13277 : List (ClauseReference 52) := [
   .projected 103 9,
   .projected 103 10,
   .projected 103 11,
@@ -13390,7 +16834,30 @@ def eightReferences_13056 : List (ClauseReference 52) := [
   .projected 103 89,
   .projected 103 90,
   .projected 103 91,
-  .projected 103 92,
+  .projected 103 92]
+
+def eightModel_13193_13277 : Sat.Fmla := eightRefs_13193_13277.map eightInterpret
+
+theorem eightMap_13193_13277 : eightRefs_13193_13277.map eightInterpret = eightModel_13193_13277 := rfl
+
+theorem eightEq_13193_13277 : eightModel_13193_13277 = ThirteenPhaseSAT.eight_refutation.node_13193_13277 := by
+  rfl
+
+def eightRefs_13109_13277 : List (ClauseReference 52) := eightRefs_13109_13193 ++ eightRefs_13193_13277
+
+def eightModel_13109_13277 : Sat.Fmla := eightModel_13109_13193 ++ eightModel_13193_13277
+
+theorem eightMap_13109_13277 : eightRefs_13109_13277.map eightInterpret = eightModel_13109_13277 := by
+  change (eightRefs_13109_13193 ++ eightRefs_13193_13277).map eightInterpret = eightModel_13109_13193 ++ eightModel_13193_13277
+  rw [List.map_append, eightMap_13109_13193, eightMap_13193_13277]
+
+theorem eightEq_13109_13277 : eightModel_13109_13277 = ThirteenPhaseSAT.eight_refutation.node_13109_13277 := by
+  change eightModel_13109_13193 ++ eightModel_13193_13277 =
+    ThirteenPhaseSAT.eight_refutation.node_13109_13193 ++
+      ThirteenPhaseSAT.eight_refutation.node_13193_13277
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13109_13193 eightEq_13193_13277
+
+def eightRefs_13277_13361 : List (ClauseReference 52) := [
   .projected 103 93,
   .projected 103 94,
   .projected 103 95,
@@ -13425,9 +16892,7 @@ def eightReferences_13056 : List (ClauseReference 52) := [
   .projected 103 124,
   .projected 103 125,
   .projected 103 126,
-  .projected 103 127]
-
-def eightReferences_13312 : List (ClauseReference 52) := [
+  .projected 103 127,
   .projected 104 0,
   .projected 104 1,
   .projected 104 2,
@@ -13476,7 +16941,16 @@ def eightReferences_13312 : List (ClauseReference 52) := [
   .projected 104 45,
   .projected 104 46,
   .projected 104 47,
-  .projected 104 48,
+  .projected 104 48]
+
+def eightModel_13277_13361 : Sat.Fmla := eightRefs_13277_13361.map eightInterpret
+
+theorem eightMap_13277_13361 : eightRefs_13277_13361.map eightInterpret = eightModel_13277_13361 := rfl
+
+theorem eightEq_13277_13361 : eightModel_13277_13361 = ThirteenPhaseSAT.eight_refutation.node_13277_13361 := by
+  rfl
+
+def eightRefs_13361_13446 : List (ClauseReference 52) := [
   .projected 104 49,
   .projected 104 50,
   .projected 104 51,
@@ -13561,7 +17035,86 @@ def eightReferences_13312 : List (ClauseReference 52) := [
   .projected 105 2,
   .projected 105 3,
   .projected 105 4,
-  .projected 105 5,
+  .projected 105 5]
+
+def eightModel_13361_13446 : Sat.Fmla := eightRefs_13361_13446.map eightInterpret
+
+theorem eightMap_13361_13446 : eightRefs_13361_13446.map eightInterpret = eightModel_13361_13446 := rfl
+
+theorem eightEq_13361_13446 : eightModel_13361_13446 = ThirteenPhaseSAT.eight_refutation.node_13361_13446 := by
+  rfl
+
+def eightRefs_13277_13446 : List (ClauseReference 52) := eightRefs_13277_13361 ++ eightRefs_13361_13446
+
+def eightModel_13277_13446 : Sat.Fmla := eightModel_13277_13361 ++ eightModel_13361_13446
+
+theorem eightMap_13277_13446 : eightRefs_13277_13446.map eightInterpret = eightModel_13277_13446 := by
+  change (eightRefs_13277_13361 ++ eightRefs_13361_13446).map eightInterpret = eightModel_13277_13361 ++ eightModel_13361_13446
+  rw [List.map_append, eightMap_13277_13361, eightMap_13361_13446]
+
+theorem eightEq_13277_13446 : eightModel_13277_13446 = ThirteenPhaseSAT.eight_refutation.node_13277_13446 := by
+  change eightModel_13277_13361 ++ eightModel_13361_13446 =
+    ThirteenPhaseSAT.eight_refutation.node_13277_13361 ++
+      ThirteenPhaseSAT.eight_refutation.node_13361_13446
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13277_13361 eightEq_13361_13446
+
+def eightRefs_13109_13446 : List (ClauseReference 52) := eightRefs_13109_13277 ++ eightRefs_13277_13446
+
+def eightModel_13109_13446 : Sat.Fmla := eightModel_13109_13277 ++ eightModel_13277_13446
+
+theorem eightMap_13109_13446 : eightRefs_13109_13446.map eightInterpret = eightModel_13109_13446 := by
+  change (eightRefs_13109_13277 ++ eightRefs_13277_13446).map eightInterpret = eightModel_13109_13277 ++ eightModel_13277_13446
+  rw [List.map_append, eightMap_13109_13277, eightMap_13277_13446]
+
+theorem eightEq_13109_13446 : eightModel_13109_13446 = ThirteenPhaseSAT.eight_refutation.node_13109_13446 := by
+  change eightModel_13109_13277 ++ eightModel_13277_13446 =
+    ThirteenPhaseSAT.eight_refutation.node_13109_13277 ++
+      ThirteenPhaseSAT.eight_refutation.node_13277_13446
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13109_13277 eightEq_13277_13446
+
+def eightRefs_12773_13446 : List (ClauseReference 52) := eightRefs_12773_13109 ++ eightRefs_13109_13446
+
+def eightModel_12773_13446 : Sat.Fmla := eightModel_12773_13109 ++ eightModel_13109_13446
+
+theorem eightMap_12773_13446 : eightRefs_12773_13446.map eightInterpret = eightModel_12773_13446 := by
+  change (eightRefs_12773_13109 ++ eightRefs_13109_13446).map eightInterpret = eightModel_12773_13109 ++ eightModel_13109_13446
+  rw [List.map_append, eightMap_12773_13109, eightMap_13109_13446]
+
+theorem eightEq_12773_13446 : eightModel_12773_13446 = ThirteenPhaseSAT.eight_refutation.node_12773_13446 := by
+  change eightModel_12773_13109 ++ eightModel_13109_13446 =
+    ThirteenPhaseSAT.eight_refutation.node_12773_13109 ++
+      ThirteenPhaseSAT.eight_refutation.node_13109_13446
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12773_13109 eightEq_13109_13446
+
+def eightRefs_12101_13446 : List (ClauseReference 52) := eightRefs_12101_12773 ++ eightRefs_12773_13446
+
+def eightModel_12101_13446 : Sat.Fmla := eightModel_12101_12773 ++ eightModel_12773_13446
+
+theorem eightMap_12101_13446 : eightRefs_12101_13446.map eightInterpret = eightModel_12101_13446 := by
+  change (eightRefs_12101_12773 ++ eightRefs_12773_13446).map eightInterpret = eightModel_12101_12773 ++ eightModel_12773_13446
+  rw [List.map_append, eightMap_12101_12773, eightMap_12773_13446]
+
+theorem eightEq_12101_13446 : eightModel_12101_13446 = ThirteenPhaseSAT.eight_refutation.node_12101_13446 := by
+  change eightModel_12101_12773 ++ eightModel_12773_13446 =
+    ThirteenPhaseSAT.eight_refutation.node_12101_12773 ++
+      ThirteenPhaseSAT.eight_refutation.node_12773_13446
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_12101_12773 eightEq_12773_13446
+
+def eightRefs_10757_13446 : List (ClauseReference 52) := eightRefs_10757_12101 ++ eightRefs_12101_13446
+
+def eightModel_10757_13446 : Sat.Fmla := eightModel_10757_12101 ++ eightModel_12101_13446
+
+theorem eightMap_10757_13446 : eightRefs_10757_13446.map eightInterpret = eightModel_10757_13446 := by
+  change (eightRefs_10757_12101 ++ eightRefs_12101_13446).map eightInterpret = eightModel_10757_12101 ++ eightModel_12101_13446
+  rw [List.map_append, eightMap_10757_12101, eightMap_12101_13446]
+
+theorem eightEq_10757_13446 : eightModel_10757_13446 = ThirteenPhaseSAT.eight_refutation.node_10757_13446 := by
+  change eightModel_10757_12101 ++ eightModel_12101_13446 =
+    ThirteenPhaseSAT.eight_refutation.node_10757_12101 ++
+      ThirteenPhaseSAT.eight_refutation.node_12101_13446
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10757_12101 eightEq_12101_13446
+
+def eightRefs_13446_13530 : List (ClauseReference 52) := [
   .projected 105 6,
   .projected 105 7,
   .projected 105 8,
@@ -13645,7 +17198,16 @@ def eightReferences_13312 : List (ClauseReference 52) := [
   .projected 105 86,
   .projected 105 87,
   .projected 105 88,
-  .projected 105 89,
+  .projected 105 89]
+
+def eightModel_13446_13530 : Sat.Fmla := eightRefs_13446_13530.map eightInterpret
+
+theorem eightMap_13446_13530 : eightRefs_13446_13530.map eightInterpret = eightModel_13446_13530 := rfl
+
+theorem eightEq_13446_13530 : eightModel_13446_13530 = ThirteenPhaseSAT.eight_refutation.node_13446_13530 := by
+  rfl
+
+def eightRefs_13530_13614 : List (ClauseReference 52) := [
   .projected 105 90,
   .projected 105 91,
   .projected 105 92,
@@ -13683,9 +17245,7 @@ def eightReferences_13312 : List (ClauseReference 52) := [
   .projected 105 124,
   .projected 105 125,
   .projected 105 126,
-  .projected 105 127]
-
-def eightReferences_13568 : List (ClauseReference 52) := [
+  .projected 105 127,
   .projected 106 0,
   .projected 106 1,
   .projected 106 2,
@@ -13731,7 +17291,30 @@ def eightReferences_13568 : List (ClauseReference 52) := [
   .projected 106 42,
   .projected 106 43,
   .projected 106 44,
-  .projected 106 45,
+  .projected 106 45]
+
+def eightModel_13530_13614 : Sat.Fmla := eightRefs_13530_13614.map eightInterpret
+
+theorem eightMap_13530_13614 : eightRefs_13530_13614.map eightInterpret = eightModel_13530_13614 := rfl
+
+theorem eightEq_13530_13614 : eightModel_13530_13614 = ThirteenPhaseSAT.eight_refutation.node_13530_13614 := by
+  rfl
+
+def eightRefs_13446_13614 : List (ClauseReference 52) := eightRefs_13446_13530 ++ eightRefs_13530_13614
+
+def eightModel_13446_13614 : Sat.Fmla := eightModel_13446_13530 ++ eightModel_13530_13614
+
+theorem eightMap_13446_13614 : eightRefs_13446_13614.map eightInterpret = eightModel_13446_13614 := by
+  change (eightRefs_13446_13530 ++ eightRefs_13530_13614).map eightInterpret = eightModel_13446_13530 ++ eightModel_13530_13614
+  rw [List.map_append, eightMap_13446_13530, eightMap_13530_13614]
+
+theorem eightEq_13446_13614 : eightModel_13446_13614 = ThirteenPhaseSAT.eight_refutation.node_13446_13614 := by
+  change eightModel_13446_13530 ++ eightModel_13530_13614 =
+    ThirteenPhaseSAT.eight_refutation.node_13446_13530 ++
+      ThirteenPhaseSAT.eight_refutation.node_13530_13614
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13446_13530 eightEq_13530_13614
+
+def eightRefs_13614_13698 : List (ClauseReference 52) := [
   .projected 106 46,
   .projected 106 47,
   .projected 106 48,
@@ -13815,7 +17398,16 @@ def eightReferences_13568 : List (ClauseReference 52) := [
   .projected 106 126,
   .projected 106 127,
   .projected 107 0,
-  .projected 107 1,
+  .projected 107 1]
+
+def eightModel_13614_13698 : Sat.Fmla := eightRefs_13614_13698.map eightInterpret
+
+theorem eightMap_13614_13698 : eightRefs_13614_13698.map eightInterpret = eightModel_13614_13698 := rfl
+
+theorem eightEq_13614_13698 : eightModel_13614_13698 = ThirteenPhaseSAT.eight_refutation.node_13614_13698 := by
+  rfl
+
+def eightRefs_13698_13782 : List (ClauseReference 52) := [
   .projected 107 2,
   .projected 107 3,
   .projected 107 4,
@@ -13899,7 +17491,44 @@ def eightReferences_13568 : List (ClauseReference 52) := [
   .projected 107 82,
   .projected 107 83,
   .projected 107 84,
-  .projected 107 85,
+  .projected 107 85]
+
+def eightModel_13698_13782 : Sat.Fmla := eightRefs_13698_13782.map eightInterpret
+
+theorem eightMap_13698_13782 : eightRefs_13698_13782.map eightInterpret = eightModel_13698_13782 := rfl
+
+theorem eightEq_13698_13782 : eightModel_13698_13782 = ThirteenPhaseSAT.eight_refutation.node_13698_13782 := by
+  rfl
+
+def eightRefs_13614_13782 : List (ClauseReference 52) := eightRefs_13614_13698 ++ eightRefs_13698_13782
+
+def eightModel_13614_13782 : Sat.Fmla := eightModel_13614_13698 ++ eightModel_13698_13782
+
+theorem eightMap_13614_13782 : eightRefs_13614_13782.map eightInterpret = eightModel_13614_13782 := by
+  change (eightRefs_13614_13698 ++ eightRefs_13698_13782).map eightInterpret = eightModel_13614_13698 ++ eightModel_13698_13782
+  rw [List.map_append, eightMap_13614_13698, eightMap_13698_13782]
+
+theorem eightEq_13614_13782 : eightModel_13614_13782 = ThirteenPhaseSAT.eight_refutation.node_13614_13782 := by
+  change eightModel_13614_13698 ++ eightModel_13698_13782 =
+    ThirteenPhaseSAT.eight_refutation.node_13614_13698 ++
+      ThirteenPhaseSAT.eight_refutation.node_13698_13782
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13614_13698 eightEq_13698_13782
+
+def eightRefs_13446_13782 : List (ClauseReference 52) := eightRefs_13446_13614 ++ eightRefs_13614_13782
+
+def eightModel_13446_13782 : Sat.Fmla := eightModel_13446_13614 ++ eightModel_13614_13782
+
+theorem eightMap_13446_13782 : eightRefs_13446_13782.map eightInterpret = eightModel_13446_13782 := by
+  change (eightRefs_13446_13614 ++ eightRefs_13614_13782).map eightInterpret = eightModel_13446_13614 ++ eightModel_13614_13782
+  rw [List.map_append, eightMap_13446_13614, eightMap_13614_13782]
+
+theorem eightEq_13446_13782 : eightModel_13446_13782 = ThirteenPhaseSAT.eight_refutation.node_13446_13782 := by
+  change eightModel_13446_13614 ++ eightModel_13614_13782 =
+    ThirteenPhaseSAT.eight_refutation.node_13446_13614 ++
+      ThirteenPhaseSAT.eight_refutation.node_13614_13782
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13446_13614 eightEq_13614_13782
+
+def eightRefs_13782_13866 : List (ClauseReference 52) := [
   .projected 107 86,
   .projected 107 87,
   .projected 107 88,
@@ -13941,9 +17570,7 @@ def eightReferences_13568 : List (ClauseReference 52) := [
   .projected 107 124,
   .projected 107 125,
   .projected 107 126,
-  .projected 107 127]
-
-def eightReferences_13824 : List (ClauseReference 52) := [
+  .projected 107 127,
   .projected 108 0,
   .projected 108 1,
   .projected 108 2,
@@ -13985,7 +17612,16 @@ def eightReferences_13824 : List (ClauseReference 52) := [
   .projected 108 38,
   .projected 108 39,
   .projected 108 40,
-  .projected 108 41,
+  .projected 108 41]
+
+def eightModel_13782_13866 : Sat.Fmla := eightRefs_13782_13866.map eightInterpret
+
+theorem eightMap_13782_13866 : eightRefs_13782_13866.map eightInterpret = eightModel_13782_13866 := rfl
+
+theorem eightEq_13782_13866 : eightModel_13782_13866 = ThirteenPhaseSAT.eight_refutation.node_13782_13866 := by
+  rfl
+
+def eightRefs_13866_13950 : List (ClauseReference 52) := [
   .projected 108 42,
   .projected 108 43,
   .projected 108 44,
@@ -14069,7 +17705,30 @@ def eightReferences_13824 : List (ClauseReference 52) := [
   .projected 108 122,
   .projected 108 123,
   .projected 108 124,
-  .projected 108 125,
+  .projected 108 125]
+
+def eightModel_13866_13950 : Sat.Fmla := eightRefs_13866_13950.map eightInterpret
+
+theorem eightMap_13866_13950 : eightRefs_13866_13950.map eightInterpret = eightModel_13866_13950 := rfl
+
+theorem eightEq_13866_13950 : eightModel_13866_13950 = ThirteenPhaseSAT.eight_refutation.node_13866_13950 := by
+  rfl
+
+def eightRefs_13782_13950 : List (ClauseReference 52) := eightRefs_13782_13866 ++ eightRefs_13866_13950
+
+def eightModel_13782_13950 : Sat.Fmla := eightModel_13782_13866 ++ eightModel_13866_13950
+
+theorem eightMap_13782_13950 : eightRefs_13782_13950.map eightInterpret = eightModel_13782_13950 := by
+  change (eightRefs_13782_13866 ++ eightRefs_13866_13950).map eightInterpret = eightModel_13782_13866 ++ eightModel_13866_13950
+  rw [List.map_append, eightMap_13782_13866, eightMap_13866_13950]
+
+theorem eightEq_13782_13950 : eightModel_13782_13950 = ThirteenPhaseSAT.eight_refutation.node_13782_13950 := by
+  change eightModel_13782_13866 ++ eightModel_13866_13950 =
+    ThirteenPhaseSAT.eight_refutation.node_13782_13866 ++
+      ThirteenPhaseSAT.eight_refutation.node_13866_13950
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13782_13866 eightEq_13866_13950
+
+def eightRefs_13950_14034 : List (ClauseReference 52) := [
   .projected 108 126,
   .projected 108 127,
   .projected 109 0,
@@ -14153,7 +17812,16 @@ def eightReferences_13824 : List (ClauseReference 52) := [
   .projected 109 78,
   .projected 109 79,
   .projected 109 80,
-  .projected 109 81,
+  .projected 109 81]
+
+def eightModel_13950_14034 : Sat.Fmla := eightRefs_13950_14034.map eightInterpret
+
+theorem eightMap_13950_14034 : eightRefs_13950_14034.map eightInterpret = eightModel_13950_14034 := rfl
+
+theorem eightEq_13950_14034 : eightModel_13950_14034 = ThirteenPhaseSAT.eight_refutation.node_13950_14034 := by
+  rfl
+
+def eightRefs_14034_14118 : List (ClauseReference 52) := [
   .projected 109 82,
   .projected 109 83,
   .projected 109 84,
@@ -14199,9 +17867,7 @@ def eightReferences_13824 : List (ClauseReference 52) := [
   .projected 109 124,
   .projected 109 125,
   .projected 109 126,
-  .projected 109 127]
-
-def eightReferences_14080 : List (ClauseReference 52) := [
+  .projected 109 127,
   .projected 110 0,
   .projected 110 1,
   .projected 110 2,
@@ -14239,7 +17905,58 @@ def eightReferences_14080 : List (ClauseReference 52) := [
   .projected 110 34,
   .projected 110 35,
   .projected 110 36,
-  .projected 110 37,
+  .projected 110 37]
+
+def eightModel_14034_14118 : Sat.Fmla := eightRefs_14034_14118.map eightInterpret
+
+theorem eightMap_14034_14118 : eightRefs_14034_14118.map eightInterpret = eightModel_14034_14118 := rfl
+
+theorem eightEq_14034_14118 : eightModel_14034_14118 = ThirteenPhaseSAT.eight_refutation.node_14034_14118 := by
+  rfl
+
+def eightRefs_13950_14118 : List (ClauseReference 52) := eightRefs_13950_14034 ++ eightRefs_14034_14118
+
+def eightModel_13950_14118 : Sat.Fmla := eightModel_13950_14034 ++ eightModel_14034_14118
+
+theorem eightMap_13950_14118 : eightRefs_13950_14118.map eightInterpret = eightModel_13950_14118 := by
+  change (eightRefs_13950_14034 ++ eightRefs_14034_14118).map eightInterpret = eightModel_13950_14034 ++ eightModel_14034_14118
+  rw [List.map_append, eightMap_13950_14034, eightMap_14034_14118]
+
+theorem eightEq_13950_14118 : eightModel_13950_14118 = ThirteenPhaseSAT.eight_refutation.node_13950_14118 := by
+  change eightModel_13950_14034 ++ eightModel_14034_14118 =
+    ThirteenPhaseSAT.eight_refutation.node_13950_14034 ++
+      ThirteenPhaseSAT.eight_refutation.node_14034_14118
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13950_14034 eightEq_14034_14118
+
+def eightRefs_13782_14118 : List (ClauseReference 52) := eightRefs_13782_13950 ++ eightRefs_13950_14118
+
+def eightModel_13782_14118 : Sat.Fmla := eightModel_13782_13950 ++ eightModel_13950_14118
+
+theorem eightMap_13782_14118 : eightRefs_13782_14118.map eightInterpret = eightModel_13782_14118 := by
+  change (eightRefs_13782_13950 ++ eightRefs_13950_14118).map eightInterpret = eightModel_13782_13950 ++ eightModel_13950_14118
+  rw [List.map_append, eightMap_13782_13950, eightMap_13950_14118]
+
+theorem eightEq_13782_14118 : eightModel_13782_14118 = ThirteenPhaseSAT.eight_refutation.node_13782_14118 := by
+  change eightModel_13782_13950 ++ eightModel_13950_14118 =
+    ThirteenPhaseSAT.eight_refutation.node_13782_13950 ++
+      ThirteenPhaseSAT.eight_refutation.node_13950_14118
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13782_13950 eightEq_13950_14118
+
+def eightRefs_13446_14118 : List (ClauseReference 52) := eightRefs_13446_13782 ++ eightRefs_13782_14118
+
+def eightModel_13446_14118 : Sat.Fmla := eightModel_13446_13782 ++ eightModel_13782_14118
+
+theorem eightMap_13446_14118 : eightRefs_13446_14118.map eightInterpret = eightModel_13446_14118 := by
+  change (eightRefs_13446_13782 ++ eightRefs_13782_14118).map eightInterpret = eightModel_13446_13782 ++ eightModel_13782_14118
+  rw [List.map_append, eightMap_13446_13782, eightMap_13782_14118]
+
+theorem eightEq_13446_14118 : eightModel_13446_14118 = ThirteenPhaseSAT.eight_refutation.node_13446_14118 := by
+  change eightModel_13446_13782 ++ eightModel_13782_14118 =
+    ThirteenPhaseSAT.eight_refutation.node_13446_13782 ++
+      ThirteenPhaseSAT.eight_refutation.node_13782_14118
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13446_13782 eightEq_13782_14118
+
+def eightRefs_14118_14202 : List (ClauseReference 52) := [
   .projected 110 38,
   .projected 110 39,
   .projected 110 40,
@@ -14323,7 +18040,16 @@ def eightReferences_14080 : List (ClauseReference 52) := [
   .projected 110 118,
   .projected 110 119,
   .projected 110 120,
-  .projected 110 121,
+  .projected 110 121]
+
+def eightModel_14118_14202 : Sat.Fmla := eightRefs_14118_14202.map eightInterpret
+
+theorem eightMap_14118_14202 : eightRefs_14118_14202.map eightInterpret = eightModel_14118_14202 := rfl
+
+theorem eightEq_14118_14202 : eightModel_14118_14202 = ThirteenPhaseSAT.eight_refutation.node_14118_14202 := by
+  rfl
+
+def eightRefs_14202_14286 : List (ClauseReference 52) := [
   .projected 110 122,
   .projected 110 123,
   .projected 110 124,
@@ -14407,7 +18133,30 @@ def eightReferences_14080 : List (ClauseReference 52) := [
   .projected 111 74,
   .projected 111 75,
   .projected 111 76,
-  .projected 111 77,
+  .projected 111 77]
+
+def eightModel_14202_14286 : Sat.Fmla := eightRefs_14202_14286.map eightInterpret
+
+theorem eightMap_14202_14286 : eightRefs_14202_14286.map eightInterpret = eightModel_14202_14286 := rfl
+
+theorem eightEq_14202_14286 : eightModel_14202_14286 = ThirteenPhaseSAT.eight_refutation.node_14202_14286 := by
+  rfl
+
+def eightRefs_14118_14286 : List (ClauseReference 52) := eightRefs_14118_14202 ++ eightRefs_14202_14286
+
+def eightModel_14118_14286 : Sat.Fmla := eightModel_14118_14202 ++ eightModel_14202_14286
+
+theorem eightMap_14118_14286 : eightRefs_14118_14286.map eightInterpret = eightModel_14118_14286 := by
+  change (eightRefs_14118_14202 ++ eightRefs_14202_14286).map eightInterpret = eightModel_14118_14202 ++ eightModel_14202_14286
+  rw [List.map_append, eightMap_14118_14202, eightMap_14202_14286]
+
+theorem eightEq_14118_14286 : eightModel_14118_14286 = ThirteenPhaseSAT.eight_refutation.node_14118_14286 := by
+  change eightModel_14118_14202 ++ eightModel_14202_14286 =
+    ThirteenPhaseSAT.eight_refutation.node_14118_14202 ++
+      ThirteenPhaseSAT.eight_refutation.node_14202_14286
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14118_14202 eightEq_14202_14286
+
+def eightRefs_14286_14370 : List (ClauseReference 52) := [
   .projected 111 78,
   .projected 111 79,
   .projected 111 80,
@@ -14457,9 +18206,7 @@ def eightReferences_14080 : List (ClauseReference 52) := [
   .projected 111 124,
   .projected 111 125,
   .projected 111 126,
-  .projected 111 127]
-
-def eightReferences_14336 : List (ClauseReference 52) := [
+  .projected 111 127,
   .projected 112 0,
   .projected 112 1,
   .projected 112 2,
@@ -14493,7 +18240,16 @@ def eightReferences_14336 : List (ClauseReference 52) := [
   .projected 112 30,
   .projected 112 31,
   .projected 112 32,
-  .projected 112 33,
+  .projected 112 33]
+
+def eightModel_14286_14370 : Sat.Fmla := eightRefs_14286_14370.map eightInterpret
+
+theorem eightMap_14286_14370 : eightRefs_14286_14370.map eightInterpret = eightModel_14286_14370 := rfl
+
+theorem eightEq_14286_14370 : eightModel_14286_14370 = ThirteenPhaseSAT.eight_refutation.node_14286_14370 := by
+  rfl
+
+def eightRefs_14370_14454 : List (ClauseReference 52) := [
   .projected 112 34,
   .projected 112 35,
   .projected 112 36,
@@ -14577,7 +18333,44 @@ def eightReferences_14336 : List (ClauseReference 52) := [
   .projected 112 114,
   .projected 112 115,
   .projected 112 116,
-  .projected 112 117,
+  .projected 112 117]
+
+def eightModel_14370_14454 : Sat.Fmla := eightRefs_14370_14454.map eightInterpret
+
+theorem eightMap_14370_14454 : eightRefs_14370_14454.map eightInterpret = eightModel_14370_14454 := rfl
+
+theorem eightEq_14370_14454 : eightModel_14370_14454 = ThirteenPhaseSAT.eight_refutation.node_14370_14454 := by
+  rfl
+
+def eightRefs_14286_14454 : List (ClauseReference 52) := eightRefs_14286_14370 ++ eightRefs_14370_14454
+
+def eightModel_14286_14454 : Sat.Fmla := eightModel_14286_14370 ++ eightModel_14370_14454
+
+theorem eightMap_14286_14454 : eightRefs_14286_14454.map eightInterpret = eightModel_14286_14454 := by
+  change (eightRefs_14286_14370 ++ eightRefs_14370_14454).map eightInterpret = eightModel_14286_14370 ++ eightModel_14370_14454
+  rw [List.map_append, eightMap_14286_14370, eightMap_14370_14454]
+
+theorem eightEq_14286_14454 : eightModel_14286_14454 = ThirteenPhaseSAT.eight_refutation.node_14286_14454 := by
+  change eightModel_14286_14370 ++ eightModel_14370_14454 =
+    ThirteenPhaseSAT.eight_refutation.node_14286_14370 ++
+      ThirteenPhaseSAT.eight_refutation.node_14370_14454
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14286_14370 eightEq_14370_14454
+
+def eightRefs_14118_14454 : List (ClauseReference 52) := eightRefs_14118_14286 ++ eightRefs_14286_14454
+
+def eightModel_14118_14454 : Sat.Fmla := eightModel_14118_14286 ++ eightModel_14286_14454
+
+theorem eightMap_14118_14454 : eightRefs_14118_14454.map eightInterpret = eightModel_14118_14454 := by
+  change (eightRefs_14118_14286 ++ eightRefs_14286_14454).map eightInterpret = eightModel_14118_14286 ++ eightModel_14286_14454
+  rw [List.map_append, eightMap_14118_14286, eightMap_14286_14454]
+
+theorem eightEq_14118_14454 : eightModel_14118_14454 = ThirteenPhaseSAT.eight_refutation.node_14118_14454 := by
+  change eightModel_14118_14286 ++ eightModel_14286_14454 =
+    ThirteenPhaseSAT.eight_refutation.node_14118_14286 ++
+      ThirteenPhaseSAT.eight_refutation.node_14286_14454
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14118_14286 eightEq_14286_14454
+
+def eightRefs_14454_14538 : List (ClauseReference 52) := [
   .projected 112 118,
   .projected 112 119,
   .projected 112 120,
@@ -14661,7 +18454,16 @@ def eightReferences_14336 : List (ClauseReference 52) := [
   .projected 113 70,
   .projected 113 71,
   .projected 113 72,
-  .projected 113 73,
+  .projected 113 73]
+
+def eightModel_14454_14538 : Sat.Fmla := eightRefs_14454_14538.map eightInterpret
+
+theorem eightMap_14454_14538 : eightRefs_14454_14538.map eightInterpret = eightModel_14454_14538 := rfl
+
+theorem eightEq_14454_14538 : eightModel_14454_14538 = ThirteenPhaseSAT.eight_refutation.node_14454_14538 := by
+  rfl
+
+def eightRefs_14538_14622 : List (ClauseReference 52) := [
   .projected 113 74,
   .projected 113 75,
   .projected 113 76,
@@ -14715,9 +18517,7 @@ def eightReferences_14336 : List (ClauseReference 52) := [
   .projected 113 124,
   .projected 113 125,
   .projected 113 126,
-  .projected 113 127]
-
-def eightReferences_14592 : List (ClauseReference 52) := [
+  .projected 113 127,
   .projected 114 0,
   .projected 114 1,
   .projected 114 2,
@@ -14747,7 +18547,30 @@ def eightReferences_14592 : List (ClauseReference 52) := [
   .projected 114 26,
   .projected 114 27,
   .projected 114 28,
-  .projected 114 29,
+  .projected 114 29]
+
+def eightModel_14538_14622 : Sat.Fmla := eightRefs_14538_14622.map eightInterpret
+
+theorem eightMap_14538_14622 : eightRefs_14538_14622.map eightInterpret = eightModel_14538_14622 := rfl
+
+theorem eightEq_14538_14622 : eightModel_14538_14622 = ThirteenPhaseSAT.eight_refutation.node_14538_14622 := by
+  rfl
+
+def eightRefs_14454_14622 : List (ClauseReference 52) := eightRefs_14454_14538 ++ eightRefs_14538_14622
+
+def eightModel_14454_14622 : Sat.Fmla := eightModel_14454_14538 ++ eightModel_14538_14622
+
+theorem eightMap_14454_14622 : eightRefs_14454_14622.map eightInterpret = eightModel_14454_14622 := by
+  change (eightRefs_14454_14538 ++ eightRefs_14538_14622).map eightInterpret = eightModel_14454_14538 ++ eightModel_14538_14622
+  rw [List.map_append, eightMap_14454_14538, eightMap_14538_14622]
+
+theorem eightEq_14454_14622 : eightModel_14454_14622 = ThirteenPhaseSAT.eight_refutation.node_14454_14622 := by
+  change eightModel_14454_14538 ++ eightModel_14538_14622 =
+    ThirteenPhaseSAT.eight_refutation.node_14454_14538 ++
+      ThirteenPhaseSAT.eight_refutation.node_14538_14622
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14454_14538 eightEq_14538_14622
+
+def eightRefs_14622_14706 : List (ClauseReference 52) := [
   .projected 114 30,
   .projected 114 31,
   .projected 114 32,
@@ -14831,7 +18654,16 @@ def eightReferences_14592 : List (ClauseReference 52) := [
   .projected 114 110,
   .projected 114 111,
   .projected 114 112,
-  .projected 114 113,
+  .projected 114 113]
+
+def eightModel_14622_14706 : Sat.Fmla := eightRefs_14622_14706.map eightInterpret
+
+theorem eightMap_14622_14706 : eightRefs_14622_14706.map eightInterpret = eightModel_14622_14706 := rfl
+
+theorem eightEq_14622_14706 : eightModel_14622_14706 = ThirteenPhaseSAT.eight_refutation.node_14622_14706 := by
+  rfl
+
+def eightRefs_14706_14790 : List (ClauseReference 52) := [
   .projected 114 114,
   .projected 114 115,
   .projected 114 116,
@@ -14915,7 +18747,72 @@ def eightReferences_14592 : List (ClauseReference 52) := [
   .projected 115 66,
   .projected 115 67,
   .projected 115 68,
-  .projected 115 69,
+  .projected 115 69]
+
+def eightModel_14706_14790 : Sat.Fmla := eightRefs_14706_14790.map eightInterpret
+
+theorem eightMap_14706_14790 : eightRefs_14706_14790.map eightInterpret = eightModel_14706_14790 := rfl
+
+theorem eightEq_14706_14790 : eightModel_14706_14790 = ThirteenPhaseSAT.eight_refutation.node_14706_14790 := by
+  rfl
+
+def eightRefs_14622_14790 : List (ClauseReference 52) := eightRefs_14622_14706 ++ eightRefs_14706_14790
+
+def eightModel_14622_14790 : Sat.Fmla := eightModel_14622_14706 ++ eightModel_14706_14790
+
+theorem eightMap_14622_14790 : eightRefs_14622_14790.map eightInterpret = eightModel_14622_14790 := by
+  change (eightRefs_14622_14706 ++ eightRefs_14706_14790).map eightInterpret = eightModel_14622_14706 ++ eightModel_14706_14790
+  rw [List.map_append, eightMap_14622_14706, eightMap_14706_14790]
+
+theorem eightEq_14622_14790 : eightModel_14622_14790 = ThirteenPhaseSAT.eight_refutation.node_14622_14790 := by
+  change eightModel_14622_14706 ++ eightModel_14706_14790 =
+    ThirteenPhaseSAT.eight_refutation.node_14622_14706 ++
+      ThirteenPhaseSAT.eight_refutation.node_14706_14790
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14622_14706 eightEq_14706_14790
+
+def eightRefs_14454_14790 : List (ClauseReference 52) := eightRefs_14454_14622 ++ eightRefs_14622_14790
+
+def eightModel_14454_14790 : Sat.Fmla := eightModel_14454_14622 ++ eightModel_14622_14790
+
+theorem eightMap_14454_14790 : eightRefs_14454_14790.map eightInterpret = eightModel_14454_14790 := by
+  change (eightRefs_14454_14622 ++ eightRefs_14622_14790).map eightInterpret = eightModel_14454_14622 ++ eightModel_14622_14790
+  rw [List.map_append, eightMap_14454_14622, eightMap_14622_14790]
+
+theorem eightEq_14454_14790 : eightModel_14454_14790 = ThirteenPhaseSAT.eight_refutation.node_14454_14790 := by
+  change eightModel_14454_14622 ++ eightModel_14622_14790 =
+    ThirteenPhaseSAT.eight_refutation.node_14454_14622 ++
+      ThirteenPhaseSAT.eight_refutation.node_14622_14790
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14454_14622 eightEq_14622_14790
+
+def eightRefs_14118_14790 : List (ClauseReference 52) := eightRefs_14118_14454 ++ eightRefs_14454_14790
+
+def eightModel_14118_14790 : Sat.Fmla := eightModel_14118_14454 ++ eightModel_14454_14790
+
+theorem eightMap_14118_14790 : eightRefs_14118_14790.map eightInterpret = eightModel_14118_14790 := by
+  change (eightRefs_14118_14454 ++ eightRefs_14454_14790).map eightInterpret = eightModel_14118_14454 ++ eightModel_14454_14790
+  rw [List.map_append, eightMap_14118_14454, eightMap_14454_14790]
+
+theorem eightEq_14118_14790 : eightModel_14118_14790 = ThirteenPhaseSAT.eight_refutation.node_14118_14790 := by
+  change eightModel_14118_14454 ++ eightModel_14454_14790 =
+    ThirteenPhaseSAT.eight_refutation.node_14118_14454 ++
+      ThirteenPhaseSAT.eight_refutation.node_14454_14790
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14118_14454 eightEq_14454_14790
+
+def eightRefs_13446_14790 : List (ClauseReference 52) := eightRefs_13446_14118 ++ eightRefs_14118_14790
+
+def eightModel_13446_14790 : Sat.Fmla := eightModel_13446_14118 ++ eightModel_14118_14790
+
+theorem eightMap_13446_14790 : eightRefs_13446_14790.map eightInterpret = eightModel_13446_14790 := by
+  change (eightRefs_13446_14118 ++ eightRefs_14118_14790).map eightInterpret = eightModel_13446_14118 ++ eightModel_14118_14790
+  rw [List.map_append, eightMap_13446_14118, eightMap_14118_14790]
+
+theorem eightEq_13446_14790 : eightModel_13446_14790 = ThirteenPhaseSAT.eight_refutation.node_13446_14790 := by
+  change eightModel_13446_14118 ++ eightModel_14118_14790 =
+    ThirteenPhaseSAT.eight_refutation.node_13446_14118 ++
+      ThirteenPhaseSAT.eight_refutation.node_14118_14790
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13446_14118 eightEq_14118_14790
+
+def eightRefs_14790_14874 : List (ClauseReference 52) := [
   .projected 115 70,
   .projected 115 71,
   .projected 115 72,
@@ -14973,9 +18870,7 @@ def eightReferences_14592 : List (ClauseReference 52) := [
   .projected 115 124,
   .projected 115 125,
   .projected 115 126,
-  .projected 115 127]
-
-def eightReferences_14848 : List (ClauseReference 52) := [
+  .projected 115 127,
   .projected 116 0,
   .projected 116 1,
   .projected 116 2,
@@ -15001,7 +18896,16 @@ def eightReferences_14848 : List (ClauseReference 52) := [
   .projected 116 22,
   .projected 116 23,
   .projected 116 24,
-  .projected 116 25,
+  .projected 116 25]
+
+def eightModel_14790_14874 : Sat.Fmla := eightRefs_14790_14874.map eightInterpret
+
+theorem eightMap_14790_14874 : eightRefs_14790_14874.map eightInterpret = eightModel_14790_14874 := rfl
+
+theorem eightEq_14790_14874 : eightModel_14790_14874 = ThirteenPhaseSAT.eight_refutation.node_14790_14874 := by
+  rfl
+
+def eightRefs_14874_14958 : List (ClauseReference 52) := [
   .projected 116 26,
   .projected 116 27,
   .projected 116 28,
@@ -15085,7 +18989,30 @@ def eightReferences_14848 : List (ClauseReference 52) := [
   .projected 116 106,
   .projected 116 107,
   .projected 116 108,
-  .projected 116 109,
+  .projected 116 109]
+
+def eightModel_14874_14958 : Sat.Fmla := eightRefs_14874_14958.map eightInterpret
+
+theorem eightMap_14874_14958 : eightRefs_14874_14958.map eightInterpret = eightModel_14874_14958 := rfl
+
+theorem eightEq_14874_14958 : eightModel_14874_14958 = ThirteenPhaseSAT.eight_refutation.node_14874_14958 := by
+  rfl
+
+def eightRefs_14790_14958 : List (ClauseReference 52) := eightRefs_14790_14874 ++ eightRefs_14874_14958
+
+def eightModel_14790_14958 : Sat.Fmla := eightModel_14790_14874 ++ eightModel_14874_14958
+
+theorem eightMap_14790_14958 : eightRefs_14790_14958.map eightInterpret = eightModel_14790_14958 := by
+  change (eightRefs_14790_14874 ++ eightRefs_14874_14958).map eightInterpret = eightModel_14790_14874 ++ eightModel_14874_14958
+  rw [List.map_append, eightMap_14790_14874, eightMap_14874_14958]
+
+theorem eightEq_14790_14958 : eightModel_14790_14958 = ThirteenPhaseSAT.eight_refutation.node_14790_14958 := by
+  change eightModel_14790_14874 ++ eightModel_14874_14958 =
+    ThirteenPhaseSAT.eight_refutation.node_14790_14874 ++
+      ThirteenPhaseSAT.eight_refutation.node_14874_14958
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14790_14874 eightEq_14874_14958
+
+def eightRefs_14958_15042 : List (ClauseReference 52) := [
   .projected 116 110,
   .projected 116 111,
   .projected 116 112,
@@ -15169,7 +19096,16 @@ def eightReferences_14848 : List (ClauseReference 52) := [
   .projected 117 62,
   .projected 117 63,
   .projected 117 64,
-  .projected 117 65,
+  .projected 117 65]
+
+def eightModel_14958_15042 : Sat.Fmla := eightRefs_14958_15042.map eightInterpret
+
+theorem eightMap_14958_15042 : eightRefs_14958_15042.map eightInterpret = eightModel_14958_15042 := rfl
+
+theorem eightEq_14958_15042 : eightModel_14958_15042 = ThirteenPhaseSAT.eight_refutation.node_14958_15042 := by
+  rfl
+
+def eightRefs_15042_15126 : List (ClauseReference 52) := [
   .projected 117 66,
   .projected 117 67,
   .projected 117 68,
@@ -15231,9 +19167,7 @@ def eightReferences_14848 : List (ClauseReference 52) := [
   .projected 117 124,
   .projected 117 125,
   .projected 117 126,
-  .projected 117 127]
-
-def eightReferences_15104 : List (ClauseReference 52) := [
+  .projected 117 127,
   .projected 118 0,
   .projected 118 1,
   .projected 118 2,
@@ -15255,7 +19189,44 @@ def eightReferences_15104 : List (ClauseReference 52) := [
   .projected 118 18,
   .projected 118 19,
   .projected 118 20,
-  .projected 118 21,
+  .projected 118 21]
+
+def eightModel_15042_15126 : Sat.Fmla := eightRefs_15042_15126.map eightInterpret
+
+theorem eightMap_15042_15126 : eightRefs_15042_15126.map eightInterpret = eightModel_15042_15126 := rfl
+
+theorem eightEq_15042_15126 : eightModel_15042_15126 = ThirteenPhaseSAT.eight_refutation.node_15042_15126 := by
+  rfl
+
+def eightRefs_14958_15126 : List (ClauseReference 52) := eightRefs_14958_15042 ++ eightRefs_15042_15126
+
+def eightModel_14958_15126 : Sat.Fmla := eightModel_14958_15042 ++ eightModel_15042_15126
+
+theorem eightMap_14958_15126 : eightRefs_14958_15126.map eightInterpret = eightModel_14958_15126 := by
+  change (eightRefs_14958_15042 ++ eightRefs_15042_15126).map eightInterpret = eightModel_14958_15042 ++ eightModel_15042_15126
+  rw [List.map_append, eightMap_14958_15042, eightMap_15042_15126]
+
+theorem eightEq_14958_15126 : eightModel_14958_15126 = ThirteenPhaseSAT.eight_refutation.node_14958_15126 := by
+  change eightModel_14958_15042 ++ eightModel_15042_15126 =
+    ThirteenPhaseSAT.eight_refutation.node_14958_15042 ++
+      ThirteenPhaseSAT.eight_refutation.node_15042_15126
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14958_15042 eightEq_15042_15126
+
+def eightRefs_14790_15126 : List (ClauseReference 52) := eightRefs_14790_14958 ++ eightRefs_14958_15126
+
+def eightModel_14790_15126 : Sat.Fmla := eightModel_14790_14958 ++ eightModel_14958_15126
+
+theorem eightMap_14790_15126 : eightRefs_14790_15126.map eightInterpret = eightModel_14790_15126 := by
+  change (eightRefs_14790_14958 ++ eightRefs_14958_15126).map eightInterpret = eightModel_14790_14958 ++ eightModel_14958_15126
+  rw [List.map_append, eightMap_14790_14958, eightMap_14958_15126]
+
+theorem eightEq_14790_15126 : eightModel_14790_15126 = ThirteenPhaseSAT.eight_refutation.node_14790_15126 := by
+  change eightModel_14790_14958 ++ eightModel_14958_15126 =
+    ThirteenPhaseSAT.eight_refutation.node_14790_14958 ++
+      ThirteenPhaseSAT.eight_refutation.node_14958_15126
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14790_14958 eightEq_14958_15126
+
+def eightRefs_15126_15210 : List (ClauseReference 52) := [
   .projected 118 22,
   .projected 118 23,
   .projected 118 24,
@@ -15339,7 +19310,16 @@ def eightReferences_15104 : List (ClauseReference 52) := [
   .projected 118 102,
   .projected 118 103,
   .projected 118 104,
-  .projected 118 105,
+  .projected 118 105]
+
+def eightModel_15126_15210 : Sat.Fmla := eightRefs_15126_15210.map eightInterpret
+
+theorem eightMap_15126_15210 : eightRefs_15126_15210.map eightInterpret = eightModel_15126_15210 := rfl
+
+theorem eightEq_15126_15210 : eightModel_15126_15210 = ThirteenPhaseSAT.eight_refutation.node_15126_15210 := by
+  rfl
+
+def eightRefs_15210_15294 : List (ClauseReference 52) := [
   .projected 118 106,
   .projected 118 107,
   .projected 118 108,
@@ -15423,7 +19403,30 @@ def eightReferences_15104 : List (ClauseReference 52) := [
   .projected 119 58,
   .projected 119 59,
   .projected 119 60,
-  .projected 119 61,
+  .projected 119 61]
+
+def eightModel_15210_15294 : Sat.Fmla := eightRefs_15210_15294.map eightInterpret
+
+theorem eightMap_15210_15294 : eightRefs_15210_15294.map eightInterpret = eightModel_15210_15294 := rfl
+
+theorem eightEq_15210_15294 : eightModel_15210_15294 = ThirteenPhaseSAT.eight_refutation.node_15210_15294 := by
+  rfl
+
+def eightRefs_15126_15294 : List (ClauseReference 52) := eightRefs_15126_15210 ++ eightRefs_15210_15294
+
+def eightModel_15126_15294 : Sat.Fmla := eightModel_15126_15210 ++ eightModel_15210_15294
+
+theorem eightMap_15126_15294 : eightRefs_15126_15294.map eightInterpret = eightModel_15126_15294 := by
+  change (eightRefs_15126_15210 ++ eightRefs_15210_15294).map eightInterpret = eightModel_15126_15210 ++ eightModel_15210_15294
+  rw [List.map_append, eightMap_15126_15210, eightMap_15210_15294]
+
+theorem eightEq_15126_15294 : eightModel_15126_15294 = ThirteenPhaseSAT.eight_refutation.node_15126_15294 := by
+  change eightModel_15126_15210 ++ eightModel_15210_15294 =
+    ThirteenPhaseSAT.eight_refutation.node_15126_15210 ++
+      ThirteenPhaseSAT.eight_refutation.node_15210_15294
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15126_15210 eightEq_15210_15294
+
+def eightRefs_15294_15378 : List (ClauseReference 52) := [
   .projected 119 62,
   .projected 119 63,
   .projected 119 64,
@@ -15489,9 +19492,7 @@ def eightReferences_15104 : List (ClauseReference 52) := [
   .projected 119 124,
   .projected 119 125,
   .projected 119 126,
-  .projected 119 127]
-
-def eightReferences_15360 : List (ClauseReference 52) := [
+  .projected 119 127,
   .projected 120 0,
   .projected 120 1,
   .projected 120 2,
@@ -15509,7 +19510,16 @@ def eightReferences_15360 : List (ClauseReference 52) := [
   .projected 120 14,
   .projected 120 15,
   .projected 120 16,
-  .projected 120 17,
+  .projected 120 17]
+
+def eightModel_15294_15378 : Sat.Fmla := eightRefs_15294_15378.map eightInterpret
+
+theorem eightMap_15294_15378 : eightRefs_15294_15378.map eightInterpret = eightModel_15294_15378 := rfl
+
+theorem eightEq_15294_15378 : eightModel_15294_15378 = ThirteenPhaseSAT.eight_refutation.node_15294_15378 := by
+  rfl
+
+def eightRefs_15378_15462 : List (ClauseReference 52) := [
   .projected 120 18,
   .projected 120 19,
   .projected 120 20,
@@ -15593,7 +19603,58 @@ def eightReferences_15360 : List (ClauseReference 52) := [
   .projected 120 98,
   .projected 120 99,
   .projected 120 100,
-  .projected 120 101,
+  .projected 120 101]
+
+def eightModel_15378_15462 : Sat.Fmla := eightRefs_15378_15462.map eightInterpret
+
+theorem eightMap_15378_15462 : eightRefs_15378_15462.map eightInterpret = eightModel_15378_15462 := rfl
+
+theorem eightEq_15378_15462 : eightModel_15378_15462 = ThirteenPhaseSAT.eight_refutation.node_15378_15462 := by
+  rfl
+
+def eightRefs_15294_15462 : List (ClauseReference 52) := eightRefs_15294_15378 ++ eightRefs_15378_15462
+
+def eightModel_15294_15462 : Sat.Fmla := eightModel_15294_15378 ++ eightModel_15378_15462
+
+theorem eightMap_15294_15462 : eightRefs_15294_15462.map eightInterpret = eightModel_15294_15462 := by
+  change (eightRefs_15294_15378 ++ eightRefs_15378_15462).map eightInterpret = eightModel_15294_15378 ++ eightModel_15378_15462
+  rw [List.map_append, eightMap_15294_15378, eightMap_15378_15462]
+
+theorem eightEq_15294_15462 : eightModel_15294_15462 = ThirteenPhaseSAT.eight_refutation.node_15294_15462 := by
+  change eightModel_15294_15378 ++ eightModel_15378_15462 =
+    ThirteenPhaseSAT.eight_refutation.node_15294_15378 ++
+      ThirteenPhaseSAT.eight_refutation.node_15378_15462
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15294_15378 eightEq_15378_15462
+
+def eightRefs_15126_15462 : List (ClauseReference 52) := eightRefs_15126_15294 ++ eightRefs_15294_15462
+
+def eightModel_15126_15462 : Sat.Fmla := eightModel_15126_15294 ++ eightModel_15294_15462
+
+theorem eightMap_15126_15462 : eightRefs_15126_15462.map eightInterpret = eightModel_15126_15462 := by
+  change (eightRefs_15126_15294 ++ eightRefs_15294_15462).map eightInterpret = eightModel_15126_15294 ++ eightModel_15294_15462
+  rw [List.map_append, eightMap_15126_15294, eightMap_15294_15462]
+
+theorem eightEq_15126_15462 : eightModel_15126_15462 = ThirteenPhaseSAT.eight_refutation.node_15126_15462 := by
+  change eightModel_15126_15294 ++ eightModel_15294_15462 =
+    ThirteenPhaseSAT.eight_refutation.node_15126_15294 ++
+      ThirteenPhaseSAT.eight_refutation.node_15294_15462
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15126_15294 eightEq_15294_15462
+
+def eightRefs_14790_15462 : List (ClauseReference 52) := eightRefs_14790_15126 ++ eightRefs_15126_15462
+
+def eightModel_14790_15462 : Sat.Fmla := eightModel_14790_15126 ++ eightModel_15126_15462
+
+theorem eightMap_14790_15462 : eightRefs_14790_15462.map eightInterpret = eightModel_14790_15462 := by
+  change (eightRefs_14790_15126 ++ eightRefs_15126_15462).map eightInterpret = eightModel_14790_15126 ++ eightModel_15126_15462
+  rw [List.map_append, eightMap_14790_15126, eightMap_15126_15462]
+
+theorem eightEq_14790_15462 : eightModel_14790_15462 = ThirteenPhaseSAT.eight_refutation.node_14790_15462 := by
+  change eightModel_14790_15126 ++ eightModel_15126_15462 =
+    ThirteenPhaseSAT.eight_refutation.node_14790_15126 ++
+      ThirteenPhaseSAT.eight_refutation.node_15126_15462
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14790_15126 eightEq_15126_15462
+
+def eightRefs_15462_15546 : List (ClauseReference 52) := [
   .projected 120 102,
   .projected 120 103,
   .projected 120 104,
@@ -15677,7 +19738,16 @@ def eightReferences_15360 : List (ClauseReference 52) := [
   .projected 121 54,
   .projected 121 55,
   .projected 121 56,
-  .projected 121 57,
+  .projected 121 57]
+
+def eightModel_15462_15546 : Sat.Fmla := eightRefs_15462_15546.map eightInterpret
+
+theorem eightMap_15462_15546 : eightRefs_15462_15546.map eightInterpret = eightModel_15462_15546 := rfl
+
+theorem eightEq_15462_15546 : eightModel_15462_15546 = ThirteenPhaseSAT.eight_refutation.node_15462_15546 := by
+  rfl
+
+def eightRefs_15546_15630 : List (ClauseReference 52) := [
   .projected 121 58,
   .projected 121 59,
   .projected 121 60,
@@ -15747,9 +19817,7 @@ def eightReferences_15360 : List (ClauseReference 52) := [
   .projected 121 124,
   .projected 121 125,
   .projected 121 126,
-  .projected 121 127]
-
-def eightReferences_15616 : List (ClauseReference 52) := [
+  .projected 121 127,
   .projected 122 0,
   .projected 122 1,
   .projected 122 2,
@@ -15763,7 +19831,30 @@ def eightReferences_15616 : List (ClauseReference 52) := [
   .projected 122 10,
   .projected 122 11,
   .projected 122 12,
-  .projected 122 13,
+  .projected 122 13]
+
+def eightModel_15546_15630 : Sat.Fmla := eightRefs_15546_15630.map eightInterpret
+
+theorem eightMap_15546_15630 : eightRefs_15546_15630.map eightInterpret = eightModel_15546_15630 := rfl
+
+theorem eightEq_15546_15630 : eightModel_15546_15630 = ThirteenPhaseSAT.eight_refutation.node_15546_15630 := by
+  rfl
+
+def eightRefs_15462_15630 : List (ClauseReference 52) := eightRefs_15462_15546 ++ eightRefs_15546_15630
+
+def eightModel_15462_15630 : Sat.Fmla := eightModel_15462_15546 ++ eightModel_15546_15630
+
+theorem eightMap_15462_15630 : eightRefs_15462_15630.map eightInterpret = eightModel_15462_15630 := by
+  change (eightRefs_15462_15546 ++ eightRefs_15546_15630).map eightInterpret = eightModel_15462_15546 ++ eightModel_15546_15630
+  rw [List.map_append, eightMap_15462_15546, eightMap_15546_15630]
+
+theorem eightEq_15462_15630 : eightModel_15462_15630 = ThirteenPhaseSAT.eight_refutation.node_15462_15630 := by
+  change eightModel_15462_15546 ++ eightModel_15546_15630 =
+    ThirteenPhaseSAT.eight_refutation.node_15462_15546 ++
+      ThirteenPhaseSAT.eight_refutation.node_15546_15630
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15462_15546 eightEq_15546_15630
+
+def eightRefs_15630_15714 : List (ClauseReference 52) := [
   .projected 122 14,
   .projected 122 15,
   .projected 122 16,
@@ -15847,7 +19938,16 @@ def eightReferences_15616 : List (ClauseReference 52) := [
   .projected 122 94,
   .projected 122 95,
   .projected 122 96,
-  .projected 122 97,
+  .projected 122 97]
+
+def eightModel_15630_15714 : Sat.Fmla := eightRefs_15630_15714.map eightInterpret
+
+theorem eightMap_15630_15714 : eightRefs_15630_15714.map eightInterpret = eightModel_15630_15714 := rfl
+
+theorem eightEq_15630_15714 : eightModel_15630_15714 = ThirteenPhaseSAT.eight_refutation.node_15630_15714 := by
+  rfl
+
+def eightRefs_15714_15798 : List (ClauseReference 52) := [
   .projected 122 98,
   .projected 122 99,
   .projected 122 100,
@@ -15931,7 +20031,44 @@ def eightReferences_15616 : List (ClauseReference 52) := [
   .projected 123 50,
   .projected 123 51,
   .projected 123 52,
-  .projected 123 53,
+  .projected 123 53]
+
+def eightModel_15714_15798 : Sat.Fmla := eightRefs_15714_15798.map eightInterpret
+
+theorem eightMap_15714_15798 : eightRefs_15714_15798.map eightInterpret = eightModel_15714_15798 := rfl
+
+theorem eightEq_15714_15798 : eightModel_15714_15798 = ThirteenPhaseSAT.eight_refutation.node_15714_15798 := by
+  rfl
+
+def eightRefs_15630_15798 : List (ClauseReference 52) := eightRefs_15630_15714 ++ eightRefs_15714_15798
+
+def eightModel_15630_15798 : Sat.Fmla := eightModel_15630_15714 ++ eightModel_15714_15798
+
+theorem eightMap_15630_15798 : eightRefs_15630_15798.map eightInterpret = eightModel_15630_15798 := by
+  change (eightRefs_15630_15714 ++ eightRefs_15714_15798).map eightInterpret = eightModel_15630_15714 ++ eightModel_15714_15798
+  rw [List.map_append, eightMap_15630_15714, eightMap_15714_15798]
+
+theorem eightEq_15630_15798 : eightModel_15630_15798 = ThirteenPhaseSAT.eight_refutation.node_15630_15798 := by
+  change eightModel_15630_15714 ++ eightModel_15714_15798 =
+    ThirteenPhaseSAT.eight_refutation.node_15630_15714 ++
+      ThirteenPhaseSAT.eight_refutation.node_15714_15798
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15630_15714 eightEq_15714_15798
+
+def eightRefs_15462_15798 : List (ClauseReference 52) := eightRefs_15462_15630 ++ eightRefs_15630_15798
+
+def eightModel_15462_15798 : Sat.Fmla := eightModel_15462_15630 ++ eightModel_15630_15798
+
+theorem eightMap_15462_15798 : eightRefs_15462_15798.map eightInterpret = eightModel_15462_15798 := by
+  change (eightRefs_15462_15630 ++ eightRefs_15630_15798).map eightInterpret = eightModel_15462_15630 ++ eightModel_15630_15798
+  rw [List.map_append, eightMap_15462_15630, eightMap_15630_15798]
+
+theorem eightEq_15462_15798 : eightModel_15462_15798 = ThirteenPhaseSAT.eight_refutation.node_15462_15798 := by
+  change eightModel_15462_15630 ++ eightModel_15630_15798 =
+    ThirteenPhaseSAT.eight_refutation.node_15462_15630 ++
+      ThirteenPhaseSAT.eight_refutation.node_15630_15798
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15462_15630 eightEq_15630_15798
+
+def eightRefs_15798_15882 : List (ClauseReference 52) := [
   .projected 123 54,
   .projected 123 55,
   .projected 123 56,
@@ -16005,9 +20142,7 @@ def eightReferences_15616 : List (ClauseReference 52) := [
   .projected 123 124,
   .projected 123 125,
   .projected 123 126,
-  .projected 123 127]
-
-def eightReferences_15872 : List (ClauseReference 52) := [
+  .projected 123 127,
   .projected 124 0,
   .projected 124 1,
   .projected 124 2,
@@ -16017,7 +20152,16 @@ def eightReferences_15872 : List (ClauseReference 52) := [
   .projected 124 6,
   .projected 124 7,
   .projected 124 8,
-  .projected 124 9,
+  .projected 124 9]
+
+def eightModel_15798_15882 : Sat.Fmla := eightRefs_15798_15882.map eightInterpret
+
+theorem eightMap_15798_15882 : eightRefs_15798_15882.map eightInterpret = eightModel_15798_15882 := rfl
+
+theorem eightEq_15798_15882 : eightModel_15798_15882 = ThirteenPhaseSAT.eight_refutation.node_15798_15882 := by
+  rfl
+
+def eightRefs_15882_15966 : List (ClauseReference 52) := [
   .projected 124 10,
   .projected 124 11,
   .projected 124 12,
@@ -16101,7 +20245,30 @@ def eightReferences_15872 : List (ClauseReference 52) := [
   .projected 124 90,
   .projected 124 91,
   .projected 124 92,
-  .projected 124 93,
+  .projected 124 93]
+
+def eightModel_15882_15966 : Sat.Fmla := eightRefs_15882_15966.map eightInterpret
+
+theorem eightMap_15882_15966 : eightRefs_15882_15966.map eightInterpret = eightModel_15882_15966 := rfl
+
+theorem eightEq_15882_15966 : eightModel_15882_15966 = ThirteenPhaseSAT.eight_refutation.node_15882_15966 := by
+  rfl
+
+def eightRefs_15798_15966 : List (ClauseReference 52) := eightRefs_15798_15882 ++ eightRefs_15882_15966
+
+def eightModel_15798_15966 : Sat.Fmla := eightModel_15798_15882 ++ eightModel_15882_15966
+
+theorem eightMap_15798_15966 : eightRefs_15798_15966.map eightInterpret = eightModel_15798_15966 := by
+  change (eightRefs_15798_15882 ++ eightRefs_15882_15966).map eightInterpret = eightModel_15798_15882 ++ eightModel_15882_15966
+  rw [List.map_append, eightMap_15798_15882, eightMap_15882_15966]
+
+theorem eightEq_15798_15966 : eightModel_15798_15966 = ThirteenPhaseSAT.eight_refutation.node_15798_15966 := by
+  change eightModel_15798_15882 ++ eightModel_15882_15966 =
+    ThirteenPhaseSAT.eight_refutation.node_15798_15882 ++
+      ThirteenPhaseSAT.eight_refutation.node_15882_15966
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15798_15882 eightEq_15882_15966
+
+def eightRefs_15966_16050 : List (ClauseReference 52) := [
   .projected 124 94,
   .projected 124 95,
   .projected 124 96,
@@ -16185,7 +20352,16 @@ def eightReferences_15872 : List (ClauseReference 52) := [
   .projected 125 46,
   .projected 125 47,
   .projected 125 48,
-  .projected 125 49,
+  .projected 125 49]
+
+def eightModel_15966_16050 : Sat.Fmla := eightRefs_15966_16050.map eightInterpret
+
+theorem eightMap_15966_16050 : eightRefs_15966_16050.map eightInterpret = eightModel_15966_16050 := rfl
+
+theorem eightEq_15966_16050 : eightModel_15966_16050 = ThirteenPhaseSAT.eight_refutation.node_15966_16050 := by
+  rfl
+
+def eightRefs_16050_16135 : List (ClauseReference 52) := [
   .projected 125 50,
   .projected 125 51,
   .projected 125 52,
@@ -16263,16 +20439,107 @@ def eightReferences_15872 : List (ClauseReference 52) := [
   .projected 125 124,
   .projected 125 125,
   .projected 125 126,
-  .projected 125 127]
-
-def eightReferences_16128 : List (ClauseReference 52) := [
+  .projected 125 127,
   .projected 126 0,
   .projected 126 1,
   .projected 126 2,
   .projected 126 3,
   .projected 126 4,
   .projected 126 5,
-  .projected 126 6,
+  .projected 126 6]
+
+def eightModel_16050_16135 : Sat.Fmla := eightRefs_16050_16135.map eightInterpret
+
+theorem eightMap_16050_16135 : eightRefs_16050_16135.map eightInterpret = eightModel_16050_16135 := rfl
+
+theorem eightEq_16050_16135 : eightModel_16050_16135 = ThirteenPhaseSAT.eight_refutation.node_16050_16135 := by
+  rfl
+
+def eightRefs_15966_16135 : List (ClauseReference 52) := eightRefs_15966_16050 ++ eightRefs_16050_16135
+
+def eightModel_15966_16135 : Sat.Fmla := eightModel_15966_16050 ++ eightModel_16050_16135
+
+theorem eightMap_15966_16135 : eightRefs_15966_16135.map eightInterpret = eightModel_15966_16135 := by
+  change (eightRefs_15966_16050 ++ eightRefs_16050_16135).map eightInterpret = eightModel_15966_16050 ++ eightModel_16050_16135
+  rw [List.map_append, eightMap_15966_16050, eightMap_16050_16135]
+
+theorem eightEq_15966_16135 : eightModel_15966_16135 = ThirteenPhaseSAT.eight_refutation.node_15966_16135 := by
+  change eightModel_15966_16050 ++ eightModel_16050_16135 =
+    ThirteenPhaseSAT.eight_refutation.node_15966_16050 ++
+      ThirteenPhaseSAT.eight_refutation.node_16050_16135
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15966_16050 eightEq_16050_16135
+
+def eightRefs_15798_16135 : List (ClauseReference 52) := eightRefs_15798_15966 ++ eightRefs_15966_16135
+
+def eightModel_15798_16135 : Sat.Fmla := eightModel_15798_15966 ++ eightModel_15966_16135
+
+theorem eightMap_15798_16135 : eightRefs_15798_16135.map eightInterpret = eightModel_15798_16135 := by
+  change (eightRefs_15798_15966 ++ eightRefs_15966_16135).map eightInterpret = eightModel_15798_15966 ++ eightModel_15966_16135
+  rw [List.map_append, eightMap_15798_15966, eightMap_15966_16135]
+
+theorem eightEq_15798_16135 : eightModel_15798_16135 = ThirteenPhaseSAT.eight_refutation.node_15798_16135 := by
+  change eightModel_15798_15966 ++ eightModel_15966_16135 =
+    ThirteenPhaseSAT.eight_refutation.node_15798_15966 ++
+      ThirteenPhaseSAT.eight_refutation.node_15966_16135
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15798_15966 eightEq_15966_16135
+
+def eightRefs_15462_16135 : List (ClauseReference 52) := eightRefs_15462_15798 ++ eightRefs_15798_16135
+
+def eightModel_15462_16135 : Sat.Fmla := eightModel_15462_15798 ++ eightModel_15798_16135
+
+theorem eightMap_15462_16135 : eightRefs_15462_16135.map eightInterpret = eightModel_15462_16135 := by
+  change (eightRefs_15462_15798 ++ eightRefs_15798_16135).map eightInterpret = eightModel_15462_15798 ++ eightModel_15798_16135
+  rw [List.map_append, eightMap_15462_15798, eightMap_15798_16135]
+
+theorem eightEq_15462_16135 : eightModel_15462_16135 = ThirteenPhaseSAT.eight_refutation.node_15462_16135 := by
+  change eightModel_15462_15798 ++ eightModel_15798_16135 =
+    ThirteenPhaseSAT.eight_refutation.node_15462_15798 ++
+      ThirteenPhaseSAT.eight_refutation.node_15798_16135
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_15462_15798 eightEq_15798_16135
+
+def eightRefs_14790_16135 : List (ClauseReference 52) := eightRefs_14790_15462 ++ eightRefs_15462_16135
+
+def eightModel_14790_16135 : Sat.Fmla := eightModel_14790_15462 ++ eightModel_15462_16135
+
+theorem eightMap_14790_16135 : eightRefs_14790_16135.map eightInterpret = eightModel_14790_16135 := by
+  change (eightRefs_14790_15462 ++ eightRefs_15462_16135).map eightInterpret = eightModel_14790_15462 ++ eightModel_15462_16135
+  rw [List.map_append, eightMap_14790_15462, eightMap_15462_16135]
+
+theorem eightEq_14790_16135 : eightModel_14790_16135 = ThirteenPhaseSAT.eight_refutation.node_14790_16135 := by
+  change eightModel_14790_15462 ++ eightModel_15462_16135 =
+    ThirteenPhaseSAT.eight_refutation.node_14790_15462 ++
+      ThirteenPhaseSAT.eight_refutation.node_15462_16135
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_14790_15462 eightEq_15462_16135
+
+def eightRefs_13446_16135 : List (ClauseReference 52) := eightRefs_13446_14790 ++ eightRefs_14790_16135
+
+def eightModel_13446_16135 : Sat.Fmla := eightModel_13446_14790 ++ eightModel_14790_16135
+
+theorem eightMap_13446_16135 : eightRefs_13446_16135.map eightInterpret = eightModel_13446_16135 := by
+  change (eightRefs_13446_14790 ++ eightRefs_14790_16135).map eightInterpret = eightModel_13446_14790 ++ eightModel_14790_16135
+  rw [List.map_append, eightMap_13446_14790, eightMap_14790_16135]
+
+theorem eightEq_13446_16135 : eightModel_13446_16135 = ThirteenPhaseSAT.eight_refutation.node_13446_16135 := by
+  change eightModel_13446_14790 ++ eightModel_14790_16135 =
+    ThirteenPhaseSAT.eight_refutation.node_13446_14790 ++
+      ThirteenPhaseSAT.eight_refutation.node_14790_16135
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_13446_14790 eightEq_14790_16135
+
+def eightRefs_10757_16135 : List (ClauseReference 52) := eightRefs_10757_13446 ++ eightRefs_13446_16135
+
+def eightModel_10757_16135 : Sat.Fmla := eightModel_10757_13446 ++ eightModel_13446_16135
+
+theorem eightMap_10757_16135 : eightRefs_10757_16135.map eightInterpret = eightModel_10757_16135 := by
+  change (eightRefs_10757_13446 ++ eightRefs_13446_16135).map eightInterpret = eightModel_10757_13446 ++ eightModel_13446_16135
+  rw [List.map_append, eightMap_10757_13446, eightMap_13446_16135]
+
+theorem eightEq_10757_16135 : eightModel_10757_16135 = ThirteenPhaseSAT.eight_refutation.node_10757_16135 := by
+  change eightModel_10757_13446 ++ eightModel_13446_16135 =
+    ThirteenPhaseSAT.eight_refutation.node_10757_13446 ++
+      ThirteenPhaseSAT.eight_refutation.node_13446_16135
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10757_13446 eightEq_13446_16135
+
+def eightRefs_16135_16219 : List (ClauseReference 52) := [
   .projected 126 7,
   .projected 126 8,
   .projected 126 9,
@@ -16356,7 +20623,16 @@ def eightReferences_16128 : List (ClauseReference 52) := [
   .projected 126 87,
   .projected 126 88,
   .projected 126 89,
-  .projected 126 90,
+  .projected 126 90]
+
+def eightModel_16135_16219 : Sat.Fmla := eightRefs_16135_16219.map eightInterpret
+
+theorem eightMap_16135_16219 : eightRefs_16135_16219.map eightInterpret = eightModel_16135_16219 := rfl
+
+theorem eightEq_16135_16219 : eightModel_16135_16219 = ThirteenPhaseSAT.eight_refutation.node_16135_16219 := by
+  rfl
+
+def eightRefs_16219_16303 : List (ClauseReference 52) := [
   .projected 126 91,
   .projected 126 92,
   .projected 126 93,
@@ -16440,7 +20716,30 @@ def eightReferences_16128 : List (ClauseReference 52) := [
   .projected 127 43,
   .projected 127 44,
   .projected 127 45,
-  .projected 127 46,
+  .projected 127 46]
+
+def eightModel_16219_16303 : Sat.Fmla := eightRefs_16219_16303.map eightInterpret
+
+theorem eightMap_16219_16303 : eightRefs_16219_16303.map eightInterpret = eightModel_16219_16303 := rfl
+
+theorem eightEq_16219_16303 : eightModel_16219_16303 = ThirteenPhaseSAT.eight_refutation.node_16219_16303 := by
+  rfl
+
+def eightRefs_16135_16303 : List (ClauseReference 52) := eightRefs_16135_16219 ++ eightRefs_16219_16303
+
+def eightModel_16135_16303 : Sat.Fmla := eightModel_16135_16219 ++ eightModel_16219_16303
+
+theorem eightMap_16135_16303 : eightRefs_16135_16303.map eightInterpret = eightModel_16135_16303 := by
+  change (eightRefs_16135_16219 ++ eightRefs_16219_16303).map eightInterpret = eightModel_16135_16219 ++ eightModel_16219_16303
+  rw [List.map_append, eightMap_16135_16219, eightMap_16219_16303]
+
+theorem eightEq_16135_16303 : eightModel_16135_16303 = ThirteenPhaseSAT.eight_refutation.node_16135_16303 := by
+  change eightModel_16135_16219 ++ eightModel_16219_16303 =
+    ThirteenPhaseSAT.eight_refutation.node_16135_16219 ++
+      ThirteenPhaseSAT.eight_refutation.node_16219_16303
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16135_16219 eightEq_16219_16303
+
+def eightRefs_16303_16387 : List (ClauseReference 52) := [
   .projected 127 47,
   .projected 127 48,
   .projected 127 49,
@@ -16521,12 +20820,19 @@ def eightReferences_16128 : List (ClauseReference 52) := [
   .projected 127 124,
   .projected 127 125,
   .projected 127 126,
-  .projected 127 127]
-
-def eightReferences_16384 : List (ClauseReference 52) := [
+  .projected 127 127,
   .projected 128 0,
   .projected 128 1,
-  .projected 128 2,
+  .projected 128 2]
+
+def eightModel_16303_16387 : Sat.Fmla := eightRefs_16303_16387.map eightInterpret
+
+theorem eightMap_16303_16387 : eightRefs_16303_16387.map eightInterpret = eightModel_16303_16387 := rfl
+
+theorem eightEq_16303_16387 : eightModel_16303_16387 = ThirteenPhaseSAT.eight_refutation.node_16303_16387 := by
+  rfl
+
+def eightRefs_16387_16471 : List (ClauseReference 52) := [
   .projected 128 3,
   .projected 128 4,
   .projected 128 5,
@@ -16610,7 +20916,44 @@ def eightReferences_16384 : List (ClauseReference 52) := [
   .projected 128 83,
   .projected 128 84,
   .projected 128 85,
-  .projected 128 86,
+  .projected 128 86]
+
+def eightModel_16387_16471 : Sat.Fmla := eightRefs_16387_16471.map eightInterpret
+
+theorem eightMap_16387_16471 : eightRefs_16387_16471.map eightInterpret = eightModel_16387_16471 := rfl
+
+theorem eightEq_16387_16471 : eightModel_16387_16471 = ThirteenPhaseSAT.eight_refutation.node_16387_16471 := by
+  rfl
+
+def eightRefs_16303_16471 : List (ClauseReference 52) := eightRefs_16303_16387 ++ eightRefs_16387_16471
+
+def eightModel_16303_16471 : Sat.Fmla := eightModel_16303_16387 ++ eightModel_16387_16471
+
+theorem eightMap_16303_16471 : eightRefs_16303_16471.map eightInterpret = eightModel_16303_16471 := by
+  change (eightRefs_16303_16387 ++ eightRefs_16387_16471).map eightInterpret = eightModel_16303_16387 ++ eightModel_16387_16471
+  rw [List.map_append, eightMap_16303_16387, eightMap_16387_16471]
+
+theorem eightEq_16303_16471 : eightModel_16303_16471 = ThirteenPhaseSAT.eight_refutation.node_16303_16471 := by
+  change eightModel_16303_16387 ++ eightModel_16387_16471 =
+    ThirteenPhaseSAT.eight_refutation.node_16303_16387 ++
+      ThirteenPhaseSAT.eight_refutation.node_16387_16471
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16303_16387 eightEq_16387_16471
+
+def eightRefs_16135_16471 : List (ClauseReference 52) := eightRefs_16135_16303 ++ eightRefs_16303_16471
+
+def eightModel_16135_16471 : Sat.Fmla := eightModel_16135_16303 ++ eightModel_16303_16471
+
+theorem eightMap_16135_16471 : eightRefs_16135_16471.map eightInterpret = eightModel_16135_16471 := by
+  change (eightRefs_16135_16303 ++ eightRefs_16303_16471).map eightInterpret = eightModel_16135_16303 ++ eightModel_16303_16471
+  rw [List.map_append, eightMap_16135_16303, eightMap_16303_16471]
+
+theorem eightEq_16135_16471 : eightModel_16135_16471 = ThirteenPhaseSAT.eight_refutation.node_16135_16471 := by
+  change eightModel_16135_16303 ++ eightModel_16303_16471 =
+    ThirteenPhaseSAT.eight_refutation.node_16135_16303 ++
+      ThirteenPhaseSAT.eight_refutation.node_16303_16471
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16135_16303 eightEq_16303_16471
+
+def eightRefs_16471_16555 : List (ClauseReference 52) := [
   .projected 128 87,
   .projected 128 88,
   .projected 128 89,
@@ -16694,7 +21037,16 @@ def eightReferences_16384 : List (ClauseReference 52) := [
   .projected 129 39,
   .projected 129 40,
   .projected 129 41,
-  .projected 129 42,
+  .projected 129 42]
+
+def eightModel_16471_16555 : Sat.Fmla := eightRefs_16471_16555.map eightInterpret
+
+theorem eightMap_16471_16555 : eightRefs_16471_16555.map eightInterpret = eightModel_16471_16555 := rfl
+
+theorem eightEq_16471_16555 : eightModel_16471_16555 = ThirteenPhaseSAT.eight_refutation.node_16471_16555 := by
+  rfl
+
+def eightRefs_16555_16639 : List (ClauseReference 52) := [
   .projected 129 43,
   .projected 129 44,
   .projected 129 45,
@@ -16778,10 +21130,31 @@ def eightReferences_16384 : List (ClauseReference 52) := [
   .projected 129 123,
   .projected 129 124,
   .projected 129 125,
-  .projected 129 126,
-  .projected 129 127]
+  .projected 129 126]
 
-def eightReferences_16640 : List (ClauseReference 52) := [
+def eightModel_16555_16639 : Sat.Fmla := eightRefs_16555_16639.map eightInterpret
+
+theorem eightMap_16555_16639 : eightRefs_16555_16639.map eightInterpret = eightModel_16555_16639 := rfl
+
+theorem eightEq_16555_16639 : eightModel_16555_16639 = ThirteenPhaseSAT.eight_refutation.node_16555_16639 := by
+  rfl
+
+def eightRefs_16471_16639 : List (ClauseReference 52) := eightRefs_16471_16555 ++ eightRefs_16555_16639
+
+def eightModel_16471_16639 : Sat.Fmla := eightModel_16471_16555 ++ eightModel_16555_16639
+
+theorem eightMap_16471_16639 : eightRefs_16471_16639.map eightInterpret = eightModel_16471_16639 := by
+  change (eightRefs_16471_16555 ++ eightRefs_16555_16639).map eightInterpret = eightModel_16471_16555 ++ eightModel_16555_16639
+  rw [List.map_append, eightMap_16471_16555, eightMap_16555_16639]
+
+theorem eightEq_16471_16639 : eightModel_16471_16639 = ThirteenPhaseSAT.eight_refutation.node_16471_16639 := by
+  change eightModel_16471_16555 ++ eightModel_16555_16639 =
+    ThirteenPhaseSAT.eight_refutation.node_16471_16555 ++
+      ThirteenPhaseSAT.eight_refutation.node_16555_16639
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16471_16555 eightEq_16555_16639
+
+def eightRefs_16639_16723 : List (ClauseReference 52) := [
+  .projected 129 127,
   .projected 130 0,
   .projected 130 1,
   .projected 130 2,
@@ -16864,7 +21237,16 @@ def eightReferences_16640 : List (ClauseReference 52) := [
   .projected 130 79,
   .projected 130 80,
   .projected 130 81,
-  .projected 130 82,
+  .projected 130 82]
+
+def eightModel_16639_16723 : Sat.Fmla := eightRefs_16639_16723.map eightInterpret
+
+theorem eightMap_16639_16723 : eightRefs_16639_16723.map eightInterpret = eightModel_16639_16723 := rfl
+
+theorem eightEq_16639_16723 : eightModel_16639_16723 = ThirteenPhaseSAT.eight_refutation.node_16639_16723 := by
+  rfl
+
+def eightRefs_16723_16807 : List (ClauseReference 52) := [
   .projected 130 83,
   .projected 130 84,
   .projected 130 85,
@@ -16948,7 +21330,58 @@ def eightReferences_16640 : List (ClauseReference 52) := [
   .projected 131 35,
   .projected 131 36,
   .projected 131 37,
-  .projected 131 38,
+  .projected 131 38]
+
+def eightModel_16723_16807 : Sat.Fmla := eightRefs_16723_16807.map eightInterpret
+
+theorem eightMap_16723_16807 : eightRefs_16723_16807.map eightInterpret = eightModel_16723_16807 := rfl
+
+theorem eightEq_16723_16807 : eightModel_16723_16807 = ThirteenPhaseSAT.eight_refutation.node_16723_16807 := by
+  rfl
+
+def eightRefs_16639_16807 : List (ClauseReference 52) := eightRefs_16639_16723 ++ eightRefs_16723_16807
+
+def eightModel_16639_16807 : Sat.Fmla := eightModel_16639_16723 ++ eightModel_16723_16807
+
+theorem eightMap_16639_16807 : eightRefs_16639_16807.map eightInterpret = eightModel_16639_16807 := by
+  change (eightRefs_16639_16723 ++ eightRefs_16723_16807).map eightInterpret = eightModel_16639_16723 ++ eightModel_16723_16807
+  rw [List.map_append, eightMap_16639_16723, eightMap_16723_16807]
+
+theorem eightEq_16639_16807 : eightModel_16639_16807 = ThirteenPhaseSAT.eight_refutation.node_16639_16807 := by
+  change eightModel_16639_16723 ++ eightModel_16723_16807 =
+    ThirteenPhaseSAT.eight_refutation.node_16639_16723 ++
+      ThirteenPhaseSAT.eight_refutation.node_16723_16807
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16639_16723 eightEq_16723_16807
+
+def eightRefs_16471_16807 : List (ClauseReference 52) := eightRefs_16471_16639 ++ eightRefs_16639_16807
+
+def eightModel_16471_16807 : Sat.Fmla := eightModel_16471_16639 ++ eightModel_16639_16807
+
+theorem eightMap_16471_16807 : eightRefs_16471_16807.map eightInterpret = eightModel_16471_16807 := by
+  change (eightRefs_16471_16639 ++ eightRefs_16639_16807).map eightInterpret = eightModel_16471_16639 ++ eightModel_16639_16807
+  rw [List.map_append, eightMap_16471_16639, eightMap_16639_16807]
+
+theorem eightEq_16471_16807 : eightModel_16471_16807 = ThirteenPhaseSAT.eight_refutation.node_16471_16807 := by
+  change eightModel_16471_16639 ++ eightModel_16639_16807 =
+    ThirteenPhaseSAT.eight_refutation.node_16471_16639 ++
+      ThirteenPhaseSAT.eight_refutation.node_16639_16807
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16471_16639 eightEq_16639_16807
+
+def eightRefs_16135_16807 : List (ClauseReference 52) := eightRefs_16135_16471 ++ eightRefs_16471_16807
+
+def eightModel_16135_16807 : Sat.Fmla := eightModel_16135_16471 ++ eightModel_16471_16807
+
+theorem eightMap_16135_16807 : eightRefs_16135_16807.map eightInterpret = eightModel_16135_16807 := by
+  change (eightRefs_16135_16471 ++ eightRefs_16471_16807).map eightInterpret = eightModel_16135_16471 ++ eightModel_16471_16807
+  rw [List.map_append, eightMap_16135_16471, eightMap_16471_16807]
+
+theorem eightEq_16135_16807 : eightModel_16135_16807 = ThirteenPhaseSAT.eight_refutation.node_16135_16807 := by
+  change eightModel_16135_16471 ++ eightModel_16471_16807 =
+    ThirteenPhaseSAT.eight_refutation.node_16135_16471 ++
+      ThirteenPhaseSAT.eight_refutation.node_16471_16807
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16135_16471 eightEq_16471_16807
+
+def eightRefs_16807_16891 : List (ClauseReference 52) := [
   .projected 131 39,
   .projected 131 40,
   .projected 131 41,
@@ -17032,14 +21465,21 @@ def eightReferences_16640 : List (ClauseReference 52) := [
   .projected 131 119,
   .projected 131 120,
   .projected 131 121,
-  .projected 131 122,
+  .projected 131 122]
+
+def eightModel_16807_16891 : Sat.Fmla := eightRefs_16807_16891.map eightInterpret
+
+theorem eightMap_16807_16891 : eightRefs_16807_16891.map eightInterpret = eightModel_16807_16891 := rfl
+
+theorem eightEq_16807_16891 : eightModel_16807_16891 = ThirteenPhaseSAT.eight_refutation.node_16807_16891 := by
+  rfl
+
+def eightRefs_16891_16975 : List (ClauseReference 52) := [
   .projected 131 123,
   .projected 131 124,
   .projected 131 125,
   .projected 131 126,
-  .projected 131 127]
-
-def eightReferences_16896 : List (ClauseReference 52) := [
+  .projected 131 127,
   .projected 132 0,
   .projected 132 1,
   .projected 132 2,
@@ -17118,7 +21558,30 @@ def eightReferences_16896 : List (ClauseReference 52) := [
   .projected 132 75,
   .projected 132 76,
   .projected 132 77,
-  .projected 132 78,
+  .projected 132 78]
+
+def eightModel_16891_16975 : Sat.Fmla := eightRefs_16891_16975.map eightInterpret
+
+theorem eightMap_16891_16975 : eightRefs_16891_16975.map eightInterpret = eightModel_16891_16975 := rfl
+
+theorem eightEq_16891_16975 : eightModel_16891_16975 = ThirteenPhaseSAT.eight_refutation.node_16891_16975 := by
+  rfl
+
+def eightRefs_16807_16975 : List (ClauseReference 52) := eightRefs_16807_16891 ++ eightRefs_16891_16975
+
+def eightModel_16807_16975 : Sat.Fmla := eightModel_16807_16891 ++ eightModel_16891_16975
+
+theorem eightMap_16807_16975 : eightRefs_16807_16975.map eightInterpret = eightModel_16807_16975 := by
+  change (eightRefs_16807_16891 ++ eightRefs_16891_16975).map eightInterpret = eightModel_16807_16891 ++ eightModel_16891_16975
+  rw [List.map_append, eightMap_16807_16891, eightMap_16891_16975]
+
+theorem eightEq_16807_16975 : eightModel_16807_16975 = ThirteenPhaseSAT.eight_refutation.node_16807_16975 := by
+  change eightModel_16807_16891 ++ eightModel_16891_16975 =
+    ThirteenPhaseSAT.eight_refutation.node_16807_16891 ++
+      ThirteenPhaseSAT.eight_refutation.node_16891_16975
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16807_16891 eightEq_16891_16975
+
+def eightRefs_16975_17059 : List (ClauseReference 52) := [
   .projected 132 79,
   .projected 132 80,
   .projected 132 81,
@@ -17202,7 +21665,16 @@ def eightReferences_16896 : List (ClauseReference 52) := [
   .projected 133 31,
   .projected 133 32,
   .projected 133 33,
-  .projected 133 34,
+  .projected 133 34]
+
+def eightModel_16975_17059 : Sat.Fmla := eightRefs_16975_17059.map eightInterpret
+
+theorem eightMap_16975_17059 : eightRefs_16975_17059.map eightInterpret = eightModel_16975_17059 := rfl
+
+theorem eightEq_16975_17059 : eightModel_16975_17059 = ThirteenPhaseSAT.eight_refutation.node_16975_17059 := by
+  rfl
+
+def eightRefs_17059_17143 : List (ClauseReference 52) := [
   .projected 133 35,
   .projected 133 36,
   .projected 133 37,
@@ -17286,7 +21758,44 @@ def eightReferences_16896 : List (ClauseReference 52) := [
   .projected 133 115,
   .projected 133 116,
   .projected 133 117,
-  .projected 133 118,
+  .projected 133 118]
+
+def eightModel_17059_17143 : Sat.Fmla := eightRefs_17059_17143.map eightInterpret
+
+theorem eightMap_17059_17143 : eightRefs_17059_17143.map eightInterpret = eightModel_17059_17143 := rfl
+
+theorem eightEq_17059_17143 : eightModel_17059_17143 = ThirteenPhaseSAT.eight_refutation.node_17059_17143 := by
+  rfl
+
+def eightRefs_16975_17143 : List (ClauseReference 52) := eightRefs_16975_17059 ++ eightRefs_17059_17143
+
+def eightModel_16975_17143 : Sat.Fmla := eightModel_16975_17059 ++ eightModel_17059_17143
+
+theorem eightMap_16975_17143 : eightRefs_16975_17143.map eightInterpret = eightModel_16975_17143 := by
+  change (eightRefs_16975_17059 ++ eightRefs_17059_17143).map eightInterpret = eightModel_16975_17059 ++ eightModel_17059_17143
+  rw [List.map_append, eightMap_16975_17059, eightMap_17059_17143]
+
+theorem eightEq_16975_17143 : eightModel_16975_17143 = ThirteenPhaseSAT.eight_refutation.node_16975_17143 := by
+  change eightModel_16975_17059 ++ eightModel_17059_17143 =
+    ThirteenPhaseSAT.eight_refutation.node_16975_17059 ++
+      ThirteenPhaseSAT.eight_refutation.node_17059_17143
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16975_17059 eightEq_17059_17143
+
+def eightRefs_16807_17143 : List (ClauseReference 52) := eightRefs_16807_16975 ++ eightRefs_16975_17143
+
+def eightModel_16807_17143 : Sat.Fmla := eightModel_16807_16975 ++ eightModel_16975_17143
+
+theorem eightMap_16807_17143 : eightRefs_16807_17143.map eightInterpret = eightModel_16807_17143 := by
+  change (eightRefs_16807_16975 ++ eightRefs_16975_17143).map eightInterpret = eightModel_16807_16975 ++ eightModel_16975_17143
+  rw [List.map_append, eightMap_16807_16975, eightMap_16975_17143]
+
+theorem eightEq_16807_17143 : eightModel_16807_17143 = ThirteenPhaseSAT.eight_refutation.node_16807_17143 := by
+  change eightModel_16807_16975 ++ eightModel_16975_17143 =
+    ThirteenPhaseSAT.eight_refutation.node_16807_16975 ++
+      ThirteenPhaseSAT.eight_refutation.node_16975_17143
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16807_16975 eightEq_16975_17143
+
+def eightRefs_17143_17227 : List (ClauseReference 52) := [
   .projected 133 119,
   .projected 133 120,
   .projected 133 121,
@@ -17295,9 +21804,7 @@ def eightReferences_16896 : List (ClauseReference 52) := [
   .projected 133 124,
   .projected 133 125,
   .projected 133 126,
-  .projected 133 127]
-
-def eightReferences_17152 : List (ClauseReference 52) := [
+  .projected 133 127,
   .projected 134 0,
   .projected 134 1,
   .projected 134 2,
@@ -17372,7 +21879,16 @@ def eightReferences_17152 : List (ClauseReference 52) := [
   .projected 134 71,
   .projected 134 72,
   .projected 134 73,
-  .projected 134 74,
+  .projected 134 74]
+
+def eightModel_17143_17227 : Sat.Fmla := eightRefs_17143_17227.map eightInterpret
+
+theorem eightMap_17143_17227 : eightRefs_17143_17227.map eightInterpret = eightModel_17143_17227 := rfl
+
+theorem eightEq_17143_17227 : eightModel_17143_17227 = ThirteenPhaseSAT.eight_refutation.node_17143_17227 := by
+  rfl
+
+def eightRefs_17227_17311 : List (ClauseReference 52) := [
   .projected 134 75,
   .projected 134 76,
   .projected 134 77,
@@ -17456,7 +21972,30 @@ def eightReferences_17152 : List (ClauseReference 52) := [
   .projected 135 27,
   .projected 135 28,
   .projected 135 29,
-  .projected 135 30,
+  .projected 135 30]
+
+def eightModel_17227_17311 : Sat.Fmla := eightRefs_17227_17311.map eightInterpret
+
+theorem eightMap_17227_17311 : eightRefs_17227_17311.map eightInterpret = eightModel_17227_17311 := rfl
+
+theorem eightEq_17227_17311 : eightModel_17227_17311 = ThirteenPhaseSAT.eight_refutation.node_17227_17311 := by
+  rfl
+
+def eightRefs_17143_17311 : List (ClauseReference 52) := eightRefs_17143_17227 ++ eightRefs_17227_17311
+
+def eightModel_17143_17311 : Sat.Fmla := eightModel_17143_17227 ++ eightModel_17227_17311
+
+theorem eightMap_17143_17311 : eightRefs_17143_17311.map eightInterpret = eightModel_17143_17311 := by
+  change (eightRefs_17143_17227 ++ eightRefs_17227_17311).map eightInterpret = eightModel_17143_17227 ++ eightModel_17227_17311
+  rw [List.map_append, eightMap_17143_17227, eightMap_17227_17311]
+
+theorem eightEq_17143_17311 : eightModel_17143_17311 = ThirteenPhaseSAT.eight_refutation.node_17143_17311 := by
+  change eightModel_17143_17227 ++ eightModel_17227_17311 =
+    ThirteenPhaseSAT.eight_refutation.node_17143_17227 ++
+      ThirteenPhaseSAT.eight_refutation.node_17227_17311
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17143_17227 eightEq_17227_17311
+
+def eightRefs_17311_17395 : List (ClauseReference 52) := [
   .projected 135 31,
   .projected 135 32,
   .projected 135 33,
@@ -17540,7 +22079,16 @@ def eightReferences_17152 : List (ClauseReference 52) := [
   .projected 135 111,
   .projected 135 112,
   .projected 135 113,
-  .projected 135 114,
+  .projected 135 114]
+
+def eightModel_17311_17395 : Sat.Fmla := eightRefs_17311_17395.map eightInterpret
+
+theorem eightMap_17311_17395 : eightRefs_17311_17395.map eightInterpret = eightModel_17311_17395 := rfl
+
+theorem eightEq_17311_17395 : eightModel_17311_17395 = ThirteenPhaseSAT.eight_refutation.node_17311_17395 := by
+  rfl
+
+def eightRefs_17395_17479 : List (ClauseReference 52) := [
   .projected 135 115,
   .projected 135 116,
   .projected 135 117,
@@ -17553,9 +22101,7 @@ def eightReferences_17152 : List (ClauseReference 52) := [
   .projected 135 124,
   .projected 135 125,
   .projected 135 126,
-  .projected 135 127]
-
-def eightReferences_17408 : List (ClauseReference 52) := [
+  .projected 135 127,
   .projected 136 0,
   .projected 136 1,
   .projected 136 2,
@@ -17626,7 +22172,72 @@ def eightReferences_17408 : List (ClauseReference 52) := [
   .projected 136 67,
   .projected 136 68,
   .projected 136 69,
-  .projected 136 70,
+  .projected 136 70]
+
+def eightModel_17395_17479 : Sat.Fmla := eightRefs_17395_17479.map eightInterpret
+
+theorem eightMap_17395_17479 : eightRefs_17395_17479.map eightInterpret = eightModel_17395_17479 := rfl
+
+theorem eightEq_17395_17479 : eightModel_17395_17479 = ThirteenPhaseSAT.eight_refutation.node_17395_17479 := by
+  rfl
+
+def eightRefs_17311_17479 : List (ClauseReference 52) := eightRefs_17311_17395 ++ eightRefs_17395_17479
+
+def eightModel_17311_17479 : Sat.Fmla := eightModel_17311_17395 ++ eightModel_17395_17479
+
+theorem eightMap_17311_17479 : eightRefs_17311_17479.map eightInterpret = eightModel_17311_17479 := by
+  change (eightRefs_17311_17395 ++ eightRefs_17395_17479).map eightInterpret = eightModel_17311_17395 ++ eightModel_17395_17479
+  rw [List.map_append, eightMap_17311_17395, eightMap_17395_17479]
+
+theorem eightEq_17311_17479 : eightModel_17311_17479 = ThirteenPhaseSAT.eight_refutation.node_17311_17479 := by
+  change eightModel_17311_17395 ++ eightModel_17395_17479 =
+    ThirteenPhaseSAT.eight_refutation.node_17311_17395 ++
+      ThirteenPhaseSAT.eight_refutation.node_17395_17479
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17311_17395 eightEq_17395_17479
+
+def eightRefs_17143_17479 : List (ClauseReference 52) := eightRefs_17143_17311 ++ eightRefs_17311_17479
+
+def eightModel_17143_17479 : Sat.Fmla := eightModel_17143_17311 ++ eightModel_17311_17479
+
+theorem eightMap_17143_17479 : eightRefs_17143_17479.map eightInterpret = eightModel_17143_17479 := by
+  change (eightRefs_17143_17311 ++ eightRefs_17311_17479).map eightInterpret = eightModel_17143_17311 ++ eightModel_17311_17479
+  rw [List.map_append, eightMap_17143_17311, eightMap_17311_17479]
+
+theorem eightEq_17143_17479 : eightModel_17143_17479 = ThirteenPhaseSAT.eight_refutation.node_17143_17479 := by
+  change eightModel_17143_17311 ++ eightModel_17311_17479 =
+    ThirteenPhaseSAT.eight_refutation.node_17143_17311 ++
+      ThirteenPhaseSAT.eight_refutation.node_17311_17479
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17143_17311 eightEq_17311_17479
+
+def eightRefs_16807_17479 : List (ClauseReference 52) := eightRefs_16807_17143 ++ eightRefs_17143_17479
+
+def eightModel_16807_17479 : Sat.Fmla := eightModel_16807_17143 ++ eightModel_17143_17479
+
+theorem eightMap_16807_17479 : eightRefs_16807_17479.map eightInterpret = eightModel_16807_17479 := by
+  change (eightRefs_16807_17143 ++ eightRefs_17143_17479).map eightInterpret = eightModel_16807_17143 ++ eightModel_17143_17479
+  rw [List.map_append, eightMap_16807_17143, eightMap_17143_17479]
+
+theorem eightEq_16807_17479 : eightModel_16807_17479 = ThirteenPhaseSAT.eight_refutation.node_16807_17479 := by
+  change eightModel_16807_17143 ++ eightModel_17143_17479 =
+    ThirteenPhaseSAT.eight_refutation.node_16807_17143 ++
+      ThirteenPhaseSAT.eight_refutation.node_17143_17479
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16807_17143 eightEq_17143_17479
+
+def eightRefs_16135_17479 : List (ClauseReference 52) := eightRefs_16135_16807 ++ eightRefs_16807_17479
+
+def eightModel_16135_17479 : Sat.Fmla := eightModel_16135_16807 ++ eightModel_16807_17479
+
+theorem eightMap_16135_17479 : eightRefs_16135_17479.map eightInterpret = eightModel_16135_17479 := by
+  change (eightRefs_16135_16807 ++ eightRefs_16807_17479).map eightInterpret = eightModel_16135_16807 ++ eightModel_16807_17479
+  rw [List.map_append, eightMap_16135_16807, eightMap_16807_17479]
+
+theorem eightEq_16135_17479 : eightModel_16135_17479 = ThirteenPhaseSAT.eight_refutation.node_16135_17479 := by
+  change eightModel_16135_16807 ++ eightModel_16807_17479 =
+    ThirteenPhaseSAT.eight_refutation.node_16135_16807 ++
+      ThirteenPhaseSAT.eight_refutation.node_16807_17479
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16135_16807 eightEq_16807_17479
+
+def eightRefs_17479_17563 : List (ClauseReference 52) := [
   .projected 136 71,
   .projected 136 72,
   .projected 136 73,
@@ -17710,7 +22321,16 @@ def eightReferences_17408 : List (ClauseReference 52) := [
   .projected 137 23,
   .projected 137 24,
   .projected 137 25,
-  .projected 137 26,
+  .projected 137 26]
+
+def eightModel_17479_17563 : Sat.Fmla := eightRefs_17479_17563.map eightInterpret
+
+theorem eightMap_17479_17563 : eightRefs_17479_17563.map eightInterpret = eightModel_17479_17563 := rfl
+
+theorem eightEq_17479_17563 : eightModel_17479_17563 = ThirteenPhaseSAT.eight_refutation.node_17479_17563 := by
+  rfl
+
+def eightRefs_17563_17647 : List (ClauseReference 52) := [
   .projected 137 27,
   .projected 137 28,
   .projected 137 29,
@@ -17794,7 +22414,30 @@ def eightReferences_17408 : List (ClauseReference 52) := [
   .projected 137 107,
   .projected 137 108,
   .projected 137 109,
-  .projected 137 110,
+  .projected 137 110]
+
+def eightModel_17563_17647 : Sat.Fmla := eightRefs_17563_17647.map eightInterpret
+
+theorem eightMap_17563_17647 : eightRefs_17563_17647.map eightInterpret = eightModel_17563_17647 := rfl
+
+theorem eightEq_17563_17647 : eightModel_17563_17647 = ThirteenPhaseSAT.eight_refutation.node_17563_17647 := by
+  rfl
+
+def eightRefs_17479_17647 : List (ClauseReference 52) := eightRefs_17479_17563 ++ eightRefs_17563_17647
+
+def eightModel_17479_17647 : Sat.Fmla := eightModel_17479_17563 ++ eightModel_17563_17647
+
+theorem eightMap_17479_17647 : eightRefs_17479_17647.map eightInterpret = eightModel_17479_17647 := by
+  change (eightRefs_17479_17563 ++ eightRefs_17563_17647).map eightInterpret = eightModel_17479_17563 ++ eightModel_17563_17647
+  rw [List.map_append, eightMap_17479_17563, eightMap_17563_17647]
+
+theorem eightEq_17479_17647 : eightModel_17479_17647 = ThirteenPhaseSAT.eight_refutation.node_17479_17647 := by
+  change eightModel_17479_17563 ++ eightModel_17563_17647 =
+    ThirteenPhaseSAT.eight_refutation.node_17479_17563 ++
+      ThirteenPhaseSAT.eight_refutation.node_17563_17647
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17479_17563 eightEq_17563_17647
+
+def eightRefs_17647_17731 : List (ClauseReference 52) := [
   .projected 137 111,
   .projected 137 112,
   .projected 137 113,
@@ -17811,9 +22454,7 @@ def eightReferences_17408 : List (ClauseReference 52) := [
   .projected 137 124,
   .projected 137 125,
   .projected 137 126,
-  .projected 137 127]
-
-def eightReferences_17664 : List (ClauseReference 52) := [
+  .projected 137 127,
   .projected 138 0,
   .projected 138 1,
   .projected 138 2,
@@ -17880,7 +22521,16 @@ def eightReferences_17664 : List (ClauseReference 52) := [
   .projected 138 63,
   .projected 138 64,
   .projected 138 65,
-  .projected 138 66,
+  .projected 138 66]
+
+def eightModel_17647_17731 : Sat.Fmla := eightRefs_17647_17731.map eightInterpret
+
+theorem eightMap_17647_17731 : eightRefs_17647_17731.map eightInterpret = eightModel_17647_17731 := rfl
+
+theorem eightEq_17647_17731 : eightModel_17647_17731 = ThirteenPhaseSAT.eight_refutation.node_17647_17731 := by
+  rfl
+
+def eightRefs_17731_17815 : List (ClauseReference 52) := [
   .projected 138 67,
   .projected 138 68,
   .projected 138 69,
@@ -17964,7 +22614,44 @@ def eightReferences_17664 : List (ClauseReference 52) := [
   .projected 139 19,
   .projected 139 20,
   .projected 139 21,
-  .projected 139 22,
+  .projected 139 22]
+
+def eightModel_17731_17815 : Sat.Fmla := eightRefs_17731_17815.map eightInterpret
+
+theorem eightMap_17731_17815 : eightRefs_17731_17815.map eightInterpret = eightModel_17731_17815 := rfl
+
+theorem eightEq_17731_17815 : eightModel_17731_17815 = ThirteenPhaseSAT.eight_refutation.node_17731_17815 := by
+  rfl
+
+def eightRefs_17647_17815 : List (ClauseReference 52) := eightRefs_17647_17731 ++ eightRefs_17731_17815
+
+def eightModel_17647_17815 : Sat.Fmla := eightModel_17647_17731 ++ eightModel_17731_17815
+
+theorem eightMap_17647_17815 : eightRefs_17647_17815.map eightInterpret = eightModel_17647_17815 := by
+  change (eightRefs_17647_17731 ++ eightRefs_17731_17815).map eightInterpret = eightModel_17647_17731 ++ eightModel_17731_17815
+  rw [List.map_append, eightMap_17647_17731, eightMap_17731_17815]
+
+theorem eightEq_17647_17815 : eightModel_17647_17815 = ThirteenPhaseSAT.eight_refutation.node_17647_17815 := by
+  change eightModel_17647_17731 ++ eightModel_17731_17815 =
+    ThirteenPhaseSAT.eight_refutation.node_17647_17731 ++
+      ThirteenPhaseSAT.eight_refutation.node_17731_17815
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17647_17731 eightEq_17731_17815
+
+def eightRefs_17479_17815 : List (ClauseReference 52) := eightRefs_17479_17647 ++ eightRefs_17647_17815
+
+def eightModel_17479_17815 : Sat.Fmla := eightModel_17479_17647 ++ eightModel_17647_17815
+
+theorem eightMap_17479_17815 : eightRefs_17479_17815.map eightInterpret = eightModel_17479_17815 := by
+  change (eightRefs_17479_17647 ++ eightRefs_17647_17815).map eightInterpret = eightModel_17479_17647 ++ eightModel_17647_17815
+  rw [List.map_append, eightMap_17479_17647, eightMap_17647_17815]
+
+theorem eightEq_17479_17815 : eightModel_17479_17815 = ThirteenPhaseSAT.eight_refutation.node_17479_17815 := by
+  change eightModel_17479_17647 ++ eightModel_17647_17815 =
+    ThirteenPhaseSAT.eight_refutation.node_17479_17647 ++
+      ThirteenPhaseSAT.eight_refutation.node_17647_17815
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17479_17647 eightEq_17647_17815
+
+def eightRefs_17815_17899 : List (ClauseReference 52) := [
   .projected 139 23,
   .projected 139 24,
   .projected 139 25,
@@ -18048,7 +22735,16 @@ def eightReferences_17664 : List (ClauseReference 52) := [
   .projected 139 103,
   .projected 139 104,
   .projected 139 105,
-  .projected 139 106,
+  .projected 139 106]
+
+def eightModel_17815_17899 : Sat.Fmla := eightRefs_17815_17899.map eightInterpret
+
+theorem eightMap_17815_17899 : eightRefs_17815_17899.map eightInterpret = eightModel_17815_17899 := rfl
+
+theorem eightEq_17815_17899 : eightModel_17815_17899 = ThirteenPhaseSAT.eight_refutation.node_17815_17899 := by
+  rfl
+
+def eightRefs_17899_17983 : List (ClauseReference 52) := [
   .projected 139 107,
   .projected 139 108,
   .projected 139 109,
@@ -18069,9 +22765,7 @@ def eightReferences_17664 : List (ClauseReference 52) := [
   .projected 139 124,
   .projected 139 125,
   .projected 139 126,
-  .projected 139 127]
-
-def eightReferences_17920 : List (ClauseReference 52) := [
+  .projected 139 127,
   .projected 140 0,
   .projected 140 1,
   .projected 140 2,
@@ -18134,7 +22828,30 @@ def eightReferences_17920 : List (ClauseReference 52) := [
   .projected 140 59,
   .projected 140 60,
   .projected 140 61,
-  .projected 140 62,
+  .projected 140 62]
+
+def eightModel_17899_17983 : Sat.Fmla := eightRefs_17899_17983.map eightInterpret
+
+theorem eightMap_17899_17983 : eightRefs_17899_17983.map eightInterpret = eightModel_17899_17983 := rfl
+
+theorem eightEq_17899_17983 : eightModel_17899_17983 = ThirteenPhaseSAT.eight_refutation.node_17899_17983 := by
+  rfl
+
+def eightRefs_17815_17983 : List (ClauseReference 52) := eightRefs_17815_17899 ++ eightRefs_17899_17983
+
+def eightModel_17815_17983 : Sat.Fmla := eightModel_17815_17899 ++ eightModel_17899_17983
+
+theorem eightMap_17815_17983 : eightRefs_17815_17983.map eightInterpret = eightModel_17815_17983 := by
+  change (eightRefs_17815_17899 ++ eightRefs_17899_17983).map eightInterpret = eightModel_17815_17899 ++ eightModel_17899_17983
+  rw [List.map_append, eightMap_17815_17899, eightMap_17899_17983]
+
+theorem eightEq_17815_17983 : eightModel_17815_17983 = ThirteenPhaseSAT.eight_refutation.node_17815_17983 := by
+  change eightModel_17815_17899 ++ eightModel_17899_17983 =
+    ThirteenPhaseSAT.eight_refutation.node_17815_17899 ++
+      ThirteenPhaseSAT.eight_refutation.node_17899_17983
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17815_17899 eightEq_17899_17983
+
+def eightRefs_17983_18067 : List (ClauseReference 52) := [
   .projected 140 63,
   .projected 140 64,
   .projected 140 65,
@@ -18218,7 +22935,16 @@ def eightReferences_17920 : List (ClauseReference 52) := [
   .projected 141 15,
   .projected 141 16,
   .projected 141 17,
-  .projected 141 18,
+  .projected 141 18]
+
+def eightModel_17983_18067 : Sat.Fmla := eightRefs_17983_18067.map eightInterpret
+
+theorem eightMap_17983_18067 : eightRefs_17983_18067.map eightInterpret = eightModel_17983_18067 := rfl
+
+theorem eightEq_17983_18067 : eightModel_17983_18067 = ThirteenPhaseSAT.eight_refutation.node_17983_18067 := by
+  rfl
+
+def eightRefs_18067_18151 : List (ClauseReference 52) := [
   .projected 141 19,
   .projected 141 20,
   .projected 141 21,
@@ -18302,7 +23028,58 @@ def eightReferences_17920 : List (ClauseReference 52) := [
   .projected 141 99,
   .projected 141 100,
   .projected 141 101,
-  .projected 141 102,
+  .projected 141 102]
+
+def eightModel_18067_18151 : Sat.Fmla := eightRefs_18067_18151.map eightInterpret
+
+theorem eightMap_18067_18151 : eightRefs_18067_18151.map eightInterpret = eightModel_18067_18151 := rfl
+
+theorem eightEq_18067_18151 : eightModel_18067_18151 = ThirteenPhaseSAT.eight_refutation.node_18067_18151 := by
+  rfl
+
+def eightRefs_17983_18151 : List (ClauseReference 52) := eightRefs_17983_18067 ++ eightRefs_18067_18151
+
+def eightModel_17983_18151 : Sat.Fmla := eightModel_17983_18067 ++ eightModel_18067_18151
+
+theorem eightMap_17983_18151 : eightRefs_17983_18151.map eightInterpret = eightModel_17983_18151 := by
+  change (eightRefs_17983_18067 ++ eightRefs_18067_18151).map eightInterpret = eightModel_17983_18067 ++ eightModel_18067_18151
+  rw [List.map_append, eightMap_17983_18067, eightMap_18067_18151]
+
+theorem eightEq_17983_18151 : eightModel_17983_18151 = ThirteenPhaseSAT.eight_refutation.node_17983_18151 := by
+  change eightModel_17983_18067 ++ eightModel_18067_18151 =
+    ThirteenPhaseSAT.eight_refutation.node_17983_18067 ++
+      ThirteenPhaseSAT.eight_refutation.node_18067_18151
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17983_18067 eightEq_18067_18151
+
+def eightRefs_17815_18151 : List (ClauseReference 52) := eightRefs_17815_17983 ++ eightRefs_17983_18151
+
+def eightModel_17815_18151 : Sat.Fmla := eightModel_17815_17983 ++ eightModel_17983_18151
+
+theorem eightMap_17815_18151 : eightRefs_17815_18151.map eightInterpret = eightModel_17815_18151 := by
+  change (eightRefs_17815_17983 ++ eightRefs_17983_18151).map eightInterpret = eightModel_17815_17983 ++ eightModel_17983_18151
+  rw [List.map_append, eightMap_17815_17983, eightMap_17983_18151]
+
+theorem eightEq_17815_18151 : eightModel_17815_18151 = ThirteenPhaseSAT.eight_refutation.node_17815_18151 := by
+  change eightModel_17815_17983 ++ eightModel_17983_18151 =
+    ThirteenPhaseSAT.eight_refutation.node_17815_17983 ++
+      ThirteenPhaseSAT.eight_refutation.node_17983_18151
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17815_17983 eightEq_17983_18151
+
+def eightRefs_17479_18151 : List (ClauseReference 52) := eightRefs_17479_17815 ++ eightRefs_17815_18151
+
+def eightModel_17479_18151 : Sat.Fmla := eightModel_17479_17815 ++ eightModel_17815_18151
+
+theorem eightMap_17479_18151 : eightRefs_17479_18151.map eightInterpret = eightModel_17479_18151 := by
+  change (eightRefs_17479_17815 ++ eightRefs_17815_18151).map eightInterpret = eightModel_17479_17815 ++ eightModel_17815_18151
+  rw [List.map_append, eightMap_17479_17815, eightMap_17815_18151]
+
+theorem eightEq_17479_18151 : eightModel_17479_18151 = ThirteenPhaseSAT.eight_refutation.node_17479_18151 := by
+  change eightModel_17479_17815 ++ eightModel_17815_18151 =
+    ThirteenPhaseSAT.eight_refutation.node_17479_17815 ++
+      ThirteenPhaseSAT.eight_refutation.node_17815_18151
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17479_17815 eightEq_17815_18151
+
+def eightRefs_18151_18235 : List (ClauseReference 52) := [
   .projected 141 103,
   .projected 141 104,
   .projected 141 105,
@@ -18327,9 +23104,7 @@ def eightReferences_17920 : List (ClauseReference 52) := [
   .projected 141 124,
   .projected 141 125,
   .projected 141 126,
-  .projected 141 127]
-
-def eightReferences_18176 : List (ClauseReference 52) := [
+  .projected 141 127,
   .projected 142 0,
   .projected 142 1,
   .projected 142 2,
@@ -18388,7 +23163,16 @@ def eightReferences_18176 : List (ClauseReference 52) := [
   .projected 142 55,
   .projected 142 56,
   .projected 142 57,
-  .projected 142 58,
+  .projected 142 58]
+
+def eightModel_18151_18235 : Sat.Fmla := eightRefs_18151_18235.map eightInterpret
+
+theorem eightMap_18151_18235 : eightRefs_18151_18235.map eightInterpret = eightModel_18151_18235 := rfl
+
+theorem eightEq_18151_18235 : eightModel_18151_18235 = ThirteenPhaseSAT.eight_refutation.node_18151_18235 := by
+  rfl
+
+def eightRefs_18235_18319 : List (ClauseReference 52) := [
   .projected 142 59,
   .projected 142 60,
   .projected 142 61,
@@ -18472,7 +23256,30 @@ def eightReferences_18176 : List (ClauseReference 52) := [
   .projected 143 11,
   .projected 143 12,
   .projected 143 13,
-  .projected 143 14,
+  .projected 143 14]
+
+def eightModel_18235_18319 : Sat.Fmla := eightRefs_18235_18319.map eightInterpret
+
+theorem eightMap_18235_18319 : eightRefs_18235_18319.map eightInterpret = eightModel_18235_18319 := rfl
+
+theorem eightEq_18235_18319 : eightModel_18235_18319 = ThirteenPhaseSAT.eight_refutation.node_18235_18319 := by
+  rfl
+
+def eightRefs_18151_18319 : List (ClauseReference 52) := eightRefs_18151_18235 ++ eightRefs_18235_18319
+
+def eightModel_18151_18319 : Sat.Fmla := eightModel_18151_18235 ++ eightModel_18235_18319
+
+theorem eightMap_18151_18319 : eightRefs_18151_18319.map eightInterpret = eightModel_18151_18319 := by
+  change (eightRefs_18151_18235 ++ eightRefs_18235_18319).map eightInterpret = eightModel_18151_18235 ++ eightModel_18235_18319
+  rw [List.map_append, eightMap_18151_18235, eightMap_18235_18319]
+
+theorem eightEq_18151_18319 : eightModel_18151_18319 = ThirteenPhaseSAT.eight_refutation.node_18151_18319 := by
+  change eightModel_18151_18235 ++ eightModel_18235_18319 =
+    ThirteenPhaseSAT.eight_refutation.node_18151_18235 ++
+      ThirteenPhaseSAT.eight_refutation.node_18235_18319
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18151_18235 eightEq_18235_18319
+
+def eightRefs_18319_18403 : List (ClauseReference 52) := [
   .projected 143 15,
   .projected 143 16,
   .projected 143 17,
@@ -18556,7 +23363,16 @@ def eightReferences_18176 : List (ClauseReference 52) := [
   .projected 143 95,
   .projected 143 96,
   .projected 143 97,
-  .projected 143 98,
+  .projected 143 98]
+
+def eightModel_18319_18403 : Sat.Fmla := eightRefs_18319_18403.map eightInterpret
+
+theorem eightMap_18319_18403 : eightRefs_18319_18403.map eightInterpret = eightModel_18319_18403 := rfl
+
+theorem eightEq_18319_18403 : eightModel_18319_18403 = ThirteenPhaseSAT.eight_refutation.node_18319_18403 := by
+  rfl
+
+def eightRefs_18403_18487 : List (ClauseReference 52) := [
   .projected 143 99,
   .projected 143 100,
   .projected 143 101,
@@ -18585,9 +23401,7 @@ def eightReferences_18176 : List (ClauseReference 52) := [
   .projected 143 124,
   .projected 143 125,
   .projected 143 126,
-  .projected 143 127]
-
-def eightReferences_18432 : List (ClauseReference 52) := [
+  .projected 143 127,
   .projected 144 0,
   .projected 144 1,
   .projected 144 2,
@@ -18642,7 +23456,44 @@ def eightReferences_18432 : List (ClauseReference 52) := [
   .projected 144 51,
   .projected 144 52,
   .projected 144 53,
-  .projected 144 54,
+  .projected 144 54]
+
+def eightModel_18403_18487 : Sat.Fmla := eightRefs_18403_18487.map eightInterpret
+
+theorem eightMap_18403_18487 : eightRefs_18403_18487.map eightInterpret = eightModel_18403_18487 := rfl
+
+theorem eightEq_18403_18487 : eightModel_18403_18487 = ThirteenPhaseSAT.eight_refutation.node_18403_18487 := by
+  rfl
+
+def eightRefs_18319_18487 : List (ClauseReference 52) := eightRefs_18319_18403 ++ eightRefs_18403_18487
+
+def eightModel_18319_18487 : Sat.Fmla := eightModel_18319_18403 ++ eightModel_18403_18487
+
+theorem eightMap_18319_18487 : eightRefs_18319_18487.map eightInterpret = eightModel_18319_18487 := by
+  change (eightRefs_18319_18403 ++ eightRefs_18403_18487).map eightInterpret = eightModel_18319_18403 ++ eightModel_18403_18487
+  rw [List.map_append, eightMap_18319_18403, eightMap_18403_18487]
+
+theorem eightEq_18319_18487 : eightModel_18319_18487 = ThirteenPhaseSAT.eight_refutation.node_18319_18487 := by
+  change eightModel_18319_18403 ++ eightModel_18403_18487 =
+    ThirteenPhaseSAT.eight_refutation.node_18319_18403 ++
+      ThirteenPhaseSAT.eight_refutation.node_18403_18487
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18319_18403 eightEq_18403_18487
+
+def eightRefs_18151_18487 : List (ClauseReference 52) := eightRefs_18151_18319 ++ eightRefs_18319_18487
+
+def eightModel_18151_18487 : Sat.Fmla := eightModel_18151_18319 ++ eightModel_18319_18487
+
+theorem eightMap_18151_18487 : eightRefs_18151_18487.map eightInterpret = eightModel_18151_18487 := by
+  change (eightRefs_18151_18319 ++ eightRefs_18319_18487).map eightInterpret = eightModel_18151_18319 ++ eightModel_18319_18487
+  rw [List.map_append, eightMap_18151_18319, eightMap_18319_18487]
+
+theorem eightEq_18151_18487 : eightModel_18151_18487 = ThirteenPhaseSAT.eight_refutation.node_18151_18487 := by
+  change eightModel_18151_18319 ++ eightModel_18319_18487 =
+    ThirteenPhaseSAT.eight_refutation.node_18151_18319 ++
+      ThirteenPhaseSAT.eight_refutation.node_18319_18487
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18151_18319 eightEq_18319_18487
+
+def eightRefs_18487_18571 : List (ClauseReference 52) := [
   .projected 144 55,
   .projected 144 56,
   .projected 144 57,
@@ -18726,7 +23577,16 @@ def eightReferences_18432 : List (ClauseReference 52) := [
   .projected 145 7,
   .projected 145 8,
   .projected 145 9,
-  .projected 145 10,
+  .projected 145 10]
+
+def eightModel_18487_18571 : Sat.Fmla := eightRefs_18487_18571.map eightInterpret
+
+theorem eightMap_18487_18571 : eightRefs_18487_18571.map eightInterpret = eightModel_18487_18571 := rfl
+
+theorem eightEq_18487_18571 : eightModel_18487_18571 = ThirteenPhaseSAT.eight_refutation.node_18487_18571 := by
+  rfl
+
+def eightRefs_18571_18655 : List (ClauseReference 52) := [
   .projected 145 11,
   .projected 145 12,
   .projected 145 13,
@@ -18810,7 +23670,30 @@ def eightReferences_18432 : List (ClauseReference 52) := [
   .projected 145 91,
   .projected 145 92,
   .projected 145 93,
-  .projected 145 94,
+  .projected 145 94]
+
+def eightModel_18571_18655 : Sat.Fmla := eightRefs_18571_18655.map eightInterpret
+
+theorem eightMap_18571_18655 : eightRefs_18571_18655.map eightInterpret = eightModel_18571_18655 := rfl
+
+theorem eightEq_18571_18655 : eightModel_18571_18655 = ThirteenPhaseSAT.eight_refutation.node_18571_18655 := by
+  rfl
+
+def eightRefs_18487_18655 : List (ClauseReference 52) := eightRefs_18487_18571 ++ eightRefs_18571_18655
+
+def eightModel_18487_18655 : Sat.Fmla := eightModel_18487_18571 ++ eightModel_18571_18655
+
+theorem eightMap_18487_18655 : eightRefs_18487_18655.map eightInterpret = eightModel_18487_18655 := by
+  change (eightRefs_18487_18571 ++ eightRefs_18571_18655).map eightInterpret = eightModel_18487_18571 ++ eightModel_18571_18655
+  rw [List.map_append, eightMap_18487_18571, eightMap_18571_18655]
+
+theorem eightEq_18487_18655 : eightModel_18487_18655 = ThirteenPhaseSAT.eight_refutation.node_18487_18655 := by
+  change eightModel_18487_18571 ++ eightModel_18571_18655 =
+    ThirteenPhaseSAT.eight_refutation.node_18487_18571 ++
+      ThirteenPhaseSAT.eight_refutation.node_18571_18655
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18487_18571 eightEq_18571_18655
+
+def eightRefs_18655_18739 : List (ClauseReference 52) := [
   .projected 145 95,
   .projected 145 96,
   .projected 145 97,
@@ -18843,9 +23726,7 @@ def eightReferences_18432 : List (ClauseReference 52) := [
   .projected 145 124,
   .projected 145 125,
   .projected 145 126,
-  .projected 145 127]
-
-def eightReferences_18688 : List (ClauseReference 52) := [
+  .projected 145 127,
   .projected 146 0,
   .projected 146 1,
   .projected 146 2,
@@ -18896,7 +23777,16 @@ def eightReferences_18688 : List (ClauseReference 52) := [
   .projected 146 47,
   .projected 146 48,
   .projected 146 49,
-  .projected 146 50,
+  .projected 146 50]
+
+def eightModel_18655_18739 : Sat.Fmla := eightRefs_18655_18739.map eightInterpret
+
+theorem eightMap_18655_18739 : eightRefs_18655_18739.map eightInterpret = eightModel_18655_18739 := rfl
+
+theorem eightEq_18655_18739 : eightModel_18655_18739 = ThirteenPhaseSAT.eight_refutation.node_18655_18739 := by
+  rfl
+
+def eightRefs_18739_18824 : List (ClauseReference 52) := [
   .projected 146 51,
   .projected 146 52,
   .projected 146 53,
@@ -18981,7 +23871,86 @@ def eightReferences_18688 : List (ClauseReference 52) := [
   .projected 147 4,
   .projected 147 5,
   .projected 147 6,
-  .projected 147 7,
+  .projected 147 7]
+
+def eightModel_18739_18824 : Sat.Fmla := eightRefs_18739_18824.map eightInterpret
+
+theorem eightMap_18739_18824 : eightRefs_18739_18824.map eightInterpret = eightModel_18739_18824 := rfl
+
+theorem eightEq_18739_18824 : eightModel_18739_18824 = ThirteenPhaseSAT.eight_refutation.node_18739_18824 := by
+  rfl
+
+def eightRefs_18655_18824 : List (ClauseReference 52) := eightRefs_18655_18739 ++ eightRefs_18739_18824
+
+def eightModel_18655_18824 : Sat.Fmla := eightModel_18655_18739 ++ eightModel_18739_18824
+
+theorem eightMap_18655_18824 : eightRefs_18655_18824.map eightInterpret = eightModel_18655_18824 := by
+  change (eightRefs_18655_18739 ++ eightRefs_18739_18824).map eightInterpret = eightModel_18655_18739 ++ eightModel_18739_18824
+  rw [List.map_append, eightMap_18655_18739, eightMap_18739_18824]
+
+theorem eightEq_18655_18824 : eightModel_18655_18824 = ThirteenPhaseSAT.eight_refutation.node_18655_18824 := by
+  change eightModel_18655_18739 ++ eightModel_18739_18824 =
+    ThirteenPhaseSAT.eight_refutation.node_18655_18739 ++
+      ThirteenPhaseSAT.eight_refutation.node_18739_18824
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18655_18739 eightEq_18739_18824
+
+def eightRefs_18487_18824 : List (ClauseReference 52) := eightRefs_18487_18655 ++ eightRefs_18655_18824
+
+def eightModel_18487_18824 : Sat.Fmla := eightModel_18487_18655 ++ eightModel_18655_18824
+
+theorem eightMap_18487_18824 : eightRefs_18487_18824.map eightInterpret = eightModel_18487_18824 := by
+  change (eightRefs_18487_18655 ++ eightRefs_18655_18824).map eightInterpret = eightModel_18487_18655 ++ eightModel_18655_18824
+  rw [List.map_append, eightMap_18487_18655, eightMap_18655_18824]
+
+theorem eightEq_18487_18824 : eightModel_18487_18824 = ThirteenPhaseSAT.eight_refutation.node_18487_18824 := by
+  change eightModel_18487_18655 ++ eightModel_18655_18824 =
+    ThirteenPhaseSAT.eight_refutation.node_18487_18655 ++
+      ThirteenPhaseSAT.eight_refutation.node_18655_18824
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18487_18655 eightEq_18655_18824
+
+def eightRefs_18151_18824 : List (ClauseReference 52) := eightRefs_18151_18487 ++ eightRefs_18487_18824
+
+def eightModel_18151_18824 : Sat.Fmla := eightModel_18151_18487 ++ eightModel_18487_18824
+
+theorem eightMap_18151_18824 : eightRefs_18151_18824.map eightInterpret = eightModel_18151_18824 := by
+  change (eightRefs_18151_18487 ++ eightRefs_18487_18824).map eightInterpret = eightModel_18151_18487 ++ eightModel_18487_18824
+  rw [List.map_append, eightMap_18151_18487, eightMap_18487_18824]
+
+theorem eightEq_18151_18824 : eightModel_18151_18824 = ThirteenPhaseSAT.eight_refutation.node_18151_18824 := by
+  change eightModel_18151_18487 ++ eightModel_18487_18824 =
+    ThirteenPhaseSAT.eight_refutation.node_18151_18487 ++
+      ThirteenPhaseSAT.eight_refutation.node_18487_18824
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18151_18487 eightEq_18487_18824
+
+def eightRefs_17479_18824 : List (ClauseReference 52) := eightRefs_17479_18151 ++ eightRefs_18151_18824
+
+def eightModel_17479_18824 : Sat.Fmla := eightModel_17479_18151 ++ eightModel_18151_18824
+
+theorem eightMap_17479_18824 : eightRefs_17479_18824.map eightInterpret = eightModel_17479_18824 := by
+  change (eightRefs_17479_18151 ++ eightRefs_18151_18824).map eightInterpret = eightModel_17479_18151 ++ eightModel_18151_18824
+  rw [List.map_append, eightMap_17479_18151, eightMap_18151_18824]
+
+theorem eightEq_17479_18824 : eightModel_17479_18824 = ThirteenPhaseSAT.eight_refutation.node_17479_18824 := by
+  change eightModel_17479_18151 ++ eightModel_18151_18824 =
+    ThirteenPhaseSAT.eight_refutation.node_17479_18151 ++
+      ThirteenPhaseSAT.eight_refutation.node_18151_18824
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_17479_18151 eightEq_18151_18824
+
+def eightRefs_16135_18824 : List (ClauseReference 52) := eightRefs_16135_17479 ++ eightRefs_17479_18824
+
+def eightModel_16135_18824 : Sat.Fmla := eightModel_16135_17479 ++ eightModel_17479_18824
+
+theorem eightMap_16135_18824 : eightRefs_16135_18824.map eightInterpret = eightModel_16135_18824 := by
+  change (eightRefs_16135_17479 ++ eightRefs_17479_18824).map eightInterpret = eightModel_16135_17479 ++ eightModel_17479_18824
+  rw [List.map_append, eightMap_16135_17479, eightMap_17479_18824]
+
+theorem eightEq_16135_18824 : eightModel_16135_18824 = ThirteenPhaseSAT.eight_refutation.node_16135_18824 := by
+  change eightModel_16135_17479 ++ eightModel_17479_18824 =
+    ThirteenPhaseSAT.eight_refutation.node_16135_17479 ++
+      ThirteenPhaseSAT.eight_refutation.node_17479_18824
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16135_17479 eightEq_17479_18824
+
+def eightRefs_18824_18908 : List (ClauseReference 52) := [
   .projected 147 8,
   .projected 147 9,
   .projected 147 10,
@@ -19065,7 +24034,16 @@ def eightReferences_18688 : List (ClauseReference 52) := [
   .projected 147 88,
   .projected 147 89,
   .projected 147 90,
-  .projected 147 91,
+  .projected 147 91]
+
+def eightModel_18824_18908 : Sat.Fmla := eightRefs_18824_18908.map eightInterpret
+
+theorem eightMap_18824_18908 : eightRefs_18824_18908.map eightInterpret = eightModel_18824_18908 := rfl
+
+theorem eightEq_18824_18908 : eightModel_18824_18908 = ThirteenPhaseSAT.eight_refutation.node_18824_18908 := by
+  rfl
+
+def eightRefs_18908_18992 : List (ClauseReference 52) := [
   .projected 147 92,
   .projected 147 93,
   .projected 147 94,
@@ -19101,9 +24079,7 @@ def eightReferences_18688 : List (ClauseReference 52) := [
   .projected 147 124,
   .projected 147 125,
   .projected 147 126,
-  .projected 147 127]
-
-def eightReferences_18944 : List (ClauseReference 52) := [
+  .projected 147 127,
   .projected 148 0,
   .projected 148 1,
   .projected 148 2,
@@ -19151,7 +24127,30 @@ def eightReferences_18944 : List (ClauseReference 52) := [
   .projected 148 44,
   .projected 148 45,
   .projected 148 46,
-  .projected 148 47,
+  .projected 148 47]
+
+def eightModel_18908_18992 : Sat.Fmla := eightRefs_18908_18992.map eightInterpret
+
+theorem eightMap_18908_18992 : eightRefs_18908_18992.map eightInterpret = eightModel_18908_18992 := rfl
+
+theorem eightEq_18908_18992 : eightModel_18908_18992 = ThirteenPhaseSAT.eight_refutation.node_18908_18992 := by
+  rfl
+
+def eightRefs_18824_18992 : List (ClauseReference 52) := eightRefs_18824_18908 ++ eightRefs_18908_18992
+
+def eightModel_18824_18992 : Sat.Fmla := eightModel_18824_18908 ++ eightModel_18908_18992
+
+theorem eightMap_18824_18992 : eightRefs_18824_18992.map eightInterpret = eightModel_18824_18992 := by
+  change (eightRefs_18824_18908 ++ eightRefs_18908_18992).map eightInterpret = eightModel_18824_18908 ++ eightModel_18908_18992
+  rw [List.map_append, eightMap_18824_18908, eightMap_18908_18992]
+
+theorem eightEq_18824_18992 : eightModel_18824_18992 = ThirteenPhaseSAT.eight_refutation.node_18824_18992 := by
+  change eightModel_18824_18908 ++ eightModel_18908_18992 =
+    ThirteenPhaseSAT.eight_refutation.node_18824_18908 ++
+      ThirteenPhaseSAT.eight_refutation.node_18908_18992
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18824_18908 eightEq_18908_18992
+
+def eightRefs_18992_19076 : List (ClauseReference 52) := [
   .projected 148 48,
   .projected 148 49,
   .projected 148 50,
@@ -19235,7 +24234,16 @@ def eightReferences_18944 : List (ClauseReference 52) := [
   .projected 149 0,
   .projected 149 1,
   .projected 149 2,
-  .projected 149 3,
+  .projected 149 3]
+
+def eightModel_18992_19076 : Sat.Fmla := eightRefs_18992_19076.map eightInterpret
+
+theorem eightMap_18992_19076 : eightRefs_18992_19076.map eightInterpret = eightModel_18992_19076 := rfl
+
+theorem eightEq_18992_19076 : eightModel_18992_19076 = ThirteenPhaseSAT.eight_refutation.node_18992_19076 := by
+  rfl
+
+def eightRefs_19076_19160 : List (ClauseReference 52) := [
   .projected 149 4,
   .projected 149 5,
   .projected 149 6,
@@ -19319,7 +24327,44 @@ def eightReferences_18944 : List (ClauseReference 52) := [
   .projected 149 84,
   .projected 149 85,
   .projected 149 86,
-  .projected 149 87,
+  .projected 149 87]
+
+def eightModel_19076_19160 : Sat.Fmla := eightRefs_19076_19160.map eightInterpret
+
+theorem eightMap_19076_19160 : eightRefs_19076_19160.map eightInterpret = eightModel_19076_19160 := rfl
+
+theorem eightEq_19076_19160 : eightModel_19076_19160 = ThirteenPhaseSAT.eight_refutation.node_19076_19160 := by
+  rfl
+
+def eightRefs_18992_19160 : List (ClauseReference 52) := eightRefs_18992_19076 ++ eightRefs_19076_19160
+
+def eightModel_18992_19160 : Sat.Fmla := eightModel_18992_19076 ++ eightModel_19076_19160
+
+theorem eightMap_18992_19160 : eightRefs_18992_19160.map eightInterpret = eightModel_18992_19160 := by
+  change (eightRefs_18992_19076 ++ eightRefs_19076_19160).map eightInterpret = eightModel_18992_19076 ++ eightModel_19076_19160
+  rw [List.map_append, eightMap_18992_19076, eightMap_19076_19160]
+
+theorem eightEq_18992_19160 : eightModel_18992_19160 = ThirteenPhaseSAT.eight_refutation.node_18992_19160 := by
+  change eightModel_18992_19076 ++ eightModel_19076_19160 =
+    ThirteenPhaseSAT.eight_refutation.node_18992_19076 ++
+      ThirteenPhaseSAT.eight_refutation.node_19076_19160
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18992_19076 eightEq_19076_19160
+
+def eightRefs_18824_19160 : List (ClauseReference 52) := eightRefs_18824_18992 ++ eightRefs_18992_19160
+
+def eightModel_18824_19160 : Sat.Fmla := eightModel_18824_18992 ++ eightModel_18992_19160
+
+theorem eightMap_18824_19160 : eightRefs_18824_19160.map eightInterpret = eightModel_18824_19160 := by
+  change (eightRefs_18824_18992 ++ eightRefs_18992_19160).map eightInterpret = eightModel_18824_18992 ++ eightModel_18992_19160
+  rw [List.map_append, eightMap_18824_18992, eightMap_18992_19160]
+
+theorem eightEq_18824_19160 : eightModel_18824_19160 = ThirteenPhaseSAT.eight_refutation.node_18824_19160 := by
+  change eightModel_18824_18992 ++ eightModel_18992_19160 =
+    ThirteenPhaseSAT.eight_refutation.node_18824_18992 ++
+      ThirteenPhaseSAT.eight_refutation.node_18992_19160
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18824_18992 eightEq_18992_19160
+
+def eightRefs_19160_19244 : List (ClauseReference 52) := [
   .projected 149 88,
   .projected 149 89,
   .projected 149 90,
@@ -19359,9 +24404,7 @@ def eightReferences_18944 : List (ClauseReference 52) := [
   .projected 149 124,
   .projected 149 125,
   .projected 149 126,
-  .projected 149 127]
-
-def eightReferences_19200 : List (ClauseReference 52) := [
+  .projected 149 127,
   .projected 150 0,
   .projected 150 1,
   .projected 150 2,
@@ -19405,7 +24448,16 @@ def eightReferences_19200 : List (ClauseReference 52) := [
   .projected 150 40,
   .projected 150 41,
   .projected 150 42,
-  .projected 150 43,
+  .projected 150 43]
+
+def eightModel_19160_19244 : Sat.Fmla := eightRefs_19160_19244.map eightInterpret
+
+theorem eightMap_19160_19244 : eightRefs_19160_19244.map eightInterpret = eightModel_19160_19244 := rfl
+
+theorem eightEq_19160_19244 : eightModel_19160_19244 = ThirteenPhaseSAT.eight_refutation.node_19160_19244 := by
+  rfl
+
+def eightRefs_19244_19328 : List (ClauseReference 52) := [
   .projected 150 44,
   .projected 150 45,
   .projected 150 46,
@@ -19489,7 +24541,30 @@ def eightReferences_19200 : List (ClauseReference 52) := [
   .projected 150 124,
   .projected 150 125,
   .projected 150 126,
-  .projected 150 127,
+  .projected 150 127]
+
+def eightModel_19244_19328 : Sat.Fmla := eightRefs_19244_19328.map eightInterpret
+
+theorem eightMap_19244_19328 : eightRefs_19244_19328.map eightInterpret = eightModel_19244_19328 := rfl
+
+theorem eightEq_19244_19328 : eightModel_19244_19328 = ThirteenPhaseSAT.eight_refutation.node_19244_19328 := by
+  rfl
+
+def eightRefs_19160_19328 : List (ClauseReference 52) := eightRefs_19160_19244 ++ eightRefs_19244_19328
+
+def eightModel_19160_19328 : Sat.Fmla := eightModel_19160_19244 ++ eightModel_19244_19328
+
+theorem eightMap_19160_19328 : eightRefs_19160_19328.map eightInterpret = eightModel_19160_19328 := by
+  change (eightRefs_19160_19244 ++ eightRefs_19244_19328).map eightInterpret = eightModel_19160_19244 ++ eightModel_19244_19328
+  rw [List.map_append, eightMap_19160_19244, eightMap_19244_19328]
+
+theorem eightEq_19160_19328 : eightModel_19160_19328 = ThirteenPhaseSAT.eight_refutation.node_19160_19328 := by
+  change eightModel_19160_19244 ++ eightModel_19244_19328 =
+    ThirteenPhaseSAT.eight_refutation.node_19160_19244 ++
+      ThirteenPhaseSAT.eight_refutation.node_19244_19328
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19160_19244 eightEq_19244_19328
+
+def eightRefs_19328_19412 : List (ClauseReference 52) := [
   .projected 151 0,
   .projected 151 1,
   .projected 151 2,
@@ -19573,7 +24648,16 @@ def eightReferences_19200 : List (ClauseReference 52) := [
   .projected 151 80,
   .projected 151 81,
   .projected 151 82,
-  .projected 151 83,
+  .projected 151 83]
+
+def eightModel_19328_19412 : Sat.Fmla := eightRefs_19328_19412.map eightInterpret
+
+theorem eightMap_19328_19412 : eightRefs_19328_19412.map eightInterpret = eightModel_19328_19412 := rfl
+
+theorem eightEq_19328_19412 : eightModel_19328_19412 = ThirteenPhaseSAT.eight_refutation.node_19328_19412 := by
+  rfl
+
+def eightRefs_19412_19496 : List (ClauseReference 52) := [
   .projected 151 84,
   .projected 151 85,
   .projected 151 86,
@@ -19617,9 +24701,7 @@ def eightReferences_19200 : List (ClauseReference 52) := [
   .projected 151 124,
   .projected 151 125,
   .projected 151 126,
-  .projected 151 127]
-
-def eightReferences_19456 : List (ClauseReference 52) := [
+  .projected 151 127,
   .projected 152 0,
   .projected 152 1,
   .projected 152 2,
@@ -19659,7 +24741,58 @@ def eightReferences_19456 : List (ClauseReference 52) := [
   .projected 152 36,
   .projected 152 37,
   .projected 152 38,
-  .projected 152 39,
+  .projected 152 39]
+
+def eightModel_19412_19496 : Sat.Fmla := eightRefs_19412_19496.map eightInterpret
+
+theorem eightMap_19412_19496 : eightRefs_19412_19496.map eightInterpret = eightModel_19412_19496 := rfl
+
+theorem eightEq_19412_19496 : eightModel_19412_19496 = ThirteenPhaseSAT.eight_refutation.node_19412_19496 := by
+  rfl
+
+def eightRefs_19328_19496 : List (ClauseReference 52) := eightRefs_19328_19412 ++ eightRefs_19412_19496
+
+def eightModel_19328_19496 : Sat.Fmla := eightModel_19328_19412 ++ eightModel_19412_19496
+
+theorem eightMap_19328_19496 : eightRefs_19328_19496.map eightInterpret = eightModel_19328_19496 := by
+  change (eightRefs_19328_19412 ++ eightRefs_19412_19496).map eightInterpret = eightModel_19328_19412 ++ eightModel_19412_19496
+  rw [List.map_append, eightMap_19328_19412, eightMap_19412_19496]
+
+theorem eightEq_19328_19496 : eightModel_19328_19496 = ThirteenPhaseSAT.eight_refutation.node_19328_19496 := by
+  change eightModel_19328_19412 ++ eightModel_19412_19496 =
+    ThirteenPhaseSAT.eight_refutation.node_19328_19412 ++
+      ThirteenPhaseSAT.eight_refutation.node_19412_19496
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19328_19412 eightEq_19412_19496
+
+def eightRefs_19160_19496 : List (ClauseReference 52) := eightRefs_19160_19328 ++ eightRefs_19328_19496
+
+def eightModel_19160_19496 : Sat.Fmla := eightModel_19160_19328 ++ eightModel_19328_19496
+
+theorem eightMap_19160_19496 : eightRefs_19160_19496.map eightInterpret = eightModel_19160_19496 := by
+  change (eightRefs_19160_19328 ++ eightRefs_19328_19496).map eightInterpret = eightModel_19160_19328 ++ eightModel_19328_19496
+  rw [List.map_append, eightMap_19160_19328, eightMap_19328_19496]
+
+theorem eightEq_19160_19496 : eightModel_19160_19496 = ThirteenPhaseSAT.eight_refutation.node_19160_19496 := by
+  change eightModel_19160_19328 ++ eightModel_19328_19496 =
+    ThirteenPhaseSAT.eight_refutation.node_19160_19328 ++
+      ThirteenPhaseSAT.eight_refutation.node_19328_19496
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19160_19328 eightEq_19328_19496
+
+def eightRefs_18824_19496 : List (ClauseReference 52) := eightRefs_18824_19160 ++ eightRefs_19160_19496
+
+def eightModel_18824_19496 : Sat.Fmla := eightModel_18824_19160 ++ eightModel_19160_19496
+
+theorem eightMap_18824_19496 : eightRefs_18824_19496.map eightInterpret = eightModel_18824_19496 := by
+  change (eightRefs_18824_19160 ++ eightRefs_19160_19496).map eightInterpret = eightModel_18824_19160 ++ eightModel_19160_19496
+  rw [List.map_append, eightMap_18824_19160, eightMap_19160_19496]
+
+theorem eightEq_18824_19496 : eightModel_18824_19496 = ThirteenPhaseSAT.eight_refutation.node_18824_19496 := by
+  change eightModel_18824_19160 ++ eightModel_19160_19496 =
+    ThirteenPhaseSAT.eight_refutation.node_18824_19160 ++
+      ThirteenPhaseSAT.eight_refutation.node_19160_19496
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18824_19160 eightEq_19160_19496
+
+def eightRefs_19496_19580 : List (ClauseReference 52) := [
   .projected 152 40,
   .projected 152 41,
   .projected 152 42,
@@ -19743,7 +24876,16 @@ def eightReferences_19456 : List (ClauseReference 52) := [
   .projected 152 120,
   .projected 152 121,
   .projected 152 122,
-  .projected 152 123,
+  .projected 152 123]
+
+def eightModel_19496_19580 : Sat.Fmla := eightRefs_19496_19580.map eightInterpret
+
+theorem eightMap_19496_19580 : eightRefs_19496_19580.map eightInterpret = eightModel_19496_19580 := rfl
+
+theorem eightEq_19496_19580 : eightModel_19496_19580 = ThirteenPhaseSAT.eight_refutation.node_19496_19580 := by
+  rfl
+
+def eightRefs_19580_19664 : List (ClauseReference 52) := [
   .projected 152 124,
   .projected 152 125,
   .projected 152 126,
@@ -19827,7 +24969,30 @@ def eightReferences_19456 : List (ClauseReference 52) := [
   .projected 153 76,
   .projected 153 77,
   .projected 153 78,
-  .projected 153 79,
+  .projected 153 79]
+
+def eightModel_19580_19664 : Sat.Fmla := eightRefs_19580_19664.map eightInterpret
+
+theorem eightMap_19580_19664 : eightRefs_19580_19664.map eightInterpret = eightModel_19580_19664 := rfl
+
+theorem eightEq_19580_19664 : eightModel_19580_19664 = ThirteenPhaseSAT.eight_refutation.node_19580_19664 := by
+  rfl
+
+def eightRefs_19496_19664 : List (ClauseReference 52) := eightRefs_19496_19580 ++ eightRefs_19580_19664
+
+def eightModel_19496_19664 : Sat.Fmla := eightModel_19496_19580 ++ eightModel_19580_19664
+
+theorem eightMap_19496_19664 : eightRefs_19496_19664.map eightInterpret = eightModel_19496_19664 := by
+  change (eightRefs_19496_19580 ++ eightRefs_19580_19664).map eightInterpret = eightModel_19496_19580 ++ eightModel_19580_19664
+  rw [List.map_append, eightMap_19496_19580, eightMap_19580_19664]
+
+theorem eightEq_19496_19664 : eightModel_19496_19664 = ThirteenPhaseSAT.eight_refutation.node_19496_19664 := by
+  change eightModel_19496_19580 ++ eightModel_19580_19664 =
+    ThirteenPhaseSAT.eight_refutation.node_19496_19580 ++
+      ThirteenPhaseSAT.eight_refutation.node_19580_19664
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19496_19580 eightEq_19580_19664
+
+def eightRefs_19664_19748 : List (ClauseReference 52) := [
   .projected 153 80,
   .projected 153 81,
   .projected 153 82,
@@ -19875,9 +25040,7 @@ def eightReferences_19456 : List (ClauseReference 52) := [
   .projected 153 124,
   .projected 153 125,
   .projected 153 126,
-  .projected 153 127]
-
-def eightReferences_19712 : List (ClauseReference 52) := [
+  .projected 153 127,
   .projected 154 0,
   .projected 154 1,
   .projected 154 2,
@@ -19913,7 +25076,16 @@ def eightReferences_19712 : List (ClauseReference 52) := [
   .projected 154 32,
   .projected 154 33,
   .projected 154 34,
-  .projected 154 35,
+  .projected 154 35]
+
+def eightModel_19664_19748 : Sat.Fmla := eightRefs_19664_19748.map eightInterpret
+
+theorem eightMap_19664_19748 : eightRefs_19664_19748.map eightInterpret = eightModel_19664_19748 := rfl
+
+theorem eightEq_19664_19748 : eightModel_19664_19748 = ThirteenPhaseSAT.eight_refutation.node_19664_19748 := by
+  rfl
+
+def eightRefs_19748_19832 : List (ClauseReference 52) := [
   .projected 154 36,
   .projected 154 37,
   .projected 154 38,
@@ -19997,7 +25169,44 @@ def eightReferences_19712 : List (ClauseReference 52) := [
   .projected 154 116,
   .projected 154 117,
   .projected 154 118,
-  .projected 154 119,
+  .projected 154 119]
+
+def eightModel_19748_19832 : Sat.Fmla := eightRefs_19748_19832.map eightInterpret
+
+theorem eightMap_19748_19832 : eightRefs_19748_19832.map eightInterpret = eightModel_19748_19832 := rfl
+
+theorem eightEq_19748_19832 : eightModel_19748_19832 = ThirteenPhaseSAT.eight_refutation.node_19748_19832 := by
+  rfl
+
+def eightRefs_19664_19832 : List (ClauseReference 52) := eightRefs_19664_19748 ++ eightRefs_19748_19832
+
+def eightModel_19664_19832 : Sat.Fmla := eightModel_19664_19748 ++ eightModel_19748_19832
+
+theorem eightMap_19664_19832 : eightRefs_19664_19832.map eightInterpret = eightModel_19664_19832 := by
+  change (eightRefs_19664_19748 ++ eightRefs_19748_19832).map eightInterpret = eightModel_19664_19748 ++ eightModel_19748_19832
+  rw [List.map_append, eightMap_19664_19748, eightMap_19748_19832]
+
+theorem eightEq_19664_19832 : eightModel_19664_19832 = ThirteenPhaseSAT.eight_refutation.node_19664_19832 := by
+  change eightModel_19664_19748 ++ eightModel_19748_19832 =
+    ThirteenPhaseSAT.eight_refutation.node_19664_19748 ++
+      ThirteenPhaseSAT.eight_refutation.node_19748_19832
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19664_19748 eightEq_19748_19832
+
+def eightRefs_19496_19832 : List (ClauseReference 52) := eightRefs_19496_19664 ++ eightRefs_19664_19832
+
+def eightModel_19496_19832 : Sat.Fmla := eightModel_19496_19664 ++ eightModel_19664_19832
+
+theorem eightMap_19496_19832 : eightRefs_19496_19832.map eightInterpret = eightModel_19496_19832 := by
+  change (eightRefs_19496_19664 ++ eightRefs_19664_19832).map eightInterpret = eightModel_19496_19664 ++ eightModel_19664_19832
+  rw [List.map_append, eightMap_19496_19664, eightMap_19664_19832]
+
+theorem eightEq_19496_19832 : eightModel_19496_19832 = ThirteenPhaseSAT.eight_refutation.node_19496_19832 := by
+  change eightModel_19496_19664 ++ eightModel_19664_19832 =
+    ThirteenPhaseSAT.eight_refutation.node_19496_19664 ++
+      ThirteenPhaseSAT.eight_refutation.node_19664_19832
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19496_19664 eightEq_19664_19832
+
+def eightRefs_19832_19916 : List (ClauseReference 52) := [
   .projected 154 120,
   .projected 154 121,
   .projected 154 122,
@@ -20081,7 +25290,16 @@ def eightReferences_19712 : List (ClauseReference 52) := [
   .projected 155 72,
   .projected 155 73,
   .projected 155 74,
-  .projected 155 75,
+  .projected 155 75]
+
+def eightModel_19832_19916 : Sat.Fmla := eightRefs_19832_19916.map eightInterpret
+
+theorem eightMap_19832_19916 : eightRefs_19832_19916.map eightInterpret = eightModel_19832_19916 := rfl
+
+theorem eightEq_19832_19916 : eightModel_19832_19916 = ThirteenPhaseSAT.eight_refutation.node_19832_19916 := by
+  rfl
+
+def eightRefs_19916_20000 : List (ClauseReference 52) := [
   .projected 155 76,
   .projected 155 77,
   .projected 155 78,
@@ -20133,9 +25351,7 @@ def eightReferences_19712 : List (ClauseReference 52) := [
   .projected 155 124,
   .projected 155 125,
   .projected 155 126,
-  .projected 155 127]
-
-def eightReferences_19968 : List (ClauseReference 52) := [
+  .projected 155 127,
   .projected 156 0,
   .projected 156 1,
   .projected 156 2,
@@ -20167,7 +25383,30 @@ def eightReferences_19968 : List (ClauseReference 52) := [
   .projected 156 28,
   .projected 156 29,
   .projected 156 30,
-  .projected 156 31,
+  .projected 156 31]
+
+def eightModel_19916_20000 : Sat.Fmla := eightRefs_19916_20000.map eightInterpret
+
+theorem eightMap_19916_20000 : eightRefs_19916_20000.map eightInterpret = eightModel_19916_20000 := rfl
+
+theorem eightEq_19916_20000 : eightModel_19916_20000 = ThirteenPhaseSAT.eight_refutation.node_19916_20000 := by
+  rfl
+
+def eightRefs_19832_20000 : List (ClauseReference 52) := eightRefs_19832_19916 ++ eightRefs_19916_20000
+
+def eightModel_19832_20000 : Sat.Fmla := eightModel_19832_19916 ++ eightModel_19916_20000
+
+theorem eightMap_19832_20000 : eightRefs_19832_20000.map eightInterpret = eightModel_19832_20000 := by
+  change (eightRefs_19832_19916 ++ eightRefs_19916_20000).map eightInterpret = eightModel_19832_19916 ++ eightModel_19916_20000
+  rw [List.map_append, eightMap_19832_19916, eightMap_19916_20000]
+
+theorem eightEq_19832_20000 : eightModel_19832_20000 = ThirteenPhaseSAT.eight_refutation.node_19832_20000 := by
+  change eightModel_19832_19916 ++ eightModel_19916_20000 =
+    ThirteenPhaseSAT.eight_refutation.node_19832_19916 ++
+      ThirteenPhaseSAT.eight_refutation.node_19916_20000
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19832_19916 eightEq_19916_20000
+
+def eightRefs_20000_20084 : List (ClauseReference 52) := [
   .projected 156 32,
   .projected 156 33,
   .projected 156 34,
@@ -20251,7 +25490,16 @@ def eightReferences_19968 : List (ClauseReference 52) := [
   .projected 156 112,
   .projected 156 113,
   .projected 156 114,
-  .projected 156 115,
+  .projected 156 115]
+
+def eightModel_20000_20084 : Sat.Fmla := eightRefs_20000_20084.map eightInterpret
+
+theorem eightMap_20000_20084 : eightRefs_20000_20084.map eightInterpret = eightModel_20000_20084 := rfl
+
+theorem eightEq_20000_20084 : eightModel_20000_20084 = ThirteenPhaseSAT.eight_refutation.node_20000_20084 := by
+  rfl
+
+def eightRefs_20084_20169 : List (ClauseReference 52) := [
   .projected 156 116,
   .projected 156 117,
   .projected 156 118,
@@ -20336,7 +25584,72 @@ def eightReferences_19968 : List (ClauseReference 52) := [
   .projected 157 69,
   .projected 157 70,
   .projected 157 71,
-  .projected 157 72,
+  .projected 157 72]
+
+def eightModel_20084_20169 : Sat.Fmla := eightRefs_20084_20169.map eightInterpret
+
+theorem eightMap_20084_20169 : eightRefs_20084_20169.map eightInterpret = eightModel_20084_20169 := rfl
+
+theorem eightEq_20084_20169 : eightModel_20084_20169 = ThirteenPhaseSAT.eight_refutation.node_20084_20169 := by
+  rfl
+
+def eightRefs_20000_20169 : List (ClauseReference 52) := eightRefs_20000_20084 ++ eightRefs_20084_20169
+
+def eightModel_20000_20169 : Sat.Fmla := eightModel_20000_20084 ++ eightModel_20084_20169
+
+theorem eightMap_20000_20169 : eightRefs_20000_20169.map eightInterpret = eightModel_20000_20169 := by
+  change (eightRefs_20000_20084 ++ eightRefs_20084_20169).map eightInterpret = eightModel_20000_20084 ++ eightModel_20084_20169
+  rw [List.map_append, eightMap_20000_20084, eightMap_20084_20169]
+
+theorem eightEq_20000_20169 : eightModel_20000_20169 = ThirteenPhaseSAT.eight_refutation.node_20000_20169 := by
+  change eightModel_20000_20084 ++ eightModel_20084_20169 =
+    ThirteenPhaseSAT.eight_refutation.node_20000_20084 ++
+      ThirteenPhaseSAT.eight_refutation.node_20084_20169
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20000_20084 eightEq_20084_20169
+
+def eightRefs_19832_20169 : List (ClauseReference 52) := eightRefs_19832_20000 ++ eightRefs_20000_20169
+
+def eightModel_19832_20169 : Sat.Fmla := eightModel_19832_20000 ++ eightModel_20000_20169
+
+theorem eightMap_19832_20169 : eightRefs_19832_20169.map eightInterpret = eightModel_19832_20169 := by
+  change (eightRefs_19832_20000 ++ eightRefs_20000_20169).map eightInterpret = eightModel_19832_20000 ++ eightModel_20000_20169
+  rw [List.map_append, eightMap_19832_20000, eightMap_20000_20169]
+
+theorem eightEq_19832_20169 : eightModel_19832_20169 = ThirteenPhaseSAT.eight_refutation.node_19832_20169 := by
+  change eightModel_19832_20000 ++ eightModel_20000_20169 =
+    ThirteenPhaseSAT.eight_refutation.node_19832_20000 ++
+      ThirteenPhaseSAT.eight_refutation.node_20000_20169
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19832_20000 eightEq_20000_20169
+
+def eightRefs_19496_20169 : List (ClauseReference 52) := eightRefs_19496_19832 ++ eightRefs_19832_20169
+
+def eightModel_19496_20169 : Sat.Fmla := eightModel_19496_19832 ++ eightModel_19832_20169
+
+theorem eightMap_19496_20169 : eightRefs_19496_20169.map eightInterpret = eightModel_19496_20169 := by
+  change (eightRefs_19496_19832 ++ eightRefs_19832_20169).map eightInterpret = eightModel_19496_19832 ++ eightModel_19832_20169
+  rw [List.map_append, eightMap_19496_19832, eightMap_19832_20169]
+
+theorem eightEq_19496_20169 : eightModel_19496_20169 = ThirteenPhaseSAT.eight_refutation.node_19496_20169 := by
+  change eightModel_19496_19832 ++ eightModel_19832_20169 =
+    ThirteenPhaseSAT.eight_refutation.node_19496_19832 ++
+      ThirteenPhaseSAT.eight_refutation.node_19832_20169
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_19496_19832 eightEq_19832_20169
+
+def eightRefs_18824_20169 : List (ClauseReference 52) := eightRefs_18824_19496 ++ eightRefs_19496_20169
+
+def eightModel_18824_20169 : Sat.Fmla := eightModel_18824_19496 ++ eightModel_19496_20169
+
+theorem eightMap_18824_20169 : eightRefs_18824_20169.map eightInterpret = eightModel_18824_20169 := by
+  change (eightRefs_18824_19496 ++ eightRefs_19496_20169).map eightInterpret = eightModel_18824_19496 ++ eightModel_19496_20169
+  rw [List.map_append, eightMap_18824_19496, eightMap_19496_20169]
+
+theorem eightEq_18824_20169 : eightModel_18824_20169 = ThirteenPhaseSAT.eight_refutation.node_18824_20169 := by
+  change eightModel_18824_19496 ++ eightModel_19496_20169 =
+    ThirteenPhaseSAT.eight_refutation.node_18824_19496 ++
+      ThirteenPhaseSAT.eight_refutation.node_19496_20169
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18824_19496 eightEq_19496_20169
+
+def eightRefs_20169_20253 : List (ClauseReference 52) := [
   .projected 157 73,
   .projected 157 74,
   .projected 157 75,
@@ -20391,9 +25704,7 @@ def eightReferences_19968 : List (ClauseReference 52) := [
   .projected 157 124,
   .projected 157 125,
   .projected 157 126,
-  .projected 157 127]
-
-def eightReferences_20224 : List (ClauseReference 52) := [
+  .projected 157 127,
   .projected 158 0,
   .projected 158 1,
   .projected 158 2,
@@ -20422,7 +25733,16 @@ def eightReferences_20224 : List (ClauseReference 52) := [
   .cover 20,
   .cover 21,
   .cover 22,
-  .cover 23,
+  .cover 23]
+
+def eightModel_20169_20253 : Sat.Fmla := eightRefs_20169_20253.map eightInterpret
+
+theorem eightMap_20169_20253 : eightRefs_20169_20253.map eightInterpret = eightModel_20169_20253 := rfl
+
+theorem eightEq_20169_20253 : eightModel_20169_20253 = ThirteenPhaseSAT.eight_refutation.node_20169_20253 := by
+  rfl
+
+def eightRefs_20253_20337 : List (ClauseReference 52) := [
   .cover 24,
   .cover 25,
   .cover 26,
@@ -20506,7 +25826,30 @@ def eightReferences_20224 : List (ClauseReference 52) := [
   .counter 89,
   .counter 90,
   .counter 91,
-  .counter 92,
+  .counter 92]
+
+def eightModel_20253_20337 : Sat.Fmla := eightRefs_20253_20337.map eightInterpret
+
+theorem eightMap_20253_20337 : eightRefs_20253_20337.map eightInterpret = eightModel_20253_20337 := rfl
+
+theorem eightEq_20253_20337 : eightModel_20253_20337 = ThirteenPhaseSAT.eight_refutation.node_20253_20337 := by
+  rfl
+
+def eightRefs_20169_20337 : List (ClauseReference 52) := eightRefs_20169_20253 ++ eightRefs_20253_20337
+
+def eightModel_20169_20337 : Sat.Fmla := eightModel_20169_20253 ++ eightModel_20253_20337
+
+theorem eightMap_20169_20337 : eightRefs_20169_20337.map eightInterpret = eightModel_20169_20337 := by
+  change (eightRefs_20169_20253 ++ eightRefs_20253_20337).map eightInterpret = eightModel_20169_20253 ++ eightModel_20253_20337
+  rw [List.map_append, eightMap_20169_20253, eightMap_20253_20337]
+
+theorem eightEq_20169_20337 : eightModel_20169_20337 = ThirteenPhaseSAT.eight_refutation.node_20169_20337 := by
+  change eightModel_20169_20253 ++ eightModel_20253_20337 =
+    ThirteenPhaseSAT.eight_refutation.node_20169_20253 ++
+      ThirteenPhaseSAT.eight_refutation.node_20253_20337
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20169_20253 eightEq_20253_20337
+
+def eightRefs_20337_20421 : List (ClauseReference 52) := [
   .counter 93,
   .counter 94,
   .counter 95,
@@ -20590,7 +25933,16 @@ def eightReferences_20224 : List (ClauseReference 52) := [
   .counter 177,
   .counter 178,
   .counter 179,
-  .counter 180,
+  .counter 180]
+
+def eightModel_20337_20421 : Sat.Fmla := eightRefs_20337_20421.map eightInterpret
+
+theorem eightMap_20337_20421 : eightRefs_20337_20421.map eightInterpret = eightModel_20337_20421 := rfl
+
+theorem eightEq_20337_20421 : eightModel_20337_20421 = ThirteenPhaseSAT.eight_refutation.node_20337_20421 := by
+  rfl
+
+def eightRefs_20421_20505 : List (ClauseReference 52) := [
   .counter 181,
   .counter 182,
   .counter 183,
@@ -20649,9 +26001,7 @@ def eightReferences_20224 : List (ClauseReference 52) := [
   .counter 236,
   .counter 237,
   .counter 238,
-  .counter 239]
-
-def eightReferences_20480 : List (ClauseReference 52) := [
+  .counter 239,
   .counter 240,
   .counter 241,
   .counter 242,
@@ -20676,7 +26026,44 @@ def eightReferences_20480 : List (ClauseReference 52) := [
   .counter 261,
   .counter 262,
   .counter 263,
-  .counter 264,
+  .counter 264]
+
+def eightModel_20421_20505 : Sat.Fmla := eightRefs_20421_20505.map eightInterpret
+
+theorem eightMap_20421_20505 : eightRefs_20421_20505.map eightInterpret = eightModel_20421_20505 := rfl
+
+theorem eightEq_20421_20505 : eightModel_20421_20505 = ThirteenPhaseSAT.eight_refutation.node_20421_20505 := by
+  rfl
+
+def eightRefs_20337_20505 : List (ClauseReference 52) := eightRefs_20337_20421 ++ eightRefs_20421_20505
+
+def eightModel_20337_20505 : Sat.Fmla := eightModel_20337_20421 ++ eightModel_20421_20505
+
+theorem eightMap_20337_20505 : eightRefs_20337_20505.map eightInterpret = eightModel_20337_20505 := by
+  change (eightRefs_20337_20421 ++ eightRefs_20421_20505).map eightInterpret = eightModel_20337_20421 ++ eightModel_20421_20505
+  rw [List.map_append, eightMap_20337_20421, eightMap_20421_20505]
+
+theorem eightEq_20337_20505 : eightModel_20337_20505 = ThirteenPhaseSAT.eight_refutation.node_20337_20505 := by
+  change eightModel_20337_20421 ++ eightModel_20421_20505 =
+    ThirteenPhaseSAT.eight_refutation.node_20337_20421 ++
+      ThirteenPhaseSAT.eight_refutation.node_20421_20505
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20337_20421 eightEq_20421_20505
+
+def eightRefs_20169_20505 : List (ClauseReference 52) := eightRefs_20169_20337 ++ eightRefs_20337_20505
+
+def eightModel_20169_20505 : Sat.Fmla := eightModel_20169_20337 ++ eightModel_20337_20505
+
+theorem eightMap_20169_20505 : eightRefs_20169_20505.map eightInterpret = eightModel_20169_20505 := by
+  change (eightRefs_20169_20337 ++ eightRefs_20337_20505).map eightInterpret = eightModel_20169_20337 ++ eightModel_20337_20505
+  rw [List.map_append, eightMap_20169_20337, eightMap_20337_20505]
+
+theorem eightEq_20169_20505 : eightModel_20169_20505 = ThirteenPhaseSAT.eight_refutation.node_20169_20505 := by
+  change eightModel_20169_20337 ++ eightModel_20337_20505 =
+    ThirteenPhaseSAT.eight_refutation.node_20169_20337 ++
+      ThirteenPhaseSAT.eight_refutation.node_20337_20505
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20169_20337 eightEq_20337_20505
+
+def eightRefs_20505_20589 : List (ClauseReference 52) := [
   .counter 265,
   .counter 266,
   .counter 267,
@@ -20760,7 +26147,16 @@ def eightReferences_20480 : List (ClauseReference 52) := [
   .counter 345,
   .counter 346,
   .counter 347,
-  .counter 348,
+  .counter 348]
+
+def eightModel_20505_20589 : Sat.Fmla := eightRefs_20505_20589.map eightInterpret
+
+theorem eightMap_20505_20589 : eightRefs_20505_20589.map eightInterpret = eightModel_20505_20589 := rfl
+
+theorem eightEq_20505_20589 : eightModel_20505_20589 = ThirteenPhaseSAT.eight_refutation.node_20505_20589 := by
+  rfl
+
+def eightRefs_20589_20673 : List (ClauseReference 52) := [
   .counter 349,
   .counter 350,
   .counter 351,
@@ -20844,7 +26240,30 @@ def eightReferences_20480 : List (ClauseReference 52) := [
   .counter 429,
   .counter 430,
   .counter 431,
-  .counter 432,
+  .counter 432]
+
+def eightModel_20589_20673 : Sat.Fmla := eightRefs_20589_20673.map eightInterpret
+
+theorem eightMap_20589_20673 : eightRefs_20589_20673.map eightInterpret = eightModel_20589_20673 := rfl
+
+theorem eightEq_20589_20673 : eightModel_20589_20673 = ThirteenPhaseSAT.eight_refutation.node_20589_20673 := by
+  rfl
+
+def eightRefs_20505_20673 : List (ClauseReference 52) := eightRefs_20505_20589 ++ eightRefs_20589_20673
+
+def eightModel_20505_20673 : Sat.Fmla := eightModel_20505_20589 ++ eightModel_20589_20673
+
+theorem eightMap_20505_20673 : eightRefs_20505_20673.map eightInterpret = eightModel_20505_20673 := by
+  change (eightRefs_20505_20589 ++ eightRefs_20589_20673).map eightInterpret = eightModel_20505_20589 ++ eightModel_20589_20673
+  rw [List.map_append, eightMap_20505_20589, eightMap_20589_20673]
+
+theorem eightEq_20505_20673 : eightModel_20505_20673 = ThirteenPhaseSAT.eight_refutation.node_20505_20673 := by
+  change eightModel_20505_20589 ++ eightModel_20589_20673 =
+    ThirteenPhaseSAT.eight_refutation.node_20505_20589 ++
+      ThirteenPhaseSAT.eight_refutation.node_20589_20673
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20505_20589 eightEq_20589_20673
+
+def eightRefs_20673_20757 : List (ClauseReference 52) := [
   .counter 433,
   .counter 434,
   .counter 435,
@@ -20907,9 +26326,7 @@ def eightReferences_20480 : List (ClauseReference 52) := [
   .counter 492,
   .counter 493,
   .counter 494,
-  .counter 495]
-
-def eightReferences_20736 : List (ClauseReference 52) := [
+  .counter 495,
   .counter 496,
   .counter 497,
   .counter 498,
@@ -20930,7 +26347,16 @@ def eightReferences_20736 : List (ClauseReference 52) := [
   .counter 513,
   .counter 514,
   .counter 515,
-  .counter 516,
+  .counter 516]
+
+def eightModel_20673_20757 : Sat.Fmla := eightRefs_20673_20757.map eightInterpret
+
+theorem eightMap_20673_20757 : eightRefs_20673_20757.map eightInterpret = eightModel_20673_20757 := rfl
+
+theorem eightEq_20673_20757 : eightModel_20673_20757 = ThirteenPhaseSAT.eight_refutation.node_20673_20757 := by
+  rfl
+
+def eightRefs_20757_20841 : List (ClauseReference 52) := [
   .counter 517,
   .counter 518,
   .counter 519,
@@ -21014,7 +26440,58 @@ def eightReferences_20736 : List (ClauseReference 52) := [
   .counter 597,
   .counter 598,
   .counter 599,
-  .counter 600,
+  .counter 600]
+
+def eightModel_20757_20841 : Sat.Fmla := eightRefs_20757_20841.map eightInterpret
+
+theorem eightMap_20757_20841 : eightRefs_20757_20841.map eightInterpret = eightModel_20757_20841 := rfl
+
+theorem eightEq_20757_20841 : eightModel_20757_20841 = ThirteenPhaseSAT.eight_refutation.node_20757_20841 := by
+  rfl
+
+def eightRefs_20673_20841 : List (ClauseReference 52) := eightRefs_20673_20757 ++ eightRefs_20757_20841
+
+def eightModel_20673_20841 : Sat.Fmla := eightModel_20673_20757 ++ eightModel_20757_20841
+
+theorem eightMap_20673_20841 : eightRefs_20673_20841.map eightInterpret = eightModel_20673_20841 := by
+  change (eightRefs_20673_20757 ++ eightRefs_20757_20841).map eightInterpret = eightModel_20673_20757 ++ eightModel_20757_20841
+  rw [List.map_append, eightMap_20673_20757, eightMap_20757_20841]
+
+theorem eightEq_20673_20841 : eightModel_20673_20841 = ThirteenPhaseSAT.eight_refutation.node_20673_20841 := by
+  change eightModel_20673_20757 ++ eightModel_20757_20841 =
+    ThirteenPhaseSAT.eight_refutation.node_20673_20757 ++
+      ThirteenPhaseSAT.eight_refutation.node_20757_20841
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20673_20757 eightEq_20757_20841
+
+def eightRefs_20505_20841 : List (ClauseReference 52) := eightRefs_20505_20673 ++ eightRefs_20673_20841
+
+def eightModel_20505_20841 : Sat.Fmla := eightModel_20505_20673 ++ eightModel_20673_20841
+
+theorem eightMap_20505_20841 : eightRefs_20505_20841.map eightInterpret = eightModel_20505_20841 := by
+  change (eightRefs_20505_20673 ++ eightRefs_20673_20841).map eightInterpret = eightModel_20505_20673 ++ eightModel_20673_20841
+  rw [List.map_append, eightMap_20505_20673, eightMap_20673_20841]
+
+theorem eightEq_20505_20841 : eightModel_20505_20841 = ThirteenPhaseSAT.eight_refutation.node_20505_20841 := by
+  change eightModel_20505_20673 ++ eightModel_20673_20841 =
+    ThirteenPhaseSAT.eight_refutation.node_20505_20673 ++
+      ThirteenPhaseSAT.eight_refutation.node_20673_20841
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20505_20673 eightEq_20673_20841
+
+def eightRefs_20169_20841 : List (ClauseReference 52) := eightRefs_20169_20505 ++ eightRefs_20505_20841
+
+def eightModel_20169_20841 : Sat.Fmla := eightModel_20169_20505 ++ eightModel_20505_20841
+
+theorem eightMap_20169_20841 : eightRefs_20169_20841.map eightInterpret = eightModel_20169_20841 := by
+  change (eightRefs_20169_20505 ++ eightRefs_20505_20841).map eightInterpret = eightModel_20169_20505 ++ eightModel_20505_20841
+  rw [List.map_append, eightMap_20169_20505, eightMap_20505_20841]
+
+theorem eightEq_20169_20841 : eightModel_20169_20841 = ThirteenPhaseSAT.eight_refutation.node_20169_20841 := by
+  change eightModel_20169_20505 ++ eightModel_20505_20841 =
+    ThirteenPhaseSAT.eight_refutation.node_20169_20505 ++
+      ThirteenPhaseSAT.eight_refutation.node_20505_20841
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20169_20505 eightEq_20505_20841
+
+def eightRefs_20841_20925 : List (ClauseReference 52) := [
   .counter 601,
   .counter 602,
   .counter 603,
@@ -21098,7 +26575,16 @@ def eightReferences_20736 : List (ClauseReference 52) := [
   .counter 681,
   .counter 682,
   .counter 683,
-  .counter 684,
+  .counter 684]
+
+def eightModel_20841_20925 : Sat.Fmla := eightRefs_20841_20925.map eightInterpret
+
+theorem eightMap_20841_20925 : eightRefs_20841_20925.map eightInterpret = eightModel_20841_20925 := rfl
+
+theorem eightEq_20841_20925 : eightModel_20841_20925 = ThirteenPhaseSAT.eight_refutation.node_20841_20925 := by
+  rfl
+
+def eightRefs_20925_21009 : List (ClauseReference 52) := [
   .counter 685,
   .counter 686,
   .counter 687,
@@ -21165,9 +26651,7 @@ def eightReferences_20736 : List (ClauseReference 52) := [
   .counter 748,
   .counter 749,
   .counter 750,
-  .counter 751]
-
-def eightReferences_20992 : List (ClauseReference 52) := [
+  .counter 751,
   .counter 752,
   .counter 753,
   .counter 754,
@@ -21184,7 +26668,30 @@ def eightReferences_20992 : List (ClauseReference 52) := [
   .counter 765,
   .counter 766,
   .counter 767,
-  .counter 768,
+  .counter 768]
+
+def eightModel_20925_21009 : Sat.Fmla := eightRefs_20925_21009.map eightInterpret
+
+theorem eightMap_20925_21009 : eightRefs_20925_21009.map eightInterpret = eightModel_20925_21009 := rfl
+
+theorem eightEq_20925_21009 : eightModel_20925_21009 = ThirteenPhaseSAT.eight_refutation.node_20925_21009 := by
+  rfl
+
+def eightRefs_20841_21009 : List (ClauseReference 52) := eightRefs_20841_20925 ++ eightRefs_20925_21009
+
+def eightModel_20841_21009 : Sat.Fmla := eightModel_20841_20925 ++ eightModel_20925_21009
+
+theorem eightMap_20841_21009 : eightRefs_20841_21009.map eightInterpret = eightModel_20841_21009 := by
+  change (eightRefs_20841_20925 ++ eightRefs_20925_21009).map eightInterpret = eightModel_20841_20925 ++ eightModel_20925_21009
+  rw [List.map_append, eightMap_20841_20925, eightMap_20925_21009]
+
+theorem eightEq_20841_21009 : eightModel_20841_21009 = ThirteenPhaseSAT.eight_refutation.node_20841_21009 := by
+  change eightModel_20841_20925 ++ eightModel_20925_21009 =
+    ThirteenPhaseSAT.eight_refutation.node_20841_20925 ++
+      ThirteenPhaseSAT.eight_refutation.node_20925_21009
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20841_20925 eightEq_20925_21009
+
+def eightRefs_21009_21093 : List (ClauseReference 52) := [
   .counter 769,
   .counter 770,
   .counter 771,
@@ -21268,7 +26775,16 @@ def eightReferences_20992 : List (ClauseReference 52) := [
   .counter 849,
   .counter 850,
   .counter 851,
-  .counter 852,
+  .counter 852]
+
+def eightModel_21009_21093 : Sat.Fmla := eightRefs_21009_21093.map eightInterpret
+
+theorem eightMap_21009_21093 : eightRefs_21009_21093.map eightInterpret = eightModel_21009_21093 := rfl
+
+theorem eightEq_21009_21093 : eightModel_21009_21093 = ThirteenPhaseSAT.eight_refutation.node_21009_21093 := by
+  rfl
+
+def eightRefs_21093_21177 : List (ClauseReference 52) := [
   .counter 853,
   .counter 854,
   .counter 855,
@@ -21352,7 +26868,44 @@ def eightReferences_20992 : List (ClauseReference 52) := [
   .counter 933,
   .counter 934,
   .counter 935,
-  .counter 936,
+  .counter 936]
+
+def eightModel_21093_21177 : Sat.Fmla := eightRefs_21093_21177.map eightInterpret
+
+theorem eightMap_21093_21177 : eightRefs_21093_21177.map eightInterpret = eightModel_21093_21177 := rfl
+
+theorem eightEq_21093_21177 : eightModel_21093_21177 = ThirteenPhaseSAT.eight_refutation.node_21093_21177 := by
+  rfl
+
+def eightRefs_21009_21177 : List (ClauseReference 52) := eightRefs_21009_21093 ++ eightRefs_21093_21177
+
+def eightModel_21009_21177 : Sat.Fmla := eightModel_21009_21093 ++ eightModel_21093_21177
+
+theorem eightMap_21009_21177 : eightRefs_21009_21177.map eightInterpret = eightModel_21009_21177 := by
+  change (eightRefs_21009_21093 ++ eightRefs_21093_21177).map eightInterpret = eightModel_21009_21093 ++ eightModel_21093_21177
+  rw [List.map_append, eightMap_21009_21093, eightMap_21093_21177]
+
+theorem eightEq_21009_21177 : eightModel_21009_21177 = ThirteenPhaseSAT.eight_refutation.node_21009_21177 := by
+  change eightModel_21009_21093 ++ eightModel_21093_21177 =
+    ThirteenPhaseSAT.eight_refutation.node_21009_21093 ++
+      ThirteenPhaseSAT.eight_refutation.node_21093_21177
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_21009_21093 eightEq_21093_21177
+
+def eightRefs_20841_21177 : List (ClauseReference 52) := eightRefs_20841_21009 ++ eightRefs_21009_21177
+
+def eightModel_20841_21177 : Sat.Fmla := eightModel_20841_21009 ++ eightModel_21009_21177
+
+theorem eightMap_20841_21177 : eightRefs_20841_21177.map eightInterpret = eightModel_20841_21177 := by
+  change (eightRefs_20841_21009 ++ eightRefs_21009_21177).map eightInterpret = eightModel_20841_21009 ++ eightModel_21009_21177
+  rw [List.map_append, eightMap_20841_21009, eightMap_21009_21177]
+
+theorem eightEq_20841_21177 : eightModel_20841_21177 = ThirteenPhaseSAT.eight_refutation.node_20841_21177 := by
+  change eightModel_20841_21009 ++ eightModel_21009_21177 =
+    ThirteenPhaseSAT.eight_refutation.node_20841_21009 ++
+      ThirteenPhaseSAT.eight_refutation.node_21009_21177
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20841_21009 eightEq_21009_21177
+
+def eightRefs_21177_21261 : List (ClauseReference 52) := [
   .counter 937,
   .counter 938,
   .counter 939,
@@ -21423,9 +26976,7 @@ def eightReferences_20992 : List (ClauseReference 52) := [
   .counter 1008,
   .counter 1013,
   .counter 1014,
-  .counter 1015]
-
-def eightReferences_21248 : List (ClauseReference 52) := [
+  .counter 1015,
   .counter 1016,
   .counter 1017,
   .counter 1018,
@@ -21438,7 +26989,16 @@ def eightReferences_21248 : List (ClauseReference 52) := [
   .counter 1031,
   .counter 1032,
   .counter 1033,
-  .counter 1034,
+  .counter 1034]
+
+def eightModel_21177_21261 : Sat.Fmla := eightRefs_21177_21261.map eightInterpret
+
+theorem eightMap_21177_21261 : eightRefs_21177_21261.map eightInterpret = eightModel_21177_21261 := rfl
+
+theorem eightEq_21177_21261 : eightModel_21177_21261 = ThirteenPhaseSAT.eight_refutation.node_21177_21261 := by
+  rfl
+
+def eightRefs_21261_21345 : List (ClauseReference 52) := [
   .counter 1035,
   .counter 1036,
   .counter 1045,
@@ -21522,7 +27082,30 @@ def eightReferences_21248 : List (ClauseReference 52) := [
   .projected 158 70,
   .projected 158 71,
   .projected 158 72,
-  .projected 158 73,
+  .projected 158 73]
+
+def eightModel_21261_21345 : Sat.Fmla := eightRefs_21261_21345.map eightInterpret
+
+theorem eightMap_21261_21345 : eightRefs_21261_21345.map eightInterpret = eightModel_21261_21345 := rfl
+
+theorem eightEq_21261_21345 : eightModel_21261_21345 = ThirteenPhaseSAT.eight_refutation.node_21261_21345 := by
+  rfl
+
+def eightRefs_21177_21345 : List (ClauseReference 52) := eightRefs_21177_21261 ++ eightRefs_21261_21345
+
+def eightModel_21177_21345 : Sat.Fmla := eightModel_21177_21261 ++ eightModel_21261_21345
+
+theorem eightMap_21177_21345 : eightRefs_21177_21345.map eightInterpret = eightModel_21177_21345 := by
+  change (eightRefs_21177_21261 ++ eightRefs_21261_21345).map eightInterpret = eightModel_21177_21261 ++ eightModel_21261_21345
+  rw [List.map_append, eightMap_21177_21261, eightMap_21261_21345]
+
+theorem eightEq_21177_21345 : eightModel_21177_21345 = ThirteenPhaseSAT.eight_refutation.node_21177_21345 := by
+  change eightModel_21177_21261 ++ eightModel_21261_21345 =
+    ThirteenPhaseSAT.eight_refutation.node_21177_21261 ++
+      ThirteenPhaseSAT.eight_refutation.node_21261_21345
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_21177_21261 eightEq_21261_21345
+
+def eightRefs_21345_21429 : List (ClauseReference 52) := [
   .projected 158 74,
   .projected 158 75,
   .projected 158 76,
@@ -21606,7 +27189,16 @@ def eightReferences_21248 : List (ClauseReference 52) := [
   .projected 159 26,
   .projected 159 27,
   .projected 159 28,
-  .projected 159 29,
+  .projected 159 29]
+
+def eightModel_21345_21429 : Sat.Fmla := eightRefs_21345_21429.map eightInterpret
+
+theorem eightMap_21345_21429 : eightRefs_21345_21429.map eightInterpret = eightModel_21345_21429 := rfl
+
+theorem eightEq_21345_21429 : eightModel_21345_21429 = ThirteenPhaseSAT.eight_refutation.node_21345_21429 := by
+  rfl
+
+def eightRefs_21429_21514 : List (ClauseReference 52) := [
   .projected 159 30,
   .projected 159 31,
   .projected 159 32,
@@ -21681,9 +27273,7 @@ def eightReferences_21248 : List (ClauseReference 52) := [
   .projected 159 101,
   .projected 159 102,
   .projected 159 103,
-  .projected 159 104]
-
-def eightReferences_21504 : List (ClauseReference 52) := [
+  .projected 159 104,
   .projected 159 105,
   .projected 159 106,
   .projected 159 107,
@@ -21695,105 +27285,142 @@ def eightReferences_21504 : List (ClauseReference 52) := [
   .projected 159 113,
   .projected 159 114]
 
-def eightInitialReferences : List (ClauseReference 52) :=
-  eightReferences_0 ++
-  eightReferences_256 ++
-  eightReferences_512 ++
-  eightReferences_768 ++
-  eightReferences_1024 ++
-  eightReferences_1280 ++
-  eightReferences_1536 ++
-  eightReferences_1792 ++
-  eightReferences_2048 ++
-  eightReferences_2304 ++
-  eightReferences_2560 ++
-  eightReferences_2816 ++
-  eightReferences_3072 ++
-  eightReferences_3328 ++
-  eightReferences_3584 ++
-  eightReferences_3840 ++
-  eightReferences_4096 ++
-  eightReferences_4352 ++
-  eightReferences_4608 ++
-  eightReferences_4864 ++
-  eightReferences_5120 ++
-  eightReferences_5376 ++
-  eightReferences_5632 ++
-  eightReferences_5888 ++
-  eightReferences_6144 ++
-  eightReferences_6400 ++
-  eightReferences_6656 ++
-  eightReferences_6912 ++
-  eightReferences_7168 ++
-  eightReferences_7424 ++
-  eightReferences_7680 ++
-  eightReferences_7936 ++
-  eightReferences_8192 ++
-  eightReferences_8448 ++
-  eightReferences_8704 ++
-  eightReferences_8960 ++
-  eightReferences_9216 ++
-  eightReferences_9472 ++
-  eightReferences_9728 ++
-  eightReferences_9984 ++
-  eightReferences_10240 ++
-  eightReferences_10496 ++
-  eightReferences_10752 ++
-  eightReferences_11008 ++
-  eightReferences_11264 ++
-  eightReferences_11520 ++
-  eightReferences_11776 ++
-  eightReferences_12032 ++
-  eightReferences_12288 ++
-  eightReferences_12544 ++
-  eightReferences_12800 ++
-  eightReferences_13056 ++
-  eightReferences_13312 ++
-  eightReferences_13568 ++
-  eightReferences_13824 ++
-  eightReferences_14080 ++
-  eightReferences_14336 ++
-  eightReferences_14592 ++
-  eightReferences_14848 ++
-  eightReferences_15104 ++
-  eightReferences_15360 ++
-  eightReferences_15616 ++
-  eightReferences_15872 ++
-  eightReferences_16128 ++
-  eightReferences_16384 ++
-  eightReferences_16640 ++
-  eightReferences_16896 ++
-  eightReferences_17152 ++
-  eightReferences_17408 ++
-  eightReferences_17664 ++
-  eightReferences_17920 ++
-  eightReferences_18176 ++
-  eightReferences_18432 ++
-  eightReferences_18688 ++
-  eightReferences_18944 ++
-  eightReferences_19200 ++
-  eightReferences_19456 ++
-  eightReferences_19712 ++
-  eightReferences_19968 ++
-  eightReferences_20224 ++
-  eightReferences_20480 ++
-  eightReferences_20736 ++
-  eightReferences_20992 ++
-  eightReferences_21248 ++
-  eightReferences_21504
+def eightModel_21429_21514 : Sat.Fmla := eightRefs_21429_21514.map eightInterpret
 
-def eightModelFormula : Sat.Fmla :=
-  eightInitialReferences.map
-    (interpretReference (by decide : 0 < 78) Projected.certificateBatches
-      eightRows eightCounterSlots eightCounterInput 6)
+theorem eightMap_21429_21514 : eightRefs_21429_21514.map eightInterpret = eightModel_21429_21514 := rfl
+
+theorem eightEq_21429_21514 : eightModel_21429_21514 = ThirteenPhaseSAT.eight_refutation.node_21429_21514 := by
+  rfl
+
+def eightRefs_21345_21514 : List (ClauseReference 52) := eightRefs_21345_21429 ++ eightRefs_21429_21514
+
+def eightModel_21345_21514 : Sat.Fmla := eightModel_21345_21429 ++ eightModel_21429_21514
+
+theorem eightMap_21345_21514 : eightRefs_21345_21514.map eightInterpret = eightModel_21345_21514 := by
+  change (eightRefs_21345_21429 ++ eightRefs_21429_21514).map eightInterpret = eightModel_21345_21429 ++ eightModel_21429_21514
+  rw [List.map_append, eightMap_21345_21429, eightMap_21429_21514]
+
+theorem eightEq_21345_21514 : eightModel_21345_21514 = ThirteenPhaseSAT.eight_refutation.node_21345_21514 := by
+  change eightModel_21345_21429 ++ eightModel_21429_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_21345_21429 ++
+      ThirteenPhaseSAT.eight_refutation.node_21429_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_21345_21429 eightEq_21429_21514
+
+def eightRefs_21177_21514 : List (ClauseReference 52) := eightRefs_21177_21345 ++ eightRefs_21345_21514
+
+def eightModel_21177_21514 : Sat.Fmla := eightModel_21177_21345 ++ eightModel_21345_21514
+
+theorem eightMap_21177_21514 : eightRefs_21177_21514.map eightInterpret = eightModel_21177_21514 := by
+  change (eightRefs_21177_21345 ++ eightRefs_21345_21514).map eightInterpret = eightModel_21177_21345 ++ eightModel_21345_21514
+  rw [List.map_append, eightMap_21177_21345, eightMap_21345_21514]
+
+theorem eightEq_21177_21514 : eightModel_21177_21514 = ThirteenPhaseSAT.eight_refutation.node_21177_21514 := by
+  change eightModel_21177_21345 ++ eightModel_21345_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_21177_21345 ++
+      ThirteenPhaseSAT.eight_refutation.node_21345_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_21177_21345 eightEq_21345_21514
+
+def eightRefs_20841_21514 : List (ClauseReference 52) := eightRefs_20841_21177 ++ eightRefs_21177_21514
+
+def eightModel_20841_21514 : Sat.Fmla := eightModel_20841_21177 ++ eightModel_21177_21514
+
+theorem eightMap_20841_21514 : eightRefs_20841_21514.map eightInterpret = eightModel_20841_21514 := by
+  change (eightRefs_20841_21177 ++ eightRefs_21177_21514).map eightInterpret = eightModel_20841_21177 ++ eightModel_21177_21514
+  rw [List.map_append, eightMap_20841_21177, eightMap_21177_21514]
+
+theorem eightEq_20841_21514 : eightModel_20841_21514 = ThirteenPhaseSAT.eight_refutation.node_20841_21514 := by
+  change eightModel_20841_21177 ++ eightModel_21177_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_20841_21177 ++
+      ThirteenPhaseSAT.eight_refutation.node_21177_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20841_21177 eightEq_21177_21514
+
+def eightRefs_20169_21514 : List (ClauseReference 52) := eightRefs_20169_20841 ++ eightRefs_20841_21514
+
+def eightModel_20169_21514 : Sat.Fmla := eightModel_20169_20841 ++ eightModel_20841_21514
+
+theorem eightMap_20169_21514 : eightRefs_20169_21514.map eightInterpret = eightModel_20169_21514 := by
+  change (eightRefs_20169_20841 ++ eightRefs_20841_21514).map eightInterpret = eightModel_20169_20841 ++ eightModel_20841_21514
+  rw [List.map_append, eightMap_20169_20841, eightMap_20841_21514]
+
+theorem eightEq_20169_21514 : eightModel_20169_21514 = ThirteenPhaseSAT.eight_refutation.node_20169_21514 := by
+  change eightModel_20169_20841 ++ eightModel_20841_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_20169_20841 ++
+      ThirteenPhaseSAT.eight_refutation.node_20841_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_20169_20841 eightEq_20841_21514
+
+def eightRefs_18824_21514 : List (ClauseReference 52) := eightRefs_18824_20169 ++ eightRefs_20169_21514
+
+def eightModel_18824_21514 : Sat.Fmla := eightModel_18824_20169 ++ eightModel_20169_21514
+
+theorem eightMap_18824_21514 : eightRefs_18824_21514.map eightInterpret = eightModel_18824_21514 := by
+  change (eightRefs_18824_20169 ++ eightRefs_20169_21514).map eightInterpret = eightModel_18824_20169 ++ eightModel_20169_21514
+  rw [List.map_append, eightMap_18824_20169, eightMap_20169_21514]
+
+theorem eightEq_18824_21514 : eightModel_18824_21514 = ThirteenPhaseSAT.eight_refutation.node_18824_21514 := by
+  change eightModel_18824_20169 ++ eightModel_20169_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_18824_20169 ++
+      ThirteenPhaseSAT.eight_refutation.node_20169_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_18824_20169 eightEq_20169_21514
+
+def eightRefs_16135_21514 : List (ClauseReference 52) := eightRefs_16135_18824 ++ eightRefs_18824_21514
+
+def eightModel_16135_21514 : Sat.Fmla := eightModel_16135_18824 ++ eightModel_18824_21514
+
+theorem eightMap_16135_21514 : eightRefs_16135_21514.map eightInterpret = eightModel_16135_21514 := by
+  change (eightRefs_16135_18824 ++ eightRefs_18824_21514).map eightInterpret = eightModel_16135_18824 ++ eightModel_18824_21514
+  rw [List.map_append, eightMap_16135_18824, eightMap_18824_21514]
+
+theorem eightEq_16135_21514 : eightModel_16135_21514 = ThirteenPhaseSAT.eight_refutation.node_16135_21514 := by
+  change eightModel_16135_18824 ++ eightModel_18824_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_16135_18824 ++
+      ThirteenPhaseSAT.eight_refutation.node_18824_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_16135_18824 eightEq_18824_21514
+
+def eightRefs_10757_21514 : List (ClauseReference 52) := eightRefs_10757_16135 ++ eightRefs_16135_21514
+
+def eightModel_10757_21514 : Sat.Fmla := eightModel_10757_16135 ++ eightModel_16135_21514
+
+theorem eightMap_10757_21514 : eightRefs_10757_21514.map eightInterpret = eightModel_10757_21514 := by
+  change (eightRefs_10757_16135 ++ eightRefs_16135_21514).map eightInterpret = eightModel_10757_16135 ++ eightModel_16135_21514
+  rw [List.map_append, eightMap_10757_16135, eightMap_16135_21514]
+
+theorem eightEq_10757_21514 : eightModel_10757_21514 = ThirteenPhaseSAT.eight_refutation.node_10757_21514 := by
+  change eightModel_10757_16135 ++ eightModel_16135_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_10757_16135 ++
+      ThirteenPhaseSAT.eight_refutation.node_16135_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_10757_16135 eightEq_16135_21514
+
+def eightRefs_0_21514 : List (ClauseReference 52) := eightRefs_0_10757 ++ eightRefs_10757_21514
+
+def eightModel_0_21514 : Sat.Fmla := eightModel_0_10757 ++ eightModel_10757_21514
+
+theorem eightMap_0_21514 : eightRefs_0_21514.map eightInterpret = eightModel_0_21514 := by
+  change (eightRefs_0_10757 ++ eightRefs_10757_21514).map eightInterpret = eightModel_0_10757 ++ eightModel_10757_21514
+  rw [List.map_append, eightMap_0_10757, eightMap_10757_21514]
+
+theorem eightEq_0_21514 : eightModel_0_21514 = ThirteenPhaseSAT.eight_refutation.node_0_21514 := by
+  change eightModel_0_10757 ++ eightModel_10757_21514 =
+    ThirteenPhaseSAT.eight_refutation.node_0_10757 ++
+      ThirteenPhaseSAT.eight_refutation.node_10757_21514
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) eightEq_0_10757 eightEq_10757_21514
+
+def eightInitialReferences : List (ClauseReference 52) := eightRefs_0_21514
+
+def eightModelFormula : Sat.Fmla := eightModel_0_21514
+
+theorem eightInitialReferences_map :
+    eightInitialReferences.map eightInterpret = eightModelFormula := eightMap_0_21514
 
 theorem eightModelFormula_eq :
-    eightModelFormula = ThirteenPhaseSAT.eight_refutation.formula := by
-  decide +kernel
+    eightModelFormula = ThirteenPhaseSAT.eight_refutation.formula := eightEq_0_21514
 
 #print axioms eightModelFormula_eq
 
-def otherReferences_0 : List (ClauseReference 130) := [
+def otherInterpret : ClauseReference 130 → Sat.Clause :=
+  interpretReference (by decide : 0 < 260) Projected.certificateBatches
+    (Finset.univ \ eightRows) otherCounterSlots otherCounterInput 4
+
+def otherRefs_0_65 : List (ClauseReference 130) := [
   .projected 159 115,
   .projected 159 116,
   .projected 159 117,
@@ -21858,7 +27485,16 @@ def otherReferences_0 : List (ClauseReference 130) := [
   .projected 160 48,
   .projected 160 49,
   .projected 160 50,
-  .projected 160 51,
+  .projected 160 51]
+
+def otherModel_0_65 : Sat.Fmla := otherRefs_0_65.map otherInterpret
+
+theorem otherMap_0_65 : otherRefs_0_65.map otherInterpret = otherModel_0_65 := rfl
+
+theorem otherEq_0_65 : otherModel_0_65 = ThirteenPhaseSAT.other_refutation.node_0_65 := by
+  rfl
+
+def otherRefs_65_130 : List (ClauseReference 130) := [
   .projected 160 52,
   .projected 160 53,
   .projected 160 54,
@@ -21923,7 +27559,30 @@ def otherReferences_0 : List (ClauseReference 130) := [
   .projected 160 113,
   .projected 160 114,
   .projected 160 115,
-  .projected 160 116,
+  .projected 160 116]
+
+def otherModel_65_130 : Sat.Fmla := otherRefs_65_130.map otherInterpret
+
+theorem otherMap_65_130 : otherRefs_65_130.map otherInterpret = otherModel_65_130 := rfl
+
+theorem otherEq_65_130 : otherModel_65_130 = ThirteenPhaseSAT.other_refutation.node_65_130 := by
+  rfl
+
+def otherRefs_0_130 : List (ClauseReference 130) := otherRefs_0_65 ++ otherRefs_65_130
+
+def otherModel_0_130 : Sat.Fmla := otherModel_0_65 ++ otherModel_65_130
+
+theorem otherMap_0_130 : otherRefs_0_130.map otherInterpret = otherModel_0_130 := by
+  change (otherRefs_0_65 ++ otherRefs_65_130).map otherInterpret = otherModel_0_65 ++ otherModel_65_130
+  rw [List.map_append, otherMap_0_65, otherMap_65_130]
+
+theorem otherEq_0_130 : otherModel_0_130 = ThirteenPhaseSAT.other_refutation.node_0_130 := by
+  change otherModel_0_65 ++ otherModel_65_130 =
+    ThirteenPhaseSAT.other_refutation.node_0_65 ++
+      ThirteenPhaseSAT.other_refutation.node_65_130
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_0_65 otherEq_65_130
+
+def otherRefs_130_195 : List (ClauseReference 130) := [
   .projected 160 117,
   .projected 160 118,
   .projected 160 119,
@@ -21988,7 +27647,16 @@ def otherReferences_0 : List (ClauseReference 130) := [
   .projected 161 50,
   .projected 161 51,
   .projected 161 52,
-  .projected 161 53,
+  .projected 161 53]
+
+def otherModel_130_195 : Sat.Fmla := otherRefs_130_195.map otherInterpret
+
+theorem otherMap_130_195 : otherRefs_130_195.map otherInterpret = otherModel_130_195 := rfl
+
+theorem otherEq_130_195 : otherModel_130_195 = ThirteenPhaseSAT.other_refutation.node_130_195 := by
+  rfl
+
+def otherRefs_195_260 : List (ClauseReference 130) := [
   .projected 161 54,
   .projected 161 55,
   .projected 161 56,
@@ -22049,13 +27717,48 @@ def otherReferences_0 : List (ClauseReference 130) := [
   .projected 161 111,
   .projected 161 112,
   .projected 161 113,
-  .projected 161 114]
-
-def otherReferences_256 : List (ClauseReference 130) := [
+  .projected 161 114,
   .projected 161 115,
   .projected 161 116,
   .projected 161 117,
-  .projected 161 118,
+  .projected 161 118]
+
+def otherModel_195_260 : Sat.Fmla := otherRefs_195_260.map otherInterpret
+
+theorem otherMap_195_260 : otherRefs_195_260.map otherInterpret = otherModel_195_260 := rfl
+
+theorem otherEq_195_260 : otherModel_195_260 = ThirteenPhaseSAT.other_refutation.node_195_260 := by
+  rfl
+
+def otherRefs_130_260 : List (ClauseReference 130) := otherRefs_130_195 ++ otherRefs_195_260
+
+def otherModel_130_260 : Sat.Fmla := otherModel_130_195 ++ otherModel_195_260
+
+theorem otherMap_130_260 : otherRefs_130_260.map otherInterpret = otherModel_130_260 := by
+  change (otherRefs_130_195 ++ otherRefs_195_260).map otherInterpret = otherModel_130_195 ++ otherModel_195_260
+  rw [List.map_append, otherMap_130_195, otherMap_195_260]
+
+theorem otherEq_130_260 : otherModel_130_260 = ThirteenPhaseSAT.other_refutation.node_130_260 := by
+  change otherModel_130_195 ++ otherModel_195_260 =
+    ThirteenPhaseSAT.other_refutation.node_130_195 ++
+      ThirteenPhaseSAT.other_refutation.node_195_260
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_130_195 otherEq_195_260
+
+def otherRefs_0_260 : List (ClauseReference 130) := otherRefs_0_130 ++ otherRefs_130_260
+
+def otherModel_0_260 : Sat.Fmla := otherModel_0_130 ++ otherModel_130_260
+
+theorem otherMap_0_260 : otherRefs_0_260.map otherInterpret = otherModel_0_260 := by
+  change (otherRefs_0_130 ++ otherRefs_130_260).map otherInterpret = otherModel_0_130 ++ otherModel_130_260
+  rw [List.map_append, otherMap_0_130, otherMap_130_260]
+
+theorem otherEq_0_260 : otherModel_0_260 = ThirteenPhaseSAT.other_refutation.node_0_260 := by
+  change otherModel_0_130 ++ otherModel_130_260 =
+    ThirteenPhaseSAT.other_refutation.node_0_130 ++
+      ThirteenPhaseSAT.other_refutation.node_130_260
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_0_130 otherEq_130_260
+
+def otherRefs_260_325 : List (ClauseReference 130) := [
   .projected 161 119,
   .projected 161 120,
   .projected 161 121,
@@ -22120,7 +27823,16 @@ def otherReferences_256 : List (ClauseReference 130) := [
   .projected 162 52,
   .projected 162 53,
   .projected 162 54,
-  .projected 162 55,
+  .projected 162 55]
+
+def otherModel_260_325 : Sat.Fmla := otherRefs_260_325.map otherInterpret
+
+theorem otherMap_260_325 : otherRefs_260_325.map otherInterpret = otherModel_260_325 := rfl
+
+theorem otherEq_260_325 : otherModel_260_325 = ThirteenPhaseSAT.other_refutation.node_260_325 := by
+  rfl
+
+def otherRefs_325_390 : List (ClauseReference 130) := [
   .projected 162 56,
   .projected 162 57,
   .projected 162 58,
@@ -22185,7 +27897,30 @@ def otherReferences_256 : List (ClauseReference 130) := [
   .projected 162 117,
   .projected 162 118,
   .projected 162 119,
-  .projected 162 120,
+  .projected 162 120]
+
+def otherModel_325_390 : Sat.Fmla := otherRefs_325_390.map otherInterpret
+
+theorem otherMap_325_390 : otherRefs_325_390.map otherInterpret = otherModel_325_390 := rfl
+
+theorem otherEq_325_390 : otherModel_325_390 = ThirteenPhaseSAT.other_refutation.node_325_390 := by
+  rfl
+
+def otherRefs_260_390 : List (ClauseReference 130) := otherRefs_260_325 ++ otherRefs_325_390
+
+def otherModel_260_390 : Sat.Fmla := otherModel_260_325 ++ otherModel_325_390
+
+theorem otherMap_260_390 : otherRefs_260_390.map otherInterpret = otherModel_260_390 := by
+  change (otherRefs_260_325 ++ otherRefs_325_390).map otherInterpret = otherModel_260_325 ++ otherModel_325_390
+  rw [List.map_append, otherMap_260_325, otherMap_325_390]
+
+theorem otherEq_260_390 : otherModel_260_390 = ThirteenPhaseSAT.other_refutation.node_260_390 := by
+  change otherModel_260_325 ++ otherModel_325_390 =
+    ThirteenPhaseSAT.other_refutation.node_260_325 ++
+      ThirteenPhaseSAT.other_refutation.node_325_390
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_260_325 otherEq_325_390
+
+def otherRefs_390_455 : List (ClauseReference 130) := [
   .projected 162 121,
   .projected 162 122,
   .projected 162 123,
@@ -22250,7 +27985,16 @@ def otherReferences_256 : List (ClauseReference 130) := [
   .projected 163 54,
   .projected 163 55,
   .projected 163 56,
-  .projected 163 57,
+  .projected 163 57]
+
+def otherModel_390_455 : Sat.Fmla := otherRefs_390_455.map otherInterpret
+
+theorem otherMap_390_455 : otherRefs_390_455.map otherInterpret = otherModel_390_455 := rfl
+
+theorem otherEq_390_455 : otherModel_390_455 = ThirteenPhaseSAT.other_refutation.node_390_455 := by
+  rfl
+
+def otherRefs_455_520 : List (ClauseReference 130) := [
   .projected 163 58,
   .projected 163 59,
   .projected 163 60,
@@ -22307,9 +28051,7 @@ def otherReferences_256 : List (ClauseReference 130) := [
   .projected 163 111,
   .projected 163 112,
   .projected 163 113,
-  .projected 163 114]
-
-def otherReferences_512 : List (ClauseReference 130) := [
+  .projected 163 114,
   .projected 163 115,
   .projected 163 116,
   .projected 163 117,
@@ -22317,7 +28059,58 @@ def otherReferences_512 : List (ClauseReference 130) := [
   .projected 163 119,
   .projected 163 120,
   .projected 163 121,
-  .projected 163 122,
+  .projected 163 122]
+
+def otherModel_455_520 : Sat.Fmla := otherRefs_455_520.map otherInterpret
+
+theorem otherMap_455_520 : otherRefs_455_520.map otherInterpret = otherModel_455_520 := rfl
+
+theorem otherEq_455_520 : otherModel_455_520 = ThirteenPhaseSAT.other_refutation.node_455_520 := by
+  rfl
+
+def otherRefs_390_520 : List (ClauseReference 130) := otherRefs_390_455 ++ otherRefs_455_520
+
+def otherModel_390_520 : Sat.Fmla := otherModel_390_455 ++ otherModel_455_520
+
+theorem otherMap_390_520 : otherRefs_390_520.map otherInterpret = otherModel_390_520 := by
+  change (otherRefs_390_455 ++ otherRefs_455_520).map otherInterpret = otherModel_390_455 ++ otherModel_455_520
+  rw [List.map_append, otherMap_390_455, otherMap_455_520]
+
+theorem otherEq_390_520 : otherModel_390_520 = ThirteenPhaseSAT.other_refutation.node_390_520 := by
+  change otherModel_390_455 ++ otherModel_455_520 =
+    ThirteenPhaseSAT.other_refutation.node_390_455 ++
+      ThirteenPhaseSAT.other_refutation.node_455_520
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_390_455 otherEq_455_520
+
+def otherRefs_260_520 : List (ClauseReference 130) := otherRefs_260_390 ++ otherRefs_390_520
+
+def otherModel_260_520 : Sat.Fmla := otherModel_260_390 ++ otherModel_390_520
+
+theorem otherMap_260_520 : otherRefs_260_520.map otherInterpret = otherModel_260_520 := by
+  change (otherRefs_260_390 ++ otherRefs_390_520).map otherInterpret = otherModel_260_390 ++ otherModel_390_520
+  rw [List.map_append, otherMap_260_390, otherMap_390_520]
+
+theorem otherEq_260_520 : otherModel_260_520 = ThirteenPhaseSAT.other_refutation.node_260_520 := by
+  change otherModel_260_390 ++ otherModel_390_520 =
+    ThirteenPhaseSAT.other_refutation.node_260_390 ++
+      ThirteenPhaseSAT.other_refutation.node_390_520
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_260_390 otherEq_390_520
+
+def otherRefs_0_520 : List (ClauseReference 130) := otherRefs_0_260 ++ otherRefs_260_520
+
+def otherModel_0_520 : Sat.Fmla := otherModel_0_260 ++ otherModel_260_520
+
+theorem otherMap_0_520 : otherRefs_0_520.map otherInterpret = otherModel_0_520 := by
+  change (otherRefs_0_260 ++ otherRefs_260_520).map otherInterpret = otherModel_0_260 ++ otherModel_260_520
+  rw [List.map_append, otherMap_0_260, otherMap_260_520]
+
+theorem otherEq_0_520 : otherModel_0_520 = ThirteenPhaseSAT.other_refutation.node_0_520 := by
+  change otherModel_0_260 ++ otherModel_260_520 =
+    ThirteenPhaseSAT.other_refutation.node_0_260 ++
+      ThirteenPhaseSAT.other_refutation.node_260_520
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_0_260 otherEq_260_520
+
+def otherRefs_520_585 : List (ClauseReference 130) := [
   .projected 163 123,
   .projected 163 124,
   .projected 163 125,
@@ -22382,7 +28175,16 @@ def otherReferences_512 : List (ClauseReference 130) := [
   .projected 164 56,
   .projected 164 57,
   .projected 164 58,
-  .projected 164 59,
+  .projected 164 59]
+
+def otherModel_520_585 : Sat.Fmla := otherRefs_520_585.map otherInterpret
+
+theorem otherMap_520_585 : otherRefs_520_585.map otherInterpret = otherModel_520_585 := rfl
+
+theorem otherEq_520_585 : otherModel_520_585 = ThirteenPhaseSAT.other_refutation.node_520_585 := by
+  rfl
+
+def otherRefs_585_650 : List (ClauseReference 130) := [
   .projected 164 60,
   .projected 164 61,
   .projected 164 62,
@@ -22447,7 +28249,30 @@ def otherReferences_512 : List (ClauseReference 130) := [
   .projected 164 121,
   .projected 164 122,
   .projected 164 123,
-  .projected 164 124,
+  .projected 164 124]
+
+def otherModel_585_650 : Sat.Fmla := otherRefs_585_650.map otherInterpret
+
+theorem otherMap_585_650 : otherRefs_585_650.map otherInterpret = otherModel_585_650 := rfl
+
+theorem otherEq_585_650 : otherModel_585_650 = ThirteenPhaseSAT.other_refutation.node_585_650 := by
+  rfl
+
+def otherRefs_520_650 : List (ClauseReference 130) := otherRefs_520_585 ++ otherRefs_585_650
+
+def otherModel_520_650 : Sat.Fmla := otherModel_520_585 ++ otherModel_585_650
+
+theorem otherMap_520_650 : otherRefs_520_650.map otherInterpret = otherModel_520_650 := by
+  change (otherRefs_520_585 ++ otherRefs_585_650).map otherInterpret = otherModel_520_585 ++ otherModel_585_650
+  rw [List.map_append, otherMap_520_585, otherMap_585_650]
+
+theorem otherEq_520_650 : otherModel_520_650 = ThirteenPhaseSAT.other_refutation.node_520_650 := by
+  change otherModel_520_585 ++ otherModel_585_650 =
+    ThirteenPhaseSAT.other_refutation.node_520_585 ++
+      ThirteenPhaseSAT.other_refutation.node_585_650
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_520_585 otherEq_585_650
+
+def otherRefs_650_715 : List (ClauseReference 130) := [
   .projected 164 125,
   .projected 164 126,
   .projected 164 127,
@@ -22512,7 +28337,16 @@ def otherReferences_512 : List (ClauseReference 130) := [
   .projected 165 58,
   .projected 165 59,
   .projected 165 60,
-  .projected 165 61,
+  .projected 165 61]
+
+def otherModel_650_715 : Sat.Fmla := otherRefs_650_715.map otherInterpret
+
+theorem otherMap_650_715 : otherRefs_650_715.map otherInterpret = otherModel_650_715 := rfl
+
+theorem otherEq_650_715 : otherModel_650_715 = ThirteenPhaseSAT.other_refutation.node_650_715 := by
+  rfl
+
+def otherRefs_715_780 : List (ClauseReference 130) := [
   .projected 165 62,
   .projected 165 63,
   .projected 165 64,
@@ -22565,9 +28399,7 @@ def otherReferences_512 : List (ClauseReference 130) := [
   .projected 165 111,
   .projected 165 112,
   .projected 165 113,
-  .projected 165 114]
-
-def otherReferences_768 : List (ClauseReference 130) := [
+  .projected 165 114,
   .projected 165 115,
   .projected 165 116,
   .projected 165 117,
@@ -22579,7 +28411,44 @@ def otherReferences_768 : List (ClauseReference 130) := [
   .projected 165 123,
   .projected 165 124,
   .projected 165 125,
-  .projected 165 126,
+  .projected 165 126]
+
+def otherModel_715_780 : Sat.Fmla := otherRefs_715_780.map otherInterpret
+
+theorem otherMap_715_780 : otherRefs_715_780.map otherInterpret = otherModel_715_780 := rfl
+
+theorem otherEq_715_780 : otherModel_715_780 = ThirteenPhaseSAT.other_refutation.node_715_780 := by
+  rfl
+
+def otherRefs_650_780 : List (ClauseReference 130) := otherRefs_650_715 ++ otherRefs_715_780
+
+def otherModel_650_780 : Sat.Fmla := otherModel_650_715 ++ otherModel_715_780
+
+theorem otherMap_650_780 : otherRefs_650_780.map otherInterpret = otherModel_650_780 := by
+  change (otherRefs_650_715 ++ otherRefs_715_780).map otherInterpret = otherModel_650_715 ++ otherModel_715_780
+  rw [List.map_append, otherMap_650_715, otherMap_715_780]
+
+theorem otherEq_650_780 : otherModel_650_780 = ThirteenPhaseSAT.other_refutation.node_650_780 := by
+  change otherModel_650_715 ++ otherModel_715_780 =
+    ThirteenPhaseSAT.other_refutation.node_650_715 ++
+      ThirteenPhaseSAT.other_refutation.node_715_780
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_650_715 otherEq_715_780
+
+def otherRefs_520_780 : List (ClauseReference 130) := otherRefs_520_650 ++ otherRefs_650_780
+
+def otherModel_520_780 : Sat.Fmla := otherModel_520_650 ++ otherModel_650_780
+
+theorem otherMap_520_780 : otherRefs_520_780.map otherInterpret = otherModel_520_780 := by
+  change (otherRefs_520_650 ++ otherRefs_650_780).map otherInterpret = otherModel_520_650 ++ otherModel_650_780
+  rw [List.map_append, otherMap_520_650, otherMap_650_780]
+
+theorem otherEq_520_780 : otherModel_520_780 = ThirteenPhaseSAT.other_refutation.node_520_780 := by
+  change otherModel_520_650 ++ otherModel_650_780 =
+    ThirteenPhaseSAT.other_refutation.node_520_650 ++
+      ThirteenPhaseSAT.other_refutation.node_650_780
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_520_650 otherEq_650_780
+
+def otherRefs_780_845 : List (ClauseReference 130) := [
   .projected 165 127,
   .projected 166 0,
   .projected 166 1,
@@ -22644,7 +28513,16 @@ def otherReferences_768 : List (ClauseReference 130) := [
   .projected 166 60,
   .projected 166 61,
   .projected 166 62,
-  .projected 166 63,
+  .projected 166 63]
+
+def otherModel_780_845 : Sat.Fmla := otherRefs_780_845.map otherInterpret
+
+theorem otherMap_780_845 : otherRefs_780_845.map otherInterpret = otherModel_780_845 := rfl
+
+theorem otherEq_780_845 : otherModel_780_845 = ThirteenPhaseSAT.other_refutation.node_780_845 := by
+  rfl
+
+def otherRefs_845_910 : List (ClauseReference 130) := [
   .projected 166 64,
   .projected 166 65,
   .projected 166 66,
@@ -22709,7 +28587,30 @@ def otherReferences_768 : List (ClauseReference 130) := [
   .projected 166 125,
   .projected 166 126,
   .projected 166 127,
-  .projected 167 0,
+  .projected 167 0]
+
+def otherModel_845_910 : Sat.Fmla := otherRefs_845_910.map otherInterpret
+
+theorem otherMap_845_910 : otherRefs_845_910.map otherInterpret = otherModel_845_910 := rfl
+
+theorem otherEq_845_910 : otherModel_845_910 = ThirteenPhaseSAT.other_refutation.node_845_910 := by
+  rfl
+
+def otherRefs_780_910 : List (ClauseReference 130) := otherRefs_780_845 ++ otherRefs_845_910
+
+def otherModel_780_910 : Sat.Fmla := otherModel_780_845 ++ otherModel_845_910
+
+theorem otherMap_780_910 : otherRefs_780_910.map otherInterpret = otherModel_780_910 := by
+  change (otherRefs_780_845 ++ otherRefs_845_910).map otherInterpret = otherModel_780_845 ++ otherModel_845_910
+  rw [List.map_append, otherMap_780_845, otherMap_845_910]
+
+theorem otherEq_780_910 : otherModel_780_910 = ThirteenPhaseSAT.other_refutation.node_780_910 := by
+  change otherModel_780_845 ++ otherModel_845_910 =
+    ThirteenPhaseSAT.other_refutation.node_780_845 ++
+      ThirteenPhaseSAT.other_refutation.node_845_910
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_780_845 otherEq_845_910
+
+def otherRefs_910_975 : List (ClauseReference 130) := [
   .projected 167 1,
   .projected 167 2,
   .projected 167 3,
@@ -22774,7 +28675,16 @@ def otherReferences_768 : List (ClauseReference 130) := [
   .projected 167 62,
   .projected 167 63,
   .projected 167 64,
-  .projected 167 65,
+  .projected 167 65]
+
+def otherModel_910_975 : Sat.Fmla := otherRefs_910_975.map otherInterpret
+
+theorem otherMap_910_975 : otherRefs_910_975.map otherInterpret = otherModel_910_975 := rfl
+
+theorem otherEq_910_975 : otherModel_910_975 = ThirteenPhaseSAT.other_refutation.node_910_975 := by
+  rfl
+
+def otherRefs_975_1040 : List (ClauseReference 130) := [
   .projected 167 66,
   .projected 167 67,
   .projected 167 68,
@@ -22823,9 +28733,7 @@ def otherReferences_768 : List (ClauseReference 130) := [
   .projected 167 111,
   .projected 167 112,
   .projected 167 113,
-  .projected 167 114]
-
-def otherReferences_1024 : List (ClauseReference 130) := [
+  .projected 167 114,
   .projected 167 115,
   .projected 167 116,
   .projected 167 117,
@@ -22841,7 +28749,72 @@ def otherReferences_1024 : List (ClauseReference 130) := [
   .projected 167 127,
   .projected 168 0,
   .projected 168 1,
-  .projected 168 2,
+  .projected 168 2]
+
+def otherModel_975_1040 : Sat.Fmla := otherRefs_975_1040.map otherInterpret
+
+theorem otherMap_975_1040 : otherRefs_975_1040.map otherInterpret = otherModel_975_1040 := rfl
+
+theorem otherEq_975_1040 : otherModel_975_1040 = ThirteenPhaseSAT.other_refutation.node_975_1040 := by
+  rfl
+
+def otherRefs_910_1040 : List (ClauseReference 130) := otherRefs_910_975 ++ otherRefs_975_1040
+
+def otherModel_910_1040 : Sat.Fmla := otherModel_910_975 ++ otherModel_975_1040
+
+theorem otherMap_910_1040 : otherRefs_910_1040.map otherInterpret = otherModel_910_1040 := by
+  change (otherRefs_910_975 ++ otherRefs_975_1040).map otherInterpret = otherModel_910_975 ++ otherModel_975_1040
+  rw [List.map_append, otherMap_910_975, otherMap_975_1040]
+
+theorem otherEq_910_1040 : otherModel_910_1040 = ThirteenPhaseSAT.other_refutation.node_910_1040 := by
+  change otherModel_910_975 ++ otherModel_975_1040 =
+    ThirteenPhaseSAT.other_refutation.node_910_975 ++
+      ThirteenPhaseSAT.other_refutation.node_975_1040
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_910_975 otherEq_975_1040
+
+def otherRefs_780_1040 : List (ClauseReference 130) := otherRefs_780_910 ++ otherRefs_910_1040
+
+def otherModel_780_1040 : Sat.Fmla := otherModel_780_910 ++ otherModel_910_1040
+
+theorem otherMap_780_1040 : otherRefs_780_1040.map otherInterpret = otherModel_780_1040 := by
+  change (otherRefs_780_910 ++ otherRefs_910_1040).map otherInterpret = otherModel_780_910 ++ otherModel_910_1040
+  rw [List.map_append, otherMap_780_910, otherMap_910_1040]
+
+theorem otherEq_780_1040 : otherModel_780_1040 = ThirteenPhaseSAT.other_refutation.node_780_1040 := by
+  change otherModel_780_910 ++ otherModel_910_1040 =
+    ThirteenPhaseSAT.other_refutation.node_780_910 ++
+      ThirteenPhaseSAT.other_refutation.node_910_1040
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_780_910 otherEq_910_1040
+
+def otherRefs_520_1040 : List (ClauseReference 130) := otherRefs_520_780 ++ otherRefs_780_1040
+
+def otherModel_520_1040 : Sat.Fmla := otherModel_520_780 ++ otherModel_780_1040
+
+theorem otherMap_520_1040 : otherRefs_520_1040.map otherInterpret = otherModel_520_1040 := by
+  change (otherRefs_520_780 ++ otherRefs_780_1040).map otherInterpret = otherModel_520_780 ++ otherModel_780_1040
+  rw [List.map_append, otherMap_520_780, otherMap_780_1040]
+
+theorem otherEq_520_1040 : otherModel_520_1040 = ThirteenPhaseSAT.other_refutation.node_520_1040 := by
+  change otherModel_520_780 ++ otherModel_780_1040 =
+    ThirteenPhaseSAT.other_refutation.node_520_780 ++
+      ThirteenPhaseSAT.other_refutation.node_780_1040
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_520_780 otherEq_780_1040
+
+def otherRefs_0_1040 : List (ClauseReference 130) := otherRefs_0_520 ++ otherRefs_520_1040
+
+def otherModel_0_1040 : Sat.Fmla := otherModel_0_520 ++ otherModel_520_1040
+
+theorem otherMap_0_1040 : otherRefs_0_1040.map otherInterpret = otherModel_0_1040 := by
+  change (otherRefs_0_520 ++ otherRefs_520_1040).map otherInterpret = otherModel_0_520 ++ otherModel_520_1040
+  rw [List.map_append, otherMap_0_520, otherMap_520_1040]
+
+theorem otherEq_0_1040 : otherModel_0_1040 = ThirteenPhaseSAT.other_refutation.node_0_1040 := by
+  change otherModel_0_520 ++ otherModel_520_1040 =
+    ThirteenPhaseSAT.other_refutation.node_0_520 ++
+      ThirteenPhaseSAT.other_refutation.node_520_1040
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_0_520 otherEq_520_1040
+
+def otherRefs_1040_1105 : List (ClauseReference 130) := [
   .projected 168 3,
   .projected 168 4,
   .projected 168 5,
@@ -22906,7 +28879,16 @@ def otherReferences_1024 : List (ClauseReference 130) := [
   .projected 168 64,
   .projected 168 65,
   .projected 168 66,
-  .projected 168 67,
+  .projected 168 67]
+
+def otherModel_1040_1105 : Sat.Fmla := otherRefs_1040_1105.map otherInterpret
+
+theorem otherMap_1040_1105 : otherRefs_1040_1105.map otherInterpret = otherModel_1040_1105 := rfl
+
+theorem otherEq_1040_1105 : otherModel_1040_1105 = ThirteenPhaseSAT.other_refutation.node_1040_1105 := by
+  rfl
+
+def otherRefs_1105_1170 : List (ClauseReference 130) := [
   .projected 168 68,
   .projected 168 69,
   .projected 168 70,
@@ -22971,7 +28953,30 @@ def otherReferences_1024 : List (ClauseReference 130) := [
   .projected 169 1,
   .projected 169 2,
   .projected 169 3,
-  .projected 169 4,
+  .projected 169 4]
+
+def otherModel_1105_1170 : Sat.Fmla := otherRefs_1105_1170.map otherInterpret
+
+theorem otherMap_1105_1170 : otherRefs_1105_1170.map otherInterpret = otherModel_1105_1170 := rfl
+
+theorem otherEq_1105_1170 : otherModel_1105_1170 = ThirteenPhaseSAT.other_refutation.node_1105_1170 := by
+  rfl
+
+def otherRefs_1040_1170 : List (ClauseReference 130) := otherRefs_1040_1105 ++ otherRefs_1105_1170
+
+def otherModel_1040_1170 : Sat.Fmla := otherModel_1040_1105 ++ otherModel_1105_1170
+
+theorem otherMap_1040_1170 : otherRefs_1040_1170.map otherInterpret = otherModel_1040_1170 := by
+  change (otherRefs_1040_1105 ++ otherRefs_1105_1170).map otherInterpret = otherModel_1040_1105 ++ otherModel_1105_1170
+  rw [List.map_append, otherMap_1040_1105, otherMap_1105_1170]
+
+theorem otherEq_1040_1170 : otherModel_1040_1170 = ThirteenPhaseSAT.other_refutation.node_1040_1170 := by
+  change otherModel_1040_1105 ++ otherModel_1105_1170 =
+    ThirteenPhaseSAT.other_refutation.node_1040_1105 ++
+      ThirteenPhaseSAT.other_refutation.node_1105_1170
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1040_1105 otherEq_1105_1170
+
+def otherRefs_1170_1235 : List (ClauseReference 130) := [
   .projected 169 5,
   .projected 169 6,
   .projected 169 7,
@@ -23036,7 +29041,16 @@ def otherReferences_1024 : List (ClauseReference 130) := [
   .projected 169 66,
   .projected 169 67,
   .projected 169 68,
-  .projected 169 69,
+  .projected 169 69]
+
+def otherModel_1170_1235 : Sat.Fmla := otherRefs_1170_1235.map otherInterpret
+
+theorem otherMap_1170_1235 : otherRefs_1170_1235.map otherInterpret = otherModel_1170_1235 := rfl
+
+theorem otherEq_1170_1235 : otherModel_1170_1235 = ThirteenPhaseSAT.other_refutation.node_1170_1235 := by
+  rfl
+
+def otherRefs_1235_1300 : List (ClauseReference 130) := [
   .projected 169 70,
   .projected 169 71,
   .projected 169 72,
@@ -23081,9 +29095,7 @@ def otherReferences_1024 : List (ClauseReference 130) := [
   .projected 169 111,
   .projected 169 112,
   .projected 169 113,
-  .projected 169 114]
-
-def otherReferences_1280 : List (ClauseReference 130) := [
+  .projected 169 114,
   .projected 169 115,
   .projected 169 116,
   .projected 169 117,
@@ -23103,7 +29115,44 @@ def otherReferences_1280 : List (ClauseReference 130) := [
   .projected 170 3,
   .projected 170 4,
   .projected 170 5,
-  .projected 170 6,
+  .projected 170 6]
+
+def otherModel_1235_1300 : Sat.Fmla := otherRefs_1235_1300.map otherInterpret
+
+theorem otherMap_1235_1300 : otherRefs_1235_1300.map otherInterpret = otherModel_1235_1300 := rfl
+
+theorem otherEq_1235_1300 : otherModel_1235_1300 = ThirteenPhaseSAT.other_refutation.node_1235_1300 := by
+  rfl
+
+def otherRefs_1170_1300 : List (ClauseReference 130) := otherRefs_1170_1235 ++ otherRefs_1235_1300
+
+def otherModel_1170_1300 : Sat.Fmla := otherModel_1170_1235 ++ otherModel_1235_1300
+
+theorem otherMap_1170_1300 : otherRefs_1170_1300.map otherInterpret = otherModel_1170_1300 := by
+  change (otherRefs_1170_1235 ++ otherRefs_1235_1300).map otherInterpret = otherModel_1170_1235 ++ otherModel_1235_1300
+  rw [List.map_append, otherMap_1170_1235, otherMap_1235_1300]
+
+theorem otherEq_1170_1300 : otherModel_1170_1300 = ThirteenPhaseSAT.other_refutation.node_1170_1300 := by
+  change otherModel_1170_1235 ++ otherModel_1235_1300 =
+    ThirteenPhaseSAT.other_refutation.node_1170_1235 ++
+      ThirteenPhaseSAT.other_refutation.node_1235_1300
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1170_1235 otherEq_1235_1300
+
+def otherRefs_1040_1300 : List (ClauseReference 130) := otherRefs_1040_1170 ++ otherRefs_1170_1300
+
+def otherModel_1040_1300 : Sat.Fmla := otherModel_1040_1170 ++ otherModel_1170_1300
+
+theorem otherMap_1040_1300 : otherRefs_1040_1300.map otherInterpret = otherModel_1040_1300 := by
+  change (otherRefs_1040_1170 ++ otherRefs_1170_1300).map otherInterpret = otherModel_1040_1170 ++ otherModel_1170_1300
+  rw [List.map_append, otherMap_1040_1170, otherMap_1170_1300]
+
+theorem otherEq_1040_1300 : otherModel_1040_1300 = ThirteenPhaseSAT.other_refutation.node_1040_1300 := by
+  change otherModel_1040_1170 ++ otherModel_1170_1300 =
+    ThirteenPhaseSAT.other_refutation.node_1040_1170 ++
+      ThirteenPhaseSAT.other_refutation.node_1170_1300
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1040_1170 otherEq_1170_1300
+
+def otherRefs_1300_1365 : List (ClauseReference 130) := [
   .projected 170 7,
   .projected 170 8,
   .projected 170 9,
@@ -23168,7 +29217,16 @@ def otherReferences_1280 : List (ClauseReference 130) := [
   .projected 170 68,
   .projected 170 69,
   .projected 170 70,
-  .projected 170 71,
+  .projected 170 71]
+
+def otherModel_1300_1365 : Sat.Fmla := otherRefs_1300_1365.map otherInterpret
+
+theorem otherMap_1300_1365 : otherRefs_1300_1365.map otherInterpret = otherModel_1300_1365 := rfl
+
+theorem otherEq_1300_1365 : otherModel_1300_1365 = ThirteenPhaseSAT.other_refutation.node_1300_1365 := by
+  rfl
+
+def otherRefs_1365_1430 : List (ClauseReference 130) := [
   .projected 170 72,
   .projected 170 73,
   .projected 170 74,
@@ -23233,7 +29291,30 @@ def otherReferences_1280 : List (ClauseReference 130) := [
   .projected 171 5,
   .projected 171 6,
   .projected 171 7,
-  .projected 171 8,
+  .projected 171 8]
+
+def otherModel_1365_1430 : Sat.Fmla := otherRefs_1365_1430.map otherInterpret
+
+theorem otherMap_1365_1430 : otherRefs_1365_1430.map otherInterpret = otherModel_1365_1430 := rfl
+
+theorem otherEq_1365_1430 : otherModel_1365_1430 = ThirteenPhaseSAT.other_refutation.node_1365_1430 := by
+  rfl
+
+def otherRefs_1300_1430 : List (ClauseReference 130) := otherRefs_1300_1365 ++ otherRefs_1365_1430
+
+def otherModel_1300_1430 : Sat.Fmla := otherModel_1300_1365 ++ otherModel_1365_1430
+
+theorem otherMap_1300_1430 : otherRefs_1300_1430.map otherInterpret = otherModel_1300_1430 := by
+  change (otherRefs_1300_1365 ++ otherRefs_1365_1430).map otherInterpret = otherModel_1300_1365 ++ otherModel_1365_1430
+  rw [List.map_append, otherMap_1300_1365, otherMap_1365_1430]
+
+theorem otherEq_1300_1430 : otherModel_1300_1430 = ThirteenPhaseSAT.other_refutation.node_1300_1430 := by
+  change otherModel_1300_1365 ++ otherModel_1365_1430 =
+    ThirteenPhaseSAT.other_refutation.node_1300_1365 ++
+      ThirteenPhaseSAT.other_refutation.node_1365_1430
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1300_1365 otherEq_1365_1430
+
+def otherRefs_1430_1495 : List (ClauseReference 130) := [
   .projected 171 9,
   .projected 171 10,
   .projected 171 11,
@@ -23298,7 +29379,16 @@ def otherReferences_1280 : List (ClauseReference 130) := [
   .projected 171 70,
   .projected 171 71,
   .projected 171 72,
-  .projected 171 73,
+  .projected 171 73]
+
+def otherModel_1430_1495 : Sat.Fmla := otherRefs_1430_1495.map otherInterpret
+
+theorem otherMap_1430_1495 : otherRefs_1430_1495.map otherInterpret = otherModel_1430_1495 := rfl
+
+theorem otherEq_1430_1495 : otherModel_1430_1495 = ThirteenPhaseSAT.other_refutation.node_1430_1495 := by
+  rfl
+
+def otherRefs_1495_1560 : List (ClauseReference 130) := [
   .projected 171 74,
   .projected 171 75,
   .projected 171 76,
@@ -23339,9 +29429,7 @@ def otherReferences_1280 : List (ClauseReference 130) := [
   .projected 171 111,
   .projected 171 112,
   .projected 171 113,
-  .projected 171 114]
-
-def otherReferences_1536 : List (ClauseReference 130) := [
+  .projected 171 114,
   .projected 171 115,
   .projected 171 116,
   .projected 171 117,
@@ -23365,7 +29453,58 @@ def otherReferences_1536 : List (ClauseReference 130) := [
   .projected 172 7,
   .projected 172 8,
   .projected 172 9,
-  .projected 172 10,
+  .projected 172 10]
+
+def otherModel_1495_1560 : Sat.Fmla := otherRefs_1495_1560.map otherInterpret
+
+theorem otherMap_1495_1560 : otherRefs_1495_1560.map otherInterpret = otherModel_1495_1560 := rfl
+
+theorem otherEq_1495_1560 : otherModel_1495_1560 = ThirteenPhaseSAT.other_refutation.node_1495_1560 := by
+  rfl
+
+def otherRefs_1430_1560 : List (ClauseReference 130) := otherRefs_1430_1495 ++ otherRefs_1495_1560
+
+def otherModel_1430_1560 : Sat.Fmla := otherModel_1430_1495 ++ otherModel_1495_1560
+
+theorem otherMap_1430_1560 : otherRefs_1430_1560.map otherInterpret = otherModel_1430_1560 := by
+  change (otherRefs_1430_1495 ++ otherRefs_1495_1560).map otherInterpret = otherModel_1430_1495 ++ otherModel_1495_1560
+  rw [List.map_append, otherMap_1430_1495, otherMap_1495_1560]
+
+theorem otherEq_1430_1560 : otherModel_1430_1560 = ThirteenPhaseSAT.other_refutation.node_1430_1560 := by
+  change otherModel_1430_1495 ++ otherModel_1495_1560 =
+    ThirteenPhaseSAT.other_refutation.node_1430_1495 ++
+      ThirteenPhaseSAT.other_refutation.node_1495_1560
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1430_1495 otherEq_1495_1560
+
+def otherRefs_1300_1560 : List (ClauseReference 130) := otherRefs_1300_1430 ++ otherRefs_1430_1560
+
+def otherModel_1300_1560 : Sat.Fmla := otherModel_1300_1430 ++ otherModel_1430_1560
+
+theorem otherMap_1300_1560 : otherRefs_1300_1560.map otherInterpret = otherModel_1300_1560 := by
+  change (otherRefs_1300_1430 ++ otherRefs_1430_1560).map otherInterpret = otherModel_1300_1430 ++ otherModel_1430_1560
+  rw [List.map_append, otherMap_1300_1430, otherMap_1430_1560]
+
+theorem otherEq_1300_1560 : otherModel_1300_1560 = ThirteenPhaseSAT.other_refutation.node_1300_1560 := by
+  change otherModel_1300_1430 ++ otherModel_1430_1560 =
+    ThirteenPhaseSAT.other_refutation.node_1300_1430 ++
+      ThirteenPhaseSAT.other_refutation.node_1430_1560
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1300_1430 otherEq_1430_1560
+
+def otherRefs_1040_1560 : List (ClauseReference 130) := otherRefs_1040_1300 ++ otherRefs_1300_1560
+
+def otherModel_1040_1560 : Sat.Fmla := otherModel_1040_1300 ++ otherModel_1300_1560
+
+theorem otherMap_1040_1560 : otherRefs_1040_1560.map otherInterpret = otherModel_1040_1560 := by
+  change (otherRefs_1040_1300 ++ otherRefs_1300_1560).map otherInterpret = otherModel_1040_1300 ++ otherModel_1300_1560
+  rw [List.map_append, otherMap_1040_1300, otherMap_1300_1560]
+
+theorem otherEq_1040_1560 : otherModel_1040_1560 = ThirteenPhaseSAT.other_refutation.node_1040_1560 := by
+  change otherModel_1040_1300 ++ otherModel_1300_1560 =
+    ThirteenPhaseSAT.other_refutation.node_1040_1300 ++
+      ThirteenPhaseSAT.other_refutation.node_1300_1560
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1040_1300 otherEq_1300_1560
+
+def otherRefs_1560_1625 : List (ClauseReference 130) := [
   .projected 172 11,
   .projected 172 12,
   .projected 172 13,
@@ -23430,7 +29569,16 @@ def otherReferences_1536 : List (ClauseReference 130) := [
   .projected 172 72,
   .projected 172 73,
   .projected 172 74,
-  .projected 172 75,
+  .projected 172 75]
+
+def otherModel_1560_1625 : Sat.Fmla := otherRefs_1560_1625.map otherInterpret
+
+theorem otherMap_1560_1625 : otherRefs_1560_1625.map otherInterpret = otherModel_1560_1625 := rfl
+
+theorem otherEq_1560_1625 : otherModel_1560_1625 = ThirteenPhaseSAT.other_refutation.node_1560_1625 := by
+  rfl
+
+def otherRefs_1625_1690 : List (ClauseReference 130) := [
   .projected 172 76,
   .projected 172 77,
   .projected 172 78,
@@ -23495,7 +29643,30 @@ def otherReferences_1536 : List (ClauseReference 130) := [
   .projected 173 9,
   .projected 173 10,
   .projected 173 11,
-  .projected 173 12,
+  .projected 173 12]
+
+def otherModel_1625_1690 : Sat.Fmla := otherRefs_1625_1690.map otherInterpret
+
+theorem otherMap_1625_1690 : otherRefs_1625_1690.map otherInterpret = otherModel_1625_1690 := rfl
+
+theorem otherEq_1625_1690 : otherModel_1625_1690 = ThirteenPhaseSAT.other_refutation.node_1625_1690 := by
+  rfl
+
+def otherRefs_1560_1690 : List (ClauseReference 130) := otherRefs_1560_1625 ++ otherRefs_1625_1690
+
+def otherModel_1560_1690 : Sat.Fmla := otherModel_1560_1625 ++ otherModel_1625_1690
+
+theorem otherMap_1560_1690 : otherRefs_1560_1690.map otherInterpret = otherModel_1560_1690 := by
+  change (otherRefs_1560_1625 ++ otherRefs_1625_1690).map otherInterpret = otherModel_1560_1625 ++ otherModel_1625_1690
+  rw [List.map_append, otherMap_1560_1625, otherMap_1625_1690]
+
+theorem otherEq_1560_1690 : otherModel_1560_1690 = ThirteenPhaseSAT.other_refutation.node_1560_1690 := by
+  change otherModel_1560_1625 ++ otherModel_1625_1690 =
+    ThirteenPhaseSAT.other_refutation.node_1560_1625 ++
+      ThirteenPhaseSAT.other_refutation.node_1625_1690
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1560_1625 otherEq_1625_1690
+
+def otherRefs_1690_1755 : List (ClauseReference 130) := [
   .projected 173 13,
   .projected 173 14,
   .projected 173 15,
@@ -23560,7 +29731,16 @@ def otherReferences_1536 : List (ClauseReference 130) := [
   .projected 173 74,
   .projected 173 75,
   .projected 173 76,
-  .projected 173 77,
+  .projected 173 77]
+
+def otherModel_1690_1755 : Sat.Fmla := otherRefs_1690_1755.map otherInterpret
+
+theorem otherMap_1690_1755 : otherRefs_1690_1755.map otherInterpret = otherModel_1690_1755 := rfl
+
+theorem otherEq_1690_1755 : otherModel_1690_1755 = ThirteenPhaseSAT.other_refutation.node_1690_1755 := by
+  rfl
+
+def otherRefs_1755_1820 : List (ClauseReference 130) := [
   .projected 173 78,
   .projected 173 79,
   .projected 173 80,
@@ -23597,9 +29777,7 @@ def otherReferences_1536 : List (ClauseReference 130) := [
   .projected 173 111,
   .projected 173 112,
   .projected 173 113,
-  .projected 173 114]
-
-def otherReferences_1792 : List (ClauseReference 130) := [
+  .projected 173 114,
   .projected 173 115,
   .projected 173 116,
   .projected 173 117,
@@ -23627,7 +29805,44 @@ def otherReferences_1792 : List (ClauseReference 130) := [
   .projected 174 11,
   .projected 174 12,
   .projected 174 13,
-  .projected 174 14,
+  .projected 174 14]
+
+def otherModel_1755_1820 : Sat.Fmla := otherRefs_1755_1820.map otherInterpret
+
+theorem otherMap_1755_1820 : otherRefs_1755_1820.map otherInterpret = otherModel_1755_1820 := rfl
+
+theorem otherEq_1755_1820 : otherModel_1755_1820 = ThirteenPhaseSAT.other_refutation.node_1755_1820 := by
+  rfl
+
+def otherRefs_1690_1820 : List (ClauseReference 130) := otherRefs_1690_1755 ++ otherRefs_1755_1820
+
+def otherModel_1690_1820 : Sat.Fmla := otherModel_1690_1755 ++ otherModel_1755_1820
+
+theorem otherMap_1690_1820 : otherRefs_1690_1820.map otherInterpret = otherModel_1690_1820 := by
+  change (otherRefs_1690_1755 ++ otherRefs_1755_1820).map otherInterpret = otherModel_1690_1755 ++ otherModel_1755_1820
+  rw [List.map_append, otherMap_1690_1755, otherMap_1755_1820]
+
+theorem otherEq_1690_1820 : otherModel_1690_1820 = ThirteenPhaseSAT.other_refutation.node_1690_1820 := by
+  change otherModel_1690_1755 ++ otherModel_1755_1820 =
+    ThirteenPhaseSAT.other_refutation.node_1690_1755 ++
+      ThirteenPhaseSAT.other_refutation.node_1755_1820
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1690_1755 otherEq_1755_1820
+
+def otherRefs_1560_1820 : List (ClauseReference 130) := otherRefs_1560_1690 ++ otherRefs_1690_1820
+
+def otherModel_1560_1820 : Sat.Fmla := otherModel_1560_1690 ++ otherModel_1690_1820
+
+theorem otherMap_1560_1820 : otherRefs_1560_1820.map otherInterpret = otherModel_1560_1820 := by
+  change (otherRefs_1560_1690 ++ otherRefs_1690_1820).map otherInterpret = otherModel_1560_1690 ++ otherModel_1690_1820
+  rw [List.map_append, otherMap_1560_1690, otherMap_1690_1820]
+
+theorem otherEq_1560_1820 : otherModel_1560_1820 = ThirteenPhaseSAT.other_refutation.node_1560_1820 := by
+  change otherModel_1560_1690 ++ otherModel_1690_1820 =
+    ThirteenPhaseSAT.other_refutation.node_1560_1690 ++
+      ThirteenPhaseSAT.other_refutation.node_1690_1820
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1560_1690 otherEq_1690_1820
+
+def otherRefs_1820_1885 : List (ClauseReference 130) := [
   .projected 174 15,
   .projected 174 16,
   .projected 174 17,
@@ -23692,7 +29907,16 @@ def otherReferences_1792 : List (ClauseReference 130) := [
   .projected 174 76,
   .projected 174 77,
   .projected 174 78,
-  .projected 174 79,
+  .projected 174 79]
+
+def otherModel_1820_1885 : Sat.Fmla := otherRefs_1820_1885.map otherInterpret
+
+theorem otherMap_1820_1885 : otherRefs_1820_1885.map otherInterpret = otherModel_1820_1885 := rfl
+
+theorem otherEq_1820_1885 : otherModel_1820_1885 = ThirteenPhaseSAT.other_refutation.node_1820_1885 := by
+  rfl
+
+def otherRefs_1885_1950 : List (ClauseReference 130) := [
   .projected 174 80,
   .projected 174 81,
   .projected 174 82,
@@ -23757,7 +29981,30 @@ def otherReferences_1792 : List (ClauseReference 130) := [
   .projected 175 13,
   .projected 175 14,
   .projected 175 15,
-  .projected 175 16,
+  .projected 175 16]
+
+def otherModel_1885_1950 : Sat.Fmla := otherRefs_1885_1950.map otherInterpret
+
+theorem otherMap_1885_1950 : otherRefs_1885_1950.map otherInterpret = otherModel_1885_1950 := rfl
+
+theorem otherEq_1885_1950 : otherModel_1885_1950 = ThirteenPhaseSAT.other_refutation.node_1885_1950 := by
+  rfl
+
+def otherRefs_1820_1950 : List (ClauseReference 130) := otherRefs_1820_1885 ++ otherRefs_1885_1950
+
+def otherModel_1820_1950 : Sat.Fmla := otherModel_1820_1885 ++ otherModel_1885_1950
+
+theorem otherMap_1820_1950 : otherRefs_1820_1950.map otherInterpret = otherModel_1820_1950 := by
+  change (otherRefs_1820_1885 ++ otherRefs_1885_1950).map otherInterpret = otherModel_1820_1885 ++ otherModel_1885_1950
+  rw [List.map_append, otherMap_1820_1885, otherMap_1885_1950]
+
+theorem otherEq_1820_1950 : otherModel_1820_1950 = ThirteenPhaseSAT.other_refutation.node_1820_1950 := by
+  change otherModel_1820_1885 ++ otherModel_1885_1950 =
+    ThirteenPhaseSAT.other_refutation.node_1820_1885 ++
+      ThirteenPhaseSAT.other_refutation.node_1885_1950
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1820_1885 otherEq_1885_1950
+
+def otherRefs_1950_2015 : List (ClauseReference 130) := [
   .projected 175 17,
   .projected 175 18,
   .projected 175 19,
@@ -23822,7 +30069,16 @@ def otherReferences_1792 : List (ClauseReference 130) := [
   .projected 175 78,
   .projected 175 79,
   .projected 175 80,
-  .projected 175 81,
+  .projected 175 81]
+
+def otherModel_1950_2015 : Sat.Fmla := otherRefs_1950_2015.map otherInterpret
+
+theorem otherMap_1950_2015 : otherRefs_1950_2015.map otherInterpret = otherModel_1950_2015 := rfl
+
+theorem otherEq_1950_2015 : otherModel_1950_2015 = ThirteenPhaseSAT.other_refutation.node_1950_2015 := by
+  rfl
+
+def otherRefs_2015_2081 : List (ClauseReference 130) := [
   .projected 175 82,
   .projected 175 83,
   .projected 175 84,
@@ -23855,9 +30111,7 @@ def otherReferences_1792 : List (ClauseReference 130) := [
   .projected 175 111,
   .projected 175 112,
   .projected 175 113,
-  .projected 175 114]
-
-def otherReferences_2048 : List (ClauseReference 130) := [
+  .projected 175 114,
   .projected 175 115,
   .projected 175 116,
   .projected 175 117,
@@ -23890,7 +30144,86 @@ def otherReferences_2048 : List (ClauseReference 130) := [
   .projected 176 16,
   .projected 176 17,
   .projected 176 18,
-  .projected 176 19,
+  .projected 176 19]
+
+def otherModel_2015_2081 : Sat.Fmla := otherRefs_2015_2081.map otherInterpret
+
+theorem otherMap_2015_2081 : otherRefs_2015_2081.map otherInterpret = otherModel_2015_2081 := rfl
+
+theorem otherEq_2015_2081 : otherModel_2015_2081 = ThirteenPhaseSAT.other_refutation.node_2015_2081 := by
+  rfl
+
+def otherRefs_1950_2081 : List (ClauseReference 130) := otherRefs_1950_2015 ++ otherRefs_2015_2081
+
+def otherModel_1950_2081 : Sat.Fmla := otherModel_1950_2015 ++ otherModel_2015_2081
+
+theorem otherMap_1950_2081 : otherRefs_1950_2081.map otherInterpret = otherModel_1950_2081 := by
+  change (otherRefs_1950_2015 ++ otherRefs_2015_2081).map otherInterpret = otherModel_1950_2015 ++ otherModel_2015_2081
+  rw [List.map_append, otherMap_1950_2015, otherMap_2015_2081]
+
+theorem otherEq_1950_2081 : otherModel_1950_2081 = ThirteenPhaseSAT.other_refutation.node_1950_2081 := by
+  change otherModel_1950_2015 ++ otherModel_2015_2081 =
+    ThirteenPhaseSAT.other_refutation.node_1950_2015 ++
+      ThirteenPhaseSAT.other_refutation.node_2015_2081
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1950_2015 otherEq_2015_2081
+
+def otherRefs_1820_2081 : List (ClauseReference 130) := otherRefs_1820_1950 ++ otherRefs_1950_2081
+
+def otherModel_1820_2081 : Sat.Fmla := otherModel_1820_1950 ++ otherModel_1950_2081
+
+theorem otherMap_1820_2081 : otherRefs_1820_2081.map otherInterpret = otherModel_1820_2081 := by
+  change (otherRefs_1820_1950 ++ otherRefs_1950_2081).map otherInterpret = otherModel_1820_1950 ++ otherModel_1950_2081
+  rw [List.map_append, otherMap_1820_1950, otherMap_1950_2081]
+
+theorem otherEq_1820_2081 : otherModel_1820_2081 = ThirteenPhaseSAT.other_refutation.node_1820_2081 := by
+  change otherModel_1820_1950 ++ otherModel_1950_2081 =
+    ThirteenPhaseSAT.other_refutation.node_1820_1950 ++
+      ThirteenPhaseSAT.other_refutation.node_1950_2081
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1820_1950 otherEq_1950_2081
+
+def otherRefs_1560_2081 : List (ClauseReference 130) := otherRefs_1560_1820 ++ otherRefs_1820_2081
+
+def otherModel_1560_2081 : Sat.Fmla := otherModel_1560_1820 ++ otherModel_1820_2081
+
+theorem otherMap_1560_2081 : otherRefs_1560_2081.map otherInterpret = otherModel_1560_2081 := by
+  change (otherRefs_1560_1820 ++ otherRefs_1820_2081).map otherInterpret = otherModel_1560_1820 ++ otherModel_1820_2081
+  rw [List.map_append, otherMap_1560_1820, otherMap_1820_2081]
+
+theorem otherEq_1560_2081 : otherModel_1560_2081 = ThirteenPhaseSAT.other_refutation.node_1560_2081 := by
+  change otherModel_1560_1820 ++ otherModel_1820_2081 =
+    ThirteenPhaseSAT.other_refutation.node_1560_1820 ++
+      ThirteenPhaseSAT.other_refutation.node_1820_2081
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1560_1820 otherEq_1820_2081
+
+def otherRefs_1040_2081 : List (ClauseReference 130) := otherRefs_1040_1560 ++ otherRefs_1560_2081
+
+def otherModel_1040_2081 : Sat.Fmla := otherModel_1040_1560 ++ otherModel_1560_2081
+
+theorem otherMap_1040_2081 : otherRefs_1040_2081.map otherInterpret = otherModel_1040_2081 := by
+  change (otherRefs_1040_1560 ++ otherRefs_1560_2081).map otherInterpret = otherModel_1040_1560 ++ otherModel_1560_2081
+  rw [List.map_append, otherMap_1040_1560, otherMap_1560_2081]
+
+theorem otherEq_1040_2081 : otherModel_1040_2081 = ThirteenPhaseSAT.other_refutation.node_1040_2081 := by
+  change otherModel_1040_1560 ++ otherModel_1560_2081 =
+    ThirteenPhaseSAT.other_refutation.node_1040_1560 ++
+      ThirteenPhaseSAT.other_refutation.node_1560_2081
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_1040_1560 otherEq_1560_2081
+
+def otherRefs_0_2081 : List (ClauseReference 130) := otherRefs_0_1040 ++ otherRefs_1040_2081
+
+def otherModel_0_2081 : Sat.Fmla := otherModel_0_1040 ++ otherModel_1040_2081
+
+theorem otherMap_0_2081 : otherRefs_0_2081.map otherInterpret = otherModel_0_2081 := by
+  change (otherRefs_0_1040 ++ otherRefs_1040_2081).map otherInterpret = otherModel_0_1040 ++ otherModel_1040_2081
+  rw [List.map_append, otherMap_0_1040, otherMap_1040_2081]
+
+theorem otherEq_0_2081 : otherModel_0_2081 = ThirteenPhaseSAT.other_refutation.node_0_2081 := by
+  change otherModel_0_1040 ++ otherModel_1040_2081 =
+    ThirteenPhaseSAT.other_refutation.node_0_1040 ++
+      ThirteenPhaseSAT.other_refutation.node_1040_2081
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_0_1040 otherEq_1040_2081
+
+def otherRefs_2081_2146 : List (ClauseReference 130) := [
   .projected 176 20,
   .projected 176 21,
   .projected 176 22,
@@ -23955,7 +30288,16 @@ def otherReferences_2048 : List (ClauseReference 130) := [
   .projected 176 81,
   .projected 176 82,
   .projected 176 83,
-  .projected 176 84,
+  .projected 176 84]
+
+def otherModel_2081_2146 : Sat.Fmla := otherRefs_2081_2146.map otherInterpret
+
+theorem otherMap_2081_2146 : otherRefs_2081_2146.map otherInterpret = otherModel_2081_2146 := rfl
+
+theorem otherEq_2081_2146 : otherModel_2081_2146 = ThirteenPhaseSAT.other_refutation.node_2081_2146 := by
+  rfl
+
+def otherRefs_2146_2211 : List (ClauseReference 130) := [
   .projected 176 85,
   .projected 176 86,
   .projected 176 87,
@@ -24020,7 +30362,30 @@ def otherReferences_2048 : List (ClauseReference 130) := [
   .projected 177 18,
   .projected 177 19,
   .projected 177 20,
-  .projected 177 21,
+  .projected 177 21]
+
+def otherModel_2146_2211 : Sat.Fmla := otherRefs_2146_2211.map otherInterpret
+
+theorem otherMap_2146_2211 : otherRefs_2146_2211.map otherInterpret = otherModel_2146_2211 := rfl
+
+theorem otherEq_2146_2211 : otherModel_2146_2211 = ThirteenPhaseSAT.other_refutation.node_2146_2211 := by
+  rfl
+
+def otherRefs_2081_2211 : List (ClauseReference 130) := otherRefs_2081_2146 ++ otherRefs_2146_2211
+
+def otherModel_2081_2211 : Sat.Fmla := otherModel_2081_2146 ++ otherModel_2146_2211
+
+theorem otherMap_2081_2211 : otherRefs_2081_2211.map otherInterpret = otherModel_2081_2211 := by
+  change (otherRefs_2081_2146 ++ otherRefs_2146_2211).map otherInterpret = otherModel_2081_2146 ++ otherModel_2146_2211
+  rw [List.map_append, otherMap_2081_2146, otherMap_2146_2211]
+
+theorem otherEq_2081_2211 : otherModel_2081_2211 = ThirteenPhaseSAT.other_refutation.node_2081_2211 := by
+  change otherModel_2081_2146 ++ otherModel_2146_2211 =
+    ThirteenPhaseSAT.other_refutation.node_2081_2146 ++
+      ThirteenPhaseSAT.other_refutation.node_2146_2211
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2081_2146 otherEq_2146_2211
+
+def otherRefs_2211_2276 : List (ClauseReference 130) := [
   .projected 177 22,
   .projected 177 23,
   .projected 177 24,
@@ -24085,7 +30450,16 @@ def otherReferences_2048 : List (ClauseReference 130) := [
   .projected 177 83,
   .projected 177 84,
   .projected 177 85,
-  .projected 177 86,
+  .projected 177 86]
+
+def otherModel_2211_2276 : Sat.Fmla := otherRefs_2211_2276.map otherInterpret
+
+theorem otherMap_2211_2276 : otherRefs_2211_2276.map otherInterpret = otherModel_2211_2276 := rfl
+
+theorem otherEq_2211_2276 : otherModel_2211_2276 = ThirteenPhaseSAT.other_refutation.node_2211_2276 := by
+  rfl
+
+def otherRefs_2276_2341 : List (ClauseReference 130) := [
   .projected 177 87,
   .projected 177 88,
   .projected 177 89,
@@ -24113,9 +30487,7 @@ def otherReferences_2048 : List (ClauseReference 130) := [
   .projected 177 111,
   .projected 177 112,
   .projected 177 113,
-  .projected 177 114]
-
-def otherReferences_2304 : List (ClauseReference 130) := [
+  .projected 177 114,
   .projected 177 115,
   .projected 177 116,
   .projected 177 117,
@@ -24152,7 +30524,44 @@ def otherReferences_2304 : List (ClauseReference 130) := [
   .projected 178 20,
   .projected 178 21,
   .projected 178 22,
-  .projected 178 23,
+  .projected 178 23]
+
+def otherModel_2276_2341 : Sat.Fmla := otherRefs_2276_2341.map otherInterpret
+
+theorem otherMap_2276_2341 : otherRefs_2276_2341.map otherInterpret = otherModel_2276_2341 := rfl
+
+theorem otherEq_2276_2341 : otherModel_2276_2341 = ThirteenPhaseSAT.other_refutation.node_2276_2341 := by
+  rfl
+
+def otherRefs_2211_2341 : List (ClauseReference 130) := otherRefs_2211_2276 ++ otherRefs_2276_2341
+
+def otherModel_2211_2341 : Sat.Fmla := otherModel_2211_2276 ++ otherModel_2276_2341
+
+theorem otherMap_2211_2341 : otherRefs_2211_2341.map otherInterpret = otherModel_2211_2341 := by
+  change (otherRefs_2211_2276 ++ otherRefs_2276_2341).map otherInterpret = otherModel_2211_2276 ++ otherModel_2276_2341
+  rw [List.map_append, otherMap_2211_2276, otherMap_2276_2341]
+
+theorem otherEq_2211_2341 : otherModel_2211_2341 = ThirteenPhaseSAT.other_refutation.node_2211_2341 := by
+  change otherModel_2211_2276 ++ otherModel_2276_2341 =
+    ThirteenPhaseSAT.other_refutation.node_2211_2276 ++
+      ThirteenPhaseSAT.other_refutation.node_2276_2341
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2211_2276 otherEq_2276_2341
+
+def otherRefs_2081_2341 : List (ClauseReference 130) := otherRefs_2081_2211 ++ otherRefs_2211_2341
+
+def otherModel_2081_2341 : Sat.Fmla := otherModel_2081_2211 ++ otherModel_2211_2341
+
+theorem otherMap_2081_2341 : otherRefs_2081_2341.map otherInterpret = otherModel_2081_2341 := by
+  change (otherRefs_2081_2211 ++ otherRefs_2211_2341).map otherInterpret = otherModel_2081_2211 ++ otherModel_2211_2341
+  rw [List.map_append, otherMap_2081_2211, otherMap_2211_2341]
+
+theorem otherEq_2081_2341 : otherModel_2081_2341 = ThirteenPhaseSAT.other_refutation.node_2081_2341 := by
+  change otherModel_2081_2211 ++ otherModel_2211_2341 =
+    ThirteenPhaseSAT.other_refutation.node_2081_2211 ++
+      ThirteenPhaseSAT.other_refutation.node_2211_2341
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2081_2211 otherEq_2211_2341
+
+def otherRefs_2341_2406 : List (ClauseReference 130) := [
   .projected 178 24,
   .projected 178 25,
   .projected 178 26,
@@ -24217,7 +30626,16 @@ def otherReferences_2304 : List (ClauseReference 130) := [
   .projected 178 85,
   .projected 178 86,
   .projected 178 87,
-  .projected 178 88,
+  .projected 178 88]
+
+def otherModel_2341_2406 : Sat.Fmla := otherRefs_2341_2406.map otherInterpret
+
+theorem otherMap_2341_2406 : otherRefs_2341_2406.map otherInterpret = otherModel_2341_2406 := rfl
+
+theorem otherEq_2341_2406 : otherModel_2341_2406 = ThirteenPhaseSAT.other_refutation.node_2341_2406 := by
+  rfl
+
+def otherRefs_2406_2471 : List (ClauseReference 130) := [
   .projected 178 89,
   .projected 178 90,
   .projected 178 91,
@@ -24282,7 +30700,30 @@ def otherReferences_2304 : List (ClauseReference 130) := [
   .projected 179 22,
   .projected 179 23,
   .projected 179 24,
-  .projected 179 25,
+  .projected 179 25]
+
+def otherModel_2406_2471 : Sat.Fmla := otherRefs_2406_2471.map otherInterpret
+
+theorem otherMap_2406_2471 : otherRefs_2406_2471.map otherInterpret = otherModel_2406_2471 := rfl
+
+theorem otherEq_2406_2471 : otherModel_2406_2471 = ThirteenPhaseSAT.other_refutation.node_2406_2471 := by
+  rfl
+
+def otherRefs_2341_2471 : List (ClauseReference 130) := otherRefs_2341_2406 ++ otherRefs_2406_2471
+
+def otherModel_2341_2471 : Sat.Fmla := otherModel_2341_2406 ++ otherModel_2406_2471
+
+theorem otherMap_2341_2471 : otherRefs_2341_2471.map otherInterpret = otherModel_2341_2471 := by
+  change (otherRefs_2341_2406 ++ otherRefs_2406_2471).map otherInterpret = otherModel_2341_2406 ++ otherModel_2406_2471
+  rw [List.map_append, otherMap_2341_2406, otherMap_2406_2471]
+
+theorem otherEq_2341_2471 : otherModel_2341_2471 = ThirteenPhaseSAT.other_refutation.node_2341_2471 := by
+  change otherModel_2341_2406 ++ otherModel_2406_2471 =
+    ThirteenPhaseSAT.other_refutation.node_2341_2406 ++
+      ThirteenPhaseSAT.other_refutation.node_2406_2471
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2341_2406 otherEq_2406_2471
+
+def otherRefs_2471_2536 : List (ClauseReference 130) := [
   .projected 179 26,
   .projected 179 27,
   .projected 179 28,
@@ -24347,7 +30788,16 @@ def otherReferences_2304 : List (ClauseReference 130) := [
   .projected 179 87,
   .projected 179 88,
   .projected 179 89,
-  .projected 179 90,
+  .projected 179 90]
+
+def otherModel_2471_2536 : Sat.Fmla := otherRefs_2471_2536.map otherInterpret
+
+theorem otherMap_2471_2536 : otherRefs_2471_2536.map otherInterpret = otherModel_2471_2536 := rfl
+
+theorem otherEq_2471_2536 : otherModel_2471_2536 = ThirteenPhaseSAT.other_refutation.node_2471_2536 := by
+  rfl
+
+def otherRefs_2536_2601 : List (ClauseReference 130) := [
   .projected 179 91,
   .projected 179 92,
   .projected 179 93,
@@ -24371,9 +30821,7 @@ def otherReferences_2304 : List (ClauseReference 130) := [
   .projected 179 111,
   .projected 179 112,
   .projected 179 113,
-  .projected 179 114]
-
-def otherReferences_2560 : List (ClauseReference 130) := [
+  .projected 179 114,
   .projected 179 115,
   .projected 179 116,
   .projected 179 117,
@@ -24414,7 +30862,58 @@ def otherReferences_2560 : List (ClauseReference 130) := [
   .projected 180 24,
   .projected 180 25,
   .projected 180 26,
-  .projected 180 27,
+  .projected 180 27]
+
+def otherModel_2536_2601 : Sat.Fmla := otherRefs_2536_2601.map otherInterpret
+
+theorem otherMap_2536_2601 : otherRefs_2536_2601.map otherInterpret = otherModel_2536_2601 := rfl
+
+theorem otherEq_2536_2601 : otherModel_2536_2601 = ThirteenPhaseSAT.other_refutation.node_2536_2601 := by
+  rfl
+
+def otherRefs_2471_2601 : List (ClauseReference 130) := otherRefs_2471_2536 ++ otherRefs_2536_2601
+
+def otherModel_2471_2601 : Sat.Fmla := otherModel_2471_2536 ++ otherModel_2536_2601
+
+theorem otherMap_2471_2601 : otherRefs_2471_2601.map otherInterpret = otherModel_2471_2601 := by
+  change (otherRefs_2471_2536 ++ otherRefs_2536_2601).map otherInterpret = otherModel_2471_2536 ++ otherModel_2536_2601
+  rw [List.map_append, otherMap_2471_2536, otherMap_2536_2601]
+
+theorem otherEq_2471_2601 : otherModel_2471_2601 = ThirteenPhaseSAT.other_refutation.node_2471_2601 := by
+  change otherModel_2471_2536 ++ otherModel_2536_2601 =
+    ThirteenPhaseSAT.other_refutation.node_2471_2536 ++
+      ThirteenPhaseSAT.other_refutation.node_2536_2601
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2471_2536 otherEq_2536_2601
+
+def otherRefs_2341_2601 : List (ClauseReference 130) := otherRefs_2341_2471 ++ otherRefs_2471_2601
+
+def otherModel_2341_2601 : Sat.Fmla := otherModel_2341_2471 ++ otherModel_2471_2601
+
+theorem otherMap_2341_2601 : otherRefs_2341_2601.map otherInterpret = otherModel_2341_2601 := by
+  change (otherRefs_2341_2471 ++ otherRefs_2471_2601).map otherInterpret = otherModel_2341_2471 ++ otherModel_2471_2601
+  rw [List.map_append, otherMap_2341_2471, otherMap_2471_2601]
+
+theorem otherEq_2341_2601 : otherModel_2341_2601 = ThirteenPhaseSAT.other_refutation.node_2341_2601 := by
+  change otherModel_2341_2471 ++ otherModel_2471_2601 =
+    ThirteenPhaseSAT.other_refutation.node_2341_2471 ++
+      ThirteenPhaseSAT.other_refutation.node_2471_2601
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2341_2471 otherEq_2471_2601
+
+def otherRefs_2081_2601 : List (ClauseReference 130) := otherRefs_2081_2341 ++ otherRefs_2341_2601
+
+def otherModel_2081_2601 : Sat.Fmla := otherModel_2081_2341 ++ otherModel_2341_2601
+
+theorem otherMap_2081_2601 : otherRefs_2081_2601.map otherInterpret = otherModel_2081_2601 := by
+  change (otherRefs_2081_2341 ++ otherRefs_2341_2601).map otherInterpret = otherModel_2081_2341 ++ otherModel_2341_2601
+  rw [List.map_append, otherMap_2081_2341, otherMap_2341_2601]
+
+theorem otherEq_2081_2601 : otherModel_2081_2601 = ThirteenPhaseSAT.other_refutation.node_2081_2601 := by
+  change otherModel_2081_2341 ++ otherModel_2341_2601 =
+    ThirteenPhaseSAT.other_refutation.node_2081_2341 ++
+      ThirteenPhaseSAT.other_refutation.node_2341_2601
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2081_2341 otherEq_2341_2601
+
+def otherRefs_2601_2666 : List (ClauseReference 130) := [
   .projected 180 28,
   .projected 180 29,
   .projected 180 30,
@@ -24479,7 +30978,16 @@ def otherReferences_2560 : List (ClauseReference 130) := [
   .projected 180 89,
   .projected 180 90,
   .projected 180 91,
-  .projected 180 92,
+  .projected 180 92]
+
+def otherModel_2601_2666 : Sat.Fmla := otherRefs_2601_2666.map otherInterpret
+
+theorem otherMap_2601_2666 : otherRefs_2601_2666.map otherInterpret = otherModel_2601_2666 := rfl
+
+theorem otherEq_2601_2666 : otherModel_2601_2666 = ThirteenPhaseSAT.other_refutation.node_2601_2666 := by
+  rfl
+
+def otherRefs_2666_2731 : List (ClauseReference 130) := [
   .projected 180 93,
   .projected 180 94,
   .projected 180 95,
@@ -24544,7 +31052,30 @@ def otherReferences_2560 : List (ClauseReference 130) := [
   .projected 181 26,
   .projected 181 27,
   .projected 181 28,
-  .projected 181 29,
+  .projected 181 29]
+
+def otherModel_2666_2731 : Sat.Fmla := otherRefs_2666_2731.map otherInterpret
+
+theorem otherMap_2666_2731 : otherRefs_2666_2731.map otherInterpret = otherModel_2666_2731 := rfl
+
+theorem otherEq_2666_2731 : otherModel_2666_2731 = ThirteenPhaseSAT.other_refutation.node_2666_2731 := by
+  rfl
+
+def otherRefs_2601_2731 : List (ClauseReference 130) := otherRefs_2601_2666 ++ otherRefs_2666_2731
+
+def otherModel_2601_2731 : Sat.Fmla := otherModel_2601_2666 ++ otherModel_2666_2731
+
+theorem otherMap_2601_2731 : otherRefs_2601_2731.map otherInterpret = otherModel_2601_2731 := by
+  change (otherRefs_2601_2666 ++ otherRefs_2666_2731).map otherInterpret = otherModel_2601_2666 ++ otherModel_2666_2731
+  rw [List.map_append, otherMap_2601_2666, otherMap_2666_2731]
+
+theorem otherEq_2601_2731 : otherModel_2601_2731 = ThirteenPhaseSAT.other_refutation.node_2601_2731 := by
+  change otherModel_2601_2666 ++ otherModel_2666_2731 =
+    ThirteenPhaseSAT.other_refutation.node_2601_2666 ++
+      ThirteenPhaseSAT.other_refutation.node_2666_2731
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2601_2666 otherEq_2666_2731
+
+def otherRefs_2731_2796 : List (ClauseReference 130) := [
   .projected 181 30,
   .projected 181 31,
   .projected 181 32,
@@ -24609,7 +31140,16 @@ def otherReferences_2560 : List (ClauseReference 130) := [
   .projected 181 91,
   .projected 181 92,
   .projected 181 93,
-  .projected 181 94,
+  .projected 181 94]
+
+def otherModel_2731_2796 : Sat.Fmla := otherRefs_2731_2796.map otherInterpret
+
+theorem otherMap_2731_2796 : otherRefs_2731_2796.map otherInterpret = otherModel_2731_2796 := rfl
+
+theorem otherEq_2731_2796 : otherModel_2731_2796 = ThirteenPhaseSAT.other_refutation.node_2731_2796 := by
+  rfl
+
+def otherRefs_2796_2861 : List (ClauseReference 130) := [
   .projected 181 95,
   .projected 181 96,
   .projected 181 97,
@@ -24629,9 +31169,7 @@ def otherReferences_2560 : List (ClauseReference 130) := [
   .projected 181 111,
   .projected 181 112,
   .projected 181 113,
-  .projected 181 114]
-
-def otherReferences_2816 : List (ClauseReference 130) := [
+  .projected 181 114,
   .projected 181 115,
   .projected 181 116,
   .projected 181 117,
@@ -24676,7 +31214,44 @@ def otherReferences_2816 : List (ClauseReference 130) := [
   .projected 182 28,
   .projected 182 29,
   .projected 182 30,
-  .projected 182 31,
+  .projected 182 31]
+
+def otherModel_2796_2861 : Sat.Fmla := otherRefs_2796_2861.map otherInterpret
+
+theorem otherMap_2796_2861 : otherRefs_2796_2861.map otherInterpret = otherModel_2796_2861 := rfl
+
+theorem otherEq_2796_2861 : otherModel_2796_2861 = ThirteenPhaseSAT.other_refutation.node_2796_2861 := by
+  rfl
+
+def otherRefs_2731_2861 : List (ClauseReference 130) := otherRefs_2731_2796 ++ otherRefs_2796_2861
+
+def otherModel_2731_2861 : Sat.Fmla := otherModel_2731_2796 ++ otherModel_2796_2861
+
+theorem otherMap_2731_2861 : otherRefs_2731_2861.map otherInterpret = otherModel_2731_2861 := by
+  change (otherRefs_2731_2796 ++ otherRefs_2796_2861).map otherInterpret = otherModel_2731_2796 ++ otherModel_2796_2861
+  rw [List.map_append, otherMap_2731_2796, otherMap_2796_2861]
+
+theorem otherEq_2731_2861 : otherModel_2731_2861 = ThirteenPhaseSAT.other_refutation.node_2731_2861 := by
+  change otherModel_2731_2796 ++ otherModel_2796_2861 =
+    ThirteenPhaseSAT.other_refutation.node_2731_2796 ++
+      ThirteenPhaseSAT.other_refutation.node_2796_2861
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2731_2796 otherEq_2796_2861
+
+def otherRefs_2601_2861 : List (ClauseReference 130) := otherRefs_2601_2731 ++ otherRefs_2731_2861
+
+def otherModel_2601_2861 : Sat.Fmla := otherModel_2601_2731 ++ otherModel_2731_2861
+
+theorem otherMap_2601_2861 : otherRefs_2601_2861.map otherInterpret = otherModel_2601_2861 := by
+  change (otherRefs_2601_2731 ++ otherRefs_2731_2861).map otherInterpret = otherModel_2601_2731 ++ otherModel_2731_2861
+  rw [List.map_append, otherMap_2601_2731, otherMap_2731_2861]
+
+theorem otherEq_2601_2861 : otherModel_2601_2861 = ThirteenPhaseSAT.other_refutation.node_2601_2861 := by
+  change otherModel_2601_2731 ++ otherModel_2731_2861 =
+    ThirteenPhaseSAT.other_refutation.node_2601_2731 ++
+      ThirteenPhaseSAT.other_refutation.node_2731_2861
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2601_2731 otherEq_2731_2861
+
+def otherRefs_2861_2926 : List (ClauseReference 130) := [
   .projected 182 32,
   .projected 182 33,
   .projected 182 34,
@@ -24741,7 +31316,16 @@ def otherReferences_2816 : List (ClauseReference 130) := [
   .projected 182 93,
   .projected 182 94,
   .projected 182 95,
-  .projected 182 96,
+  .projected 182 96]
+
+def otherModel_2861_2926 : Sat.Fmla := otherRefs_2861_2926.map otherInterpret
+
+theorem otherMap_2861_2926 : otherRefs_2861_2926.map otherInterpret = otherModel_2861_2926 := rfl
+
+theorem otherEq_2861_2926 : otherModel_2861_2926 = ThirteenPhaseSAT.other_refutation.node_2861_2926 := by
+  rfl
+
+def otherRefs_2926_2991 : List (ClauseReference 130) := [
   .projected 182 97,
   .projected 182 98,
   .projected 182 99,
@@ -24806,7 +31390,30 @@ def otherReferences_2816 : List (ClauseReference 130) := [
   .projected 183 30,
   .projected 183 31,
   .projected 183 32,
-  .projected 183 33,
+  .projected 183 33]
+
+def otherModel_2926_2991 : Sat.Fmla := otherRefs_2926_2991.map otherInterpret
+
+theorem otherMap_2926_2991 : otherRefs_2926_2991.map otherInterpret = otherModel_2926_2991 := rfl
+
+theorem otherEq_2926_2991 : otherModel_2926_2991 = ThirteenPhaseSAT.other_refutation.node_2926_2991 := by
+  rfl
+
+def otherRefs_2861_2991 : List (ClauseReference 130) := otherRefs_2861_2926 ++ otherRefs_2926_2991
+
+def otherModel_2861_2991 : Sat.Fmla := otherModel_2861_2926 ++ otherModel_2926_2991
+
+theorem otherMap_2861_2991 : otherRefs_2861_2991.map otherInterpret = otherModel_2861_2991 := by
+  change (otherRefs_2861_2926 ++ otherRefs_2926_2991).map otherInterpret = otherModel_2861_2926 ++ otherModel_2926_2991
+  rw [List.map_append, otherMap_2861_2926, otherMap_2926_2991]
+
+theorem otherEq_2861_2991 : otherModel_2861_2991 = ThirteenPhaseSAT.other_refutation.node_2861_2991 := by
+  change otherModel_2861_2926 ++ otherModel_2926_2991 =
+    ThirteenPhaseSAT.other_refutation.node_2861_2926 ++
+      ThirteenPhaseSAT.other_refutation.node_2926_2991
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2861_2926 otherEq_2926_2991
+
+def otherRefs_2991_3056 : List (ClauseReference 130) := [
   .projected 183 34,
   .projected 183 35,
   .projected 183 36,
@@ -24871,7 +31478,16 @@ def otherReferences_2816 : List (ClauseReference 130) := [
   .projected 183 95,
   .projected 183 96,
   .projected 183 97,
-  .projected 183 98,
+  .projected 183 98]
+
+def otherModel_2991_3056 : Sat.Fmla := otherRefs_2991_3056.map otherInterpret
+
+theorem otherMap_2991_3056 : otherRefs_2991_3056.map otherInterpret = otherModel_2991_3056 := rfl
+
+theorem otherEq_2991_3056 : otherModel_2991_3056 = ThirteenPhaseSAT.other_refutation.node_2991_3056 := by
+  rfl
+
+def otherRefs_3056_3122 : List (ClauseReference 130) := [
   .projected 183 99,
   .projected 183 100,
   .projected 183 101,
@@ -24887,9 +31503,7 @@ def otherReferences_2816 : List (ClauseReference 130) := [
   .projected 183 111,
   .projected 183 112,
   .projected 183 113,
-  .projected 183 114]
-
-def otherReferences_3072 : List (ClauseReference 130) := [
+  .projected 183 114,
   .projected 183 115,
   .projected 183 116,
   .projected 183 117,
@@ -24939,7 +31553,72 @@ def otherReferences_3072 : List (ClauseReference 130) := [
   .projected 184 33,
   .projected 184 34,
   .projected 184 35,
-  .projected 184 36,
+  .projected 184 36]
+
+def otherModel_3056_3122 : Sat.Fmla := otherRefs_3056_3122.map otherInterpret
+
+theorem otherMap_3056_3122 : otherRefs_3056_3122.map otherInterpret = otherModel_3056_3122 := rfl
+
+theorem otherEq_3056_3122 : otherModel_3056_3122 = ThirteenPhaseSAT.other_refutation.node_3056_3122 := by
+  rfl
+
+def otherRefs_2991_3122 : List (ClauseReference 130) := otherRefs_2991_3056 ++ otherRefs_3056_3122
+
+def otherModel_2991_3122 : Sat.Fmla := otherModel_2991_3056 ++ otherModel_3056_3122
+
+theorem otherMap_2991_3122 : otherRefs_2991_3122.map otherInterpret = otherModel_2991_3122 := by
+  change (otherRefs_2991_3056 ++ otherRefs_3056_3122).map otherInterpret = otherModel_2991_3056 ++ otherModel_3056_3122
+  rw [List.map_append, otherMap_2991_3056, otherMap_3056_3122]
+
+theorem otherEq_2991_3122 : otherModel_2991_3122 = ThirteenPhaseSAT.other_refutation.node_2991_3122 := by
+  change otherModel_2991_3056 ++ otherModel_3056_3122 =
+    ThirteenPhaseSAT.other_refutation.node_2991_3056 ++
+      ThirteenPhaseSAT.other_refutation.node_3056_3122
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2991_3056 otherEq_3056_3122
+
+def otherRefs_2861_3122 : List (ClauseReference 130) := otherRefs_2861_2991 ++ otherRefs_2991_3122
+
+def otherModel_2861_3122 : Sat.Fmla := otherModel_2861_2991 ++ otherModel_2991_3122
+
+theorem otherMap_2861_3122 : otherRefs_2861_3122.map otherInterpret = otherModel_2861_3122 := by
+  change (otherRefs_2861_2991 ++ otherRefs_2991_3122).map otherInterpret = otherModel_2861_2991 ++ otherModel_2991_3122
+  rw [List.map_append, otherMap_2861_2991, otherMap_2991_3122]
+
+theorem otherEq_2861_3122 : otherModel_2861_3122 = ThirteenPhaseSAT.other_refutation.node_2861_3122 := by
+  change otherModel_2861_2991 ++ otherModel_2991_3122 =
+    ThirteenPhaseSAT.other_refutation.node_2861_2991 ++
+      ThirteenPhaseSAT.other_refutation.node_2991_3122
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2861_2991 otherEq_2991_3122
+
+def otherRefs_2601_3122 : List (ClauseReference 130) := otherRefs_2601_2861 ++ otherRefs_2861_3122
+
+def otherModel_2601_3122 : Sat.Fmla := otherModel_2601_2861 ++ otherModel_2861_3122
+
+theorem otherMap_2601_3122 : otherRefs_2601_3122.map otherInterpret = otherModel_2601_3122 := by
+  change (otherRefs_2601_2861 ++ otherRefs_2861_3122).map otherInterpret = otherModel_2601_2861 ++ otherModel_2861_3122
+  rw [List.map_append, otherMap_2601_2861, otherMap_2861_3122]
+
+theorem otherEq_2601_3122 : otherModel_2601_3122 = ThirteenPhaseSAT.other_refutation.node_2601_3122 := by
+  change otherModel_2601_2861 ++ otherModel_2861_3122 =
+    ThirteenPhaseSAT.other_refutation.node_2601_2861 ++
+      ThirteenPhaseSAT.other_refutation.node_2861_3122
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2601_2861 otherEq_2861_3122
+
+def otherRefs_2081_3122 : List (ClauseReference 130) := otherRefs_2081_2601 ++ otherRefs_2601_3122
+
+def otherModel_2081_3122 : Sat.Fmla := otherModel_2081_2601 ++ otherModel_2601_3122
+
+theorem otherMap_2081_3122 : otherRefs_2081_3122.map otherInterpret = otherModel_2081_3122 := by
+  change (otherRefs_2081_2601 ++ otherRefs_2601_3122).map otherInterpret = otherModel_2081_2601 ++ otherModel_2601_3122
+  rw [List.map_append, otherMap_2081_2601, otherMap_2601_3122]
+
+theorem otherEq_2081_3122 : otherModel_2081_3122 = ThirteenPhaseSAT.other_refutation.node_2081_3122 := by
+  change otherModel_2081_2601 ++ otherModel_2601_3122 =
+    ThirteenPhaseSAT.other_refutation.node_2081_2601 ++
+      ThirteenPhaseSAT.other_refutation.node_2601_3122
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2081_2601 otherEq_2601_3122
+
+def otherRefs_3122_3187 : List (ClauseReference 130) := [
   .projected 184 37,
   .projected 184 38,
   .projected 184 39,
@@ -25004,7 +31683,16 @@ def otherReferences_3072 : List (ClauseReference 130) := [
   .projected 184 98,
   .projected 184 99,
   .projected 184 100,
-  .projected 184 101,
+  .projected 184 101]
+
+def otherModel_3122_3187 : Sat.Fmla := otherRefs_3122_3187.map otherInterpret
+
+theorem otherMap_3122_3187 : otherRefs_3122_3187.map otherInterpret = otherModel_3122_3187 := rfl
+
+theorem otherEq_3122_3187 : otherModel_3122_3187 = ThirteenPhaseSAT.other_refutation.node_3122_3187 := by
+  rfl
+
+def otherRefs_3187_3252 : List (ClauseReference 130) := [
   .projected 184 102,
   .projected 184 103,
   .projected 184 104,
@@ -25069,7 +31757,30 @@ def otherReferences_3072 : List (ClauseReference 130) := [
   .projected 185 35,
   .projected 185 36,
   .projected 185 37,
-  .projected 185 38,
+  .projected 185 38]
+
+def otherModel_3187_3252 : Sat.Fmla := otherRefs_3187_3252.map otherInterpret
+
+theorem otherMap_3187_3252 : otherRefs_3187_3252.map otherInterpret = otherModel_3187_3252 := rfl
+
+theorem otherEq_3187_3252 : otherModel_3187_3252 = ThirteenPhaseSAT.other_refutation.node_3187_3252 := by
+  rfl
+
+def otherRefs_3122_3252 : List (ClauseReference 130) := otherRefs_3122_3187 ++ otherRefs_3187_3252
+
+def otherModel_3122_3252 : Sat.Fmla := otherModel_3122_3187 ++ otherModel_3187_3252
+
+theorem otherMap_3122_3252 : otherRefs_3122_3252.map otherInterpret = otherModel_3122_3252 := by
+  change (otherRefs_3122_3187 ++ otherRefs_3187_3252).map otherInterpret = otherModel_3122_3187 ++ otherModel_3187_3252
+  rw [List.map_append, otherMap_3122_3187, otherMap_3187_3252]
+
+theorem otherEq_3122_3252 : otherModel_3122_3252 = ThirteenPhaseSAT.other_refutation.node_3122_3252 := by
+  change otherModel_3122_3187 ++ otherModel_3187_3252 =
+    ThirteenPhaseSAT.other_refutation.node_3122_3187 ++
+      ThirteenPhaseSAT.other_refutation.node_3187_3252
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3122_3187 otherEq_3187_3252
+
+def otherRefs_3252_3317 : List (ClauseReference 130) := [
   .projected 185 39,
   .projected 185 40,
   .projected 185 41,
@@ -25134,7 +31845,16 @@ def otherReferences_3072 : List (ClauseReference 130) := [
   .projected 185 100,
   .projected 185 101,
   .projected 185 102,
-  .projected 185 103,
+  .projected 185 103]
+
+def otherModel_3252_3317 : Sat.Fmla := otherRefs_3252_3317.map otherInterpret
+
+theorem otherMap_3252_3317 : otherRefs_3252_3317.map otherInterpret = otherModel_3252_3317 := rfl
+
+theorem otherEq_3252_3317 : otherModel_3252_3317 = ThirteenPhaseSAT.other_refutation.node_3252_3317 := by
+  rfl
+
+def otherRefs_3317_3382 : List (ClauseReference 130) := [
   .projected 185 104,
   .projected 185 105,
   .projected 185 106,
@@ -25145,9 +31865,7 @@ def otherReferences_3072 : List (ClauseReference 130) := [
   .projected 185 111,
   .projected 185 112,
   .projected 185 113,
-  .projected 185 114]
-
-def otherReferences_3328 : List (ClauseReference 130) := [
+  .projected 185 114,
   .projected 185 115,
   .projected 185 116,
   .projected 185 117,
@@ -25201,7 +31919,44 @@ def otherReferences_3328 : List (ClauseReference 130) := [
   .projected 186 37,
   .projected 186 38,
   .projected 186 39,
-  .projected 186 40,
+  .projected 186 40]
+
+def otherModel_3317_3382 : Sat.Fmla := otherRefs_3317_3382.map otherInterpret
+
+theorem otherMap_3317_3382 : otherRefs_3317_3382.map otherInterpret = otherModel_3317_3382 := rfl
+
+theorem otherEq_3317_3382 : otherModel_3317_3382 = ThirteenPhaseSAT.other_refutation.node_3317_3382 := by
+  rfl
+
+def otherRefs_3252_3382 : List (ClauseReference 130) := otherRefs_3252_3317 ++ otherRefs_3317_3382
+
+def otherModel_3252_3382 : Sat.Fmla := otherModel_3252_3317 ++ otherModel_3317_3382
+
+theorem otherMap_3252_3382 : otherRefs_3252_3382.map otherInterpret = otherModel_3252_3382 := by
+  change (otherRefs_3252_3317 ++ otherRefs_3317_3382).map otherInterpret = otherModel_3252_3317 ++ otherModel_3317_3382
+  rw [List.map_append, otherMap_3252_3317, otherMap_3317_3382]
+
+theorem otherEq_3252_3382 : otherModel_3252_3382 = ThirteenPhaseSAT.other_refutation.node_3252_3382 := by
+  change otherModel_3252_3317 ++ otherModel_3317_3382 =
+    ThirteenPhaseSAT.other_refutation.node_3252_3317 ++
+      ThirteenPhaseSAT.other_refutation.node_3317_3382
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3252_3317 otherEq_3317_3382
+
+def otherRefs_3122_3382 : List (ClauseReference 130) := otherRefs_3122_3252 ++ otherRefs_3252_3382
+
+def otherModel_3122_3382 : Sat.Fmla := otherModel_3122_3252 ++ otherModel_3252_3382
+
+theorem otherMap_3122_3382 : otherRefs_3122_3382.map otherInterpret = otherModel_3122_3382 := by
+  change (otherRefs_3122_3252 ++ otherRefs_3252_3382).map otherInterpret = otherModel_3122_3252 ++ otherModel_3252_3382
+  rw [List.map_append, otherMap_3122_3252, otherMap_3252_3382]
+
+theorem otherEq_3122_3382 : otherModel_3122_3382 = ThirteenPhaseSAT.other_refutation.node_3122_3382 := by
+  change otherModel_3122_3252 ++ otherModel_3252_3382 =
+    ThirteenPhaseSAT.other_refutation.node_3122_3252 ++
+      ThirteenPhaseSAT.other_refutation.node_3252_3382
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3122_3252 otherEq_3252_3382
+
+def otherRefs_3382_3447 : List (ClauseReference 130) := [
   .projected 186 41,
   .projected 186 42,
   .projected 186 43,
@@ -25266,7 +32021,16 @@ def otherReferences_3328 : List (ClauseReference 130) := [
   .projected 186 102,
   .projected 186 103,
   .projected 186 104,
-  .projected 186 105,
+  .projected 186 105]
+
+def otherModel_3382_3447 : Sat.Fmla := otherRefs_3382_3447.map otherInterpret
+
+theorem otherMap_3382_3447 : otherRefs_3382_3447.map otherInterpret = otherModel_3382_3447 := rfl
+
+theorem otherEq_3382_3447 : otherModel_3382_3447 = ThirteenPhaseSAT.other_refutation.node_3382_3447 := by
+  rfl
+
+def otherRefs_3447_3512 : List (ClauseReference 130) := [
   .projected 186 106,
   .projected 186 107,
   .projected 186 108,
@@ -25331,7 +32095,30 @@ def otherReferences_3328 : List (ClauseReference 130) := [
   .projected 187 39,
   .projected 187 40,
   .projected 187 41,
-  .projected 187 42,
+  .projected 187 42]
+
+def otherModel_3447_3512 : Sat.Fmla := otherRefs_3447_3512.map otherInterpret
+
+theorem otherMap_3447_3512 : otherRefs_3447_3512.map otherInterpret = otherModel_3447_3512 := rfl
+
+theorem otherEq_3447_3512 : otherModel_3447_3512 = ThirteenPhaseSAT.other_refutation.node_3447_3512 := by
+  rfl
+
+def otherRefs_3382_3512 : List (ClauseReference 130) := otherRefs_3382_3447 ++ otherRefs_3447_3512
+
+def otherModel_3382_3512 : Sat.Fmla := otherModel_3382_3447 ++ otherModel_3447_3512
+
+theorem otherMap_3382_3512 : otherRefs_3382_3512.map otherInterpret = otherModel_3382_3512 := by
+  change (otherRefs_3382_3447 ++ otherRefs_3447_3512).map otherInterpret = otherModel_3382_3447 ++ otherModel_3447_3512
+  rw [List.map_append, otherMap_3382_3447, otherMap_3447_3512]
+
+theorem otherEq_3382_3512 : otherModel_3382_3512 = ThirteenPhaseSAT.other_refutation.node_3382_3512 := by
+  change otherModel_3382_3447 ++ otherModel_3447_3512 =
+    ThirteenPhaseSAT.other_refutation.node_3382_3447 ++
+      ThirteenPhaseSAT.other_refutation.node_3447_3512
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3382_3447 otherEq_3447_3512
+
+def otherRefs_3512_3577 : List (ClauseReference 130) := [
   .projected 187 43,
   .projected 187 44,
   .projected 187 45,
@@ -25396,16 +32183,23 @@ def otherReferences_3328 : List (ClauseReference 130) := [
   .projected 187 104,
   .projected 187 105,
   .projected 187 106,
-  .projected 187 107,
+  .projected 187 107]
+
+def otherModel_3512_3577 : Sat.Fmla := otherRefs_3512_3577.map otherInterpret
+
+theorem otherMap_3512_3577 : otherRefs_3512_3577.map otherInterpret = otherModel_3512_3577 := rfl
+
+theorem otherEq_3512_3577 : otherModel_3512_3577 = ThirteenPhaseSAT.other_refutation.node_3512_3577 := by
+  rfl
+
+def otherRefs_3577_3642 : List (ClauseReference 130) := [
   .projected 187 108,
   .projected 187 109,
   .projected 187 110,
   .projected 187 111,
   .projected 187 112,
   .projected 187 113,
-  .projected 187 114]
-
-def otherReferences_3584 : List (ClauseReference 130) := [
+  .projected 187 114,
   .projected 187 115,
   .projected 187 116,
   .projected 187 117,
@@ -25463,7 +32257,58 @@ def otherReferences_3584 : List (ClauseReference 130) := [
   .projected 188 41,
   .projected 188 42,
   .projected 188 43,
-  .projected 188 44,
+  .projected 188 44]
+
+def otherModel_3577_3642 : Sat.Fmla := otherRefs_3577_3642.map otherInterpret
+
+theorem otherMap_3577_3642 : otherRefs_3577_3642.map otherInterpret = otherModel_3577_3642 := rfl
+
+theorem otherEq_3577_3642 : otherModel_3577_3642 = ThirteenPhaseSAT.other_refutation.node_3577_3642 := by
+  rfl
+
+def otherRefs_3512_3642 : List (ClauseReference 130) := otherRefs_3512_3577 ++ otherRefs_3577_3642
+
+def otherModel_3512_3642 : Sat.Fmla := otherModel_3512_3577 ++ otherModel_3577_3642
+
+theorem otherMap_3512_3642 : otherRefs_3512_3642.map otherInterpret = otherModel_3512_3642 := by
+  change (otherRefs_3512_3577 ++ otherRefs_3577_3642).map otherInterpret = otherModel_3512_3577 ++ otherModel_3577_3642
+  rw [List.map_append, otherMap_3512_3577, otherMap_3577_3642]
+
+theorem otherEq_3512_3642 : otherModel_3512_3642 = ThirteenPhaseSAT.other_refutation.node_3512_3642 := by
+  change otherModel_3512_3577 ++ otherModel_3577_3642 =
+    ThirteenPhaseSAT.other_refutation.node_3512_3577 ++
+      ThirteenPhaseSAT.other_refutation.node_3577_3642
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3512_3577 otherEq_3577_3642
+
+def otherRefs_3382_3642 : List (ClauseReference 130) := otherRefs_3382_3512 ++ otherRefs_3512_3642
+
+def otherModel_3382_3642 : Sat.Fmla := otherModel_3382_3512 ++ otherModel_3512_3642
+
+theorem otherMap_3382_3642 : otherRefs_3382_3642.map otherInterpret = otherModel_3382_3642 := by
+  change (otherRefs_3382_3512 ++ otherRefs_3512_3642).map otherInterpret = otherModel_3382_3512 ++ otherModel_3512_3642
+  rw [List.map_append, otherMap_3382_3512, otherMap_3512_3642]
+
+theorem otherEq_3382_3642 : otherModel_3382_3642 = ThirteenPhaseSAT.other_refutation.node_3382_3642 := by
+  change otherModel_3382_3512 ++ otherModel_3512_3642 =
+    ThirteenPhaseSAT.other_refutation.node_3382_3512 ++
+      ThirteenPhaseSAT.other_refutation.node_3512_3642
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3382_3512 otherEq_3512_3642
+
+def otherRefs_3122_3642 : List (ClauseReference 130) := otherRefs_3122_3382 ++ otherRefs_3382_3642
+
+def otherModel_3122_3642 : Sat.Fmla := otherModel_3122_3382 ++ otherModel_3382_3642
+
+theorem otherMap_3122_3642 : otherRefs_3122_3642.map otherInterpret = otherModel_3122_3642 := by
+  change (otherRefs_3122_3382 ++ otherRefs_3382_3642).map otherInterpret = otherModel_3122_3382 ++ otherModel_3382_3642
+  rw [List.map_append, otherMap_3122_3382, otherMap_3382_3642]
+
+theorem otherEq_3122_3642 : otherModel_3122_3642 = ThirteenPhaseSAT.other_refutation.node_3122_3642 := by
+  change otherModel_3122_3382 ++ otherModel_3382_3642 =
+    ThirteenPhaseSAT.other_refutation.node_3122_3382 ++
+      ThirteenPhaseSAT.other_refutation.node_3382_3642
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3122_3382 otherEq_3382_3642
+
+def otherRefs_3642_3707 : List (ClauseReference 130) := [
   .projected 188 45,
   .projected 188 46,
   .projected 188 47,
@@ -25528,7 +32373,16 @@ def otherReferences_3584 : List (ClauseReference 130) := [
   .projected 188 106,
   .projected 188 107,
   .projected 188 108,
-  .projected 188 109,
+  .projected 188 109]
+
+def otherModel_3642_3707 : Sat.Fmla := otherRefs_3642_3707.map otherInterpret
+
+theorem otherMap_3642_3707 : otherRefs_3642_3707.map otherInterpret = otherModel_3642_3707 := rfl
+
+theorem otherEq_3642_3707 : otherModel_3642_3707 = ThirteenPhaseSAT.other_refutation.node_3642_3707 := by
+  rfl
+
+def otherRefs_3707_3772 : List (ClauseReference 130) := [
   .projected 188 110,
   .projected 188 111,
   .projected 188 112,
@@ -25593,7 +32447,30 @@ def otherReferences_3584 : List (ClauseReference 130) := [
   .projected 189 43,
   .projected 189 44,
   .projected 189 45,
-  .projected 189 46,
+  .projected 189 46]
+
+def otherModel_3707_3772 : Sat.Fmla := otherRefs_3707_3772.map otherInterpret
+
+theorem otherMap_3707_3772 : otherRefs_3707_3772.map otherInterpret = otherModel_3707_3772 := rfl
+
+theorem otherEq_3707_3772 : otherModel_3707_3772 = ThirteenPhaseSAT.other_refutation.node_3707_3772 := by
+  rfl
+
+def otherRefs_3642_3772 : List (ClauseReference 130) := otherRefs_3642_3707 ++ otherRefs_3707_3772
+
+def otherModel_3642_3772 : Sat.Fmla := otherModel_3642_3707 ++ otherModel_3707_3772
+
+theorem otherMap_3642_3772 : otherRefs_3642_3772.map otherInterpret = otherModel_3642_3772 := by
+  change (otherRefs_3642_3707 ++ otherRefs_3707_3772).map otherInterpret = otherModel_3642_3707 ++ otherModel_3707_3772
+  rw [List.map_append, otherMap_3642_3707, otherMap_3707_3772]
+
+theorem otherEq_3642_3772 : otherModel_3642_3772 = ThirteenPhaseSAT.other_refutation.node_3642_3772 := by
+  change otherModel_3642_3707 ++ otherModel_3707_3772 =
+    ThirteenPhaseSAT.other_refutation.node_3642_3707 ++
+      ThirteenPhaseSAT.other_refutation.node_3707_3772
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3642_3707 otherEq_3707_3772
+
+def otherRefs_3772_3837 : List (ClauseReference 130) := [
   .projected 189 47,
   .projected 189 48,
   .projected 189 49,
@@ -25658,12 +32535,19 @@ def otherReferences_3584 : List (ClauseReference 130) := [
   .projected 189 108,
   .projected 189 109,
   .projected 189 110,
-  .projected 189 111,
+  .projected 189 111]
+
+def otherModel_3772_3837 : Sat.Fmla := otherRefs_3772_3837.map otherInterpret
+
+theorem otherMap_3772_3837 : otherRefs_3772_3837.map otherInterpret = otherModel_3772_3837 := rfl
+
+theorem otherEq_3772_3837 : otherModel_3772_3837 = ThirteenPhaseSAT.other_refutation.node_3772_3837 := by
+  rfl
+
+def otherRefs_3837_3902 : List (ClauseReference 130) := [
   .projected 189 112,
   .projected 189 113,
-  .projected 189 114]
-
-def otherReferences_3840 : List (ClauseReference 130) := [
+  .projected 189 114,
   .projected 189 115,
   .projected 189 116,
   .projected 189 117,
@@ -25725,7 +32609,44 @@ def otherReferences_3840 : List (ClauseReference 130) := [
   .projected 190 45,
   .projected 190 46,
   .projected 190 47,
-  .projected 190 48,
+  .projected 190 48]
+
+def otherModel_3837_3902 : Sat.Fmla := otherRefs_3837_3902.map otherInterpret
+
+theorem otherMap_3837_3902 : otherRefs_3837_3902.map otherInterpret = otherModel_3837_3902 := rfl
+
+theorem otherEq_3837_3902 : otherModel_3837_3902 = ThirteenPhaseSAT.other_refutation.node_3837_3902 := by
+  rfl
+
+def otherRefs_3772_3902 : List (ClauseReference 130) := otherRefs_3772_3837 ++ otherRefs_3837_3902
+
+def otherModel_3772_3902 : Sat.Fmla := otherModel_3772_3837 ++ otherModel_3837_3902
+
+theorem otherMap_3772_3902 : otherRefs_3772_3902.map otherInterpret = otherModel_3772_3902 := by
+  change (otherRefs_3772_3837 ++ otherRefs_3837_3902).map otherInterpret = otherModel_3772_3837 ++ otherModel_3837_3902
+  rw [List.map_append, otherMap_3772_3837, otherMap_3837_3902]
+
+theorem otherEq_3772_3902 : otherModel_3772_3902 = ThirteenPhaseSAT.other_refutation.node_3772_3902 := by
+  change otherModel_3772_3837 ++ otherModel_3837_3902 =
+    ThirteenPhaseSAT.other_refutation.node_3772_3837 ++
+      ThirteenPhaseSAT.other_refutation.node_3837_3902
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3772_3837 otherEq_3837_3902
+
+def otherRefs_3642_3902 : List (ClauseReference 130) := otherRefs_3642_3772 ++ otherRefs_3772_3902
+
+def otherModel_3642_3902 : Sat.Fmla := otherModel_3642_3772 ++ otherModel_3772_3902
+
+theorem otherMap_3642_3902 : otherRefs_3642_3902.map otherInterpret = otherModel_3642_3902 := by
+  change (otherRefs_3642_3772 ++ otherRefs_3772_3902).map otherInterpret = otherModel_3642_3772 ++ otherModel_3772_3902
+  rw [List.map_append, otherMap_3642_3772, otherMap_3772_3902]
+
+theorem otherEq_3642_3902 : otherModel_3642_3902 = ThirteenPhaseSAT.other_refutation.node_3642_3902 := by
+  change otherModel_3642_3772 ++ otherModel_3772_3902 =
+    ThirteenPhaseSAT.other_refutation.node_3642_3772 ++
+      ThirteenPhaseSAT.other_refutation.node_3772_3902
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3642_3772 otherEq_3772_3902
+
+def otherRefs_3902_3967 : List (ClauseReference 130) := [
   .projected 190 49,
   .projected 190 50,
   .projected 190 51,
@@ -25790,7 +32711,16 @@ def otherReferences_3840 : List (ClauseReference 130) := [
   .projected 190 110,
   .projected 190 111,
   .projected 190 112,
-  .projected 190 113,
+  .projected 190 113]
+
+def otherModel_3902_3967 : Sat.Fmla := otherRefs_3902_3967.map otherInterpret
+
+theorem otherMap_3902_3967 : otherRefs_3902_3967.map otherInterpret = otherModel_3902_3967 := rfl
+
+theorem otherEq_3902_3967 : otherModel_3902_3967 = ThirteenPhaseSAT.other_refutation.node_3902_3967 := by
+  rfl
+
+def otherRefs_3967_4032 : List (ClauseReference 130) := [
   .projected 190 114,
   .projected 190 115,
   .projected 190 116,
@@ -25855,7 +32785,30 @@ def otherReferences_3840 : List (ClauseReference 130) := [
   .projected 191 47,
   .projected 191 48,
   .projected 191 49,
-  .projected 191 50,
+  .projected 191 50]
+
+def otherModel_3967_4032 : Sat.Fmla := otherRefs_3967_4032.map otherInterpret
+
+theorem otherMap_3967_4032 : otherRefs_3967_4032.map otherInterpret = otherModel_3967_4032 := rfl
+
+theorem otherEq_3967_4032 : otherModel_3967_4032 = ThirteenPhaseSAT.other_refutation.node_3967_4032 := by
+  rfl
+
+def otherRefs_3902_4032 : List (ClauseReference 130) := otherRefs_3902_3967 ++ otherRefs_3967_4032
+
+def otherModel_3902_4032 : Sat.Fmla := otherModel_3902_3967 ++ otherModel_3967_4032
+
+theorem otherMap_3902_4032 : otherRefs_3902_4032.map otherInterpret = otherModel_3902_4032 := by
+  change (otherRefs_3902_3967 ++ otherRefs_3967_4032).map otherInterpret = otherModel_3902_3967 ++ otherModel_3967_4032
+  rw [List.map_append, otherMap_3902_3967, otherMap_3967_4032]
+
+theorem otherEq_3902_4032 : otherModel_3902_4032 = ThirteenPhaseSAT.other_refutation.node_3902_4032 := by
+  change otherModel_3902_3967 ++ otherModel_3967_4032 =
+    ThirteenPhaseSAT.other_refutation.node_3902_3967 ++
+      ThirteenPhaseSAT.other_refutation.node_3967_4032
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3902_3967 otherEq_3967_4032
+
+def otherRefs_4032_4097 : List (ClauseReference 130) := [
   .projected 191 51,
   .projected 191 52,
   .projected 191 53,
@@ -25919,10 +32872,17 @@ def otherReferences_3840 : List (ClauseReference 130) := [
   .projected 191 111,
   .projected 191 112,
   .projected 191 113,
-  .projected 191 114]
+  .projected 191 114,
+  .projected 191 115]
 
-def otherReferences_4096 : List (ClauseReference 130) := [
-  .projected 191 115,
+def otherModel_4032_4097 : Sat.Fmla := otherRefs_4032_4097.map otherInterpret
+
+theorem otherMap_4032_4097 : otherRefs_4032_4097.map otherInterpret = otherModel_4032_4097 := rfl
+
+theorem otherEq_4032_4097 : otherModel_4032_4097 = ThirteenPhaseSAT.other_refutation.node_4032_4097 := by
+  rfl
+
+def otherRefs_4097_4163 : List (ClauseReference 130) := [
   .projected 191 116,
   .projected 191 117,
   .projected 191 118,
@@ -25988,7 +32948,100 @@ def otherReferences_4096 : List (ClauseReference 130) := [
   .projected 192 50,
   .projected 192 51,
   .projected 192 52,
-  .projected 192 53,
+  .projected 192 53]
+
+def otherModel_4097_4163 : Sat.Fmla := otherRefs_4097_4163.map otherInterpret
+
+theorem otherMap_4097_4163 : otherRefs_4097_4163.map otherInterpret = otherModel_4097_4163 := rfl
+
+theorem otherEq_4097_4163 : otherModel_4097_4163 = ThirteenPhaseSAT.other_refutation.node_4097_4163 := by
+  rfl
+
+def otherRefs_4032_4163 : List (ClauseReference 130) := otherRefs_4032_4097 ++ otherRefs_4097_4163
+
+def otherModel_4032_4163 : Sat.Fmla := otherModel_4032_4097 ++ otherModel_4097_4163
+
+theorem otherMap_4032_4163 : otherRefs_4032_4163.map otherInterpret = otherModel_4032_4163 := by
+  change (otherRefs_4032_4097 ++ otherRefs_4097_4163).map otherInterpret = otherModel_4032_4097 ++ otherModel_4097_4163
+  rw [List.map_append, otherMap_4032_4097, otherMap_4097_4163]
+
+theorem otherEq_4032_4163 : otherModel_4032_4163 = ThirteenPhaseSAT.other_refutation.node_4032_4163 := by
+  change otherModel_4032_4097 ++ otherModel_4097_4163 =
+    ThirteenPhaseSAT.other_refutation.node_4032_4097 ++
+      ThirteenPhaseSAT.other_refutation.node_4097_4163
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4032_4097 otherEq_4097_4163
+
+def otherRefs_3902_4163 : List (ClauseReference 130) := otherRefs_3902_4032 ++ otherRefs_4032_4163
+
+def otherModel_3902_4163 : Sat.Fmla := otherModel_3902_4032 ++ otherModel_4032_4163
+
+theorem otherMap_3902_4163 : otherRefs_3902_4163.map otherInterpret = otherModel_3902_4163 := by
+  change (otherRefs_3902_4032 ++ otherRefs_4032_4163).map otherInterpret = otherModel_3902_4032 ++ otherModel_4032_4163
+  rw [List.map_append, otherMap_3902_4032, otherMap_4032_4163]
+
+theorem otherEq_3902_4163 : otherModel_3902_4163 = ThirteenPhaseSAT.other_refutation.node_3902_4163 := by
+  change otherModel_3902_4032 ++ otherModel_4032_4163 =
+    ThirteenPhaseSAT.other_refutation.node_3902_4032 ++
+      ThirteenPhaseSAT.other_refutation.node_4032_4163
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3902_4032 otherEq_4032_4163
+
+def otherRefs_3642_4163 : List (ClauseReference 130) := otherRefs_3642_3902 ++ otherRefs_3902_4163
+
+def otherModel_3642_4163 : Sat.Fmla := otherModel_3642_3902 ++ otherModel_3902_4163
+
+theorem otherMap_3642_4163 : otherRefs_3642_4163.map otherInterpret = otherModel_3642_4163 := by
+  change (otherRefs_3642_3902 ++ otherRefs_3902_4163).map otherInterpret = otherModel_3642_3902 ++ otherModel_3902_4163
+  rw [List.map_append, otherMap_3642_3902, otherMap_3902_4163]
+
+theorem otherEq_3642_4163 : otherModel_3642_4163 = ThirteenPhaseSAT.other_refutation.node_3642_4163 := by
+  change otherModel_3642_3902 ++ otherModel_3902_4163 =
+    ThirteenPhaseSAT.other_refutation.node_3642_3902 ++
+      ThirteenPhaseSAT.other_refutation.node_3902_4163
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3642_3902 otherEq_3902_4163
+
+def otherRefs_3122_4163 : List (ClauseReference 130) := otherRefs_3122_3642 ++ otherRefs_3642_4163
+
+def otherModel_3122_4163 : Sat.Fmla := otherModel_3122_3642 ++ otherModel_3642_4163
+
+theorem otherMap_3122_4163 : otherRefs_3122_4163.map otherInterpret = otherModel_3122_4163 := by
+  change (otherRefs_3122_3642 ++ otherRefs_3642_4163).map otherInterpret = otherModel_3122_3642 ++ otherModel_3642_4163
+  rw [List.map_append, otherMap_3122_3642, otherMap_3642_4163]
+
+theorem otherEq_3122_4163 : otherModel_3122_4163 = ThirteenPhaseSAT.other_refutation.node_3122_4163 := by
+  change otherModel_3122_3642 ++ otherModel_3642_4163 =
+    ThirteenPhaseSAT.other_refutation.node_3122_3642 ++
+      ThirteenPhaseSAT.other_refutation.node_3642_4163
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_3122_3642 otherEq_3642_4163
+
+def otherRefs_2081_4163 : List (ClauseReference 130) := otherRefs_2081_3122 ++ otherRefs_3122_4163
+
+def otherModel_2081_4163 : Sat.Fmla := otherModel_2081_3122 ++ otherModel_3122_4163
+
+theorem otherMap_2081_4163 : otherRefs_2081_4163.map otherInterpret = otherModel_2081_4163 := by
+  change (otherRefs_2081_3122 ++ otherRefs_3122_4163).map otherInterpret = otherModel_2081_3122 ++ otherModel_3122_4163
+  rw [List.map_append, otherMap_2081_3122, otherMap_3122_4163]
+
+theorem otherEq_2081_4163 : otherModel_2081_4163 = ThirteenPhaseSAT.other_refutation.node_2081_4163 := by
+  change otherModel_2081_3122 ++ otherModel_3122_4163 =
+    ThirteenPhaseSAT.other_refutation.node_2081_3122 ++
+      ThirteenPhaseSAT.other_refutation.node_3122_4163
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_2081_3122 otherEq_3122_4163
+
+def otherRefs_0_4163 : List (ClauseReference 130) := otherRefs_0_2081 ++ otherRefs_2081_4163
+
+def otherModel_0_4163 : Sat.Fmla := otherModel_0_2081 ++ otherModel_2081_4163
+
+theorem otherMap_0_4163 : otherRefs_0_4163.map otherInterpret = otherModel_0_4163 := by
+  change (otherRefs_0_2081 ++ otherRefs_2081_4163).map otherInterpret = otherModel_0_2081 ++ otherModel_2081_4163
+  rw [List.map_append, otherMap_0_2081, otherMap_2081_4163]
+
+theorem otherEq_0_4163 : otherModel_0_4163 = ThirteenPhaseSAT.other_refutation.node_0_4163 := by
+  change otherModel_0_2081 ++ otherModel_2081_4163 =
+    ThirteenPhaseSAT.other_refutation.node_0_2081 ++
+      ThirteenPhaseSAT.other_refutation.node_2081_4163
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_0_2081 otherEq_2081_4163
+
+def otherRefs_4163_4228 : List (ClauseReference 130) := [
   .projected 192 54,
   .projected 192 55,
   .projected 192 56,
@@ -26053,7 +33106,16 @@ def otherReferences_4096 : List (ClauseReference 130) := [
   .projected 192 115,
   .projected 192 116,
   .projected 192 117,
-  .projected 192 118,
+  .projected 192 118]
+
+def otherModel_4163_4228 : Sat.Fmla := otherRefs_4163_4228.map otherInterpret
+
+theorem otherMap_4163_4228 : otherRefs_4163_4228.map otherInterpret = otherModel_4163_4228 := rfl
+
+theorem otherEq_4163_4228 : otherModel_4163_4228 = ThirteenPhaseSAT.other_refutation.node_4163_4228 := by
+  rfl
+
+def otherRefs_4228_4293 : List (ClauseReference 130) := [
   .projected 192 119,
   .projected 192 120,
   .projected 192 121,
@@ -26118,7 +33180,30 @@ def otherReferences_4096 : List (ClauseReference 130) := [
   .projected 193 52,
   .projected 193 53,
   .projected 193 54,
-  .projected 193 55,
+  .projected 193 55]
+
+def otherModel_4228_4293 : Sat.Fmla := otherRefs_4228_4293.map otherInterpret
+
+theorem otherMap_4228_4293 : otherRefs_4228_4293.map otherInterpret = otherModel_4228_4293 := rfl
+
+theorem otherEq_4228_4293 : otherModel_4228_4293 = ThirteenPhaseSAT.other_refutation.node_4228_4293 := by
+  rfl
+
+def otherRefs_4163_4293 : List (ClauseReference 130) := otherRefs_4163_4228 ++ otherRefs_4228_4293
+
+def otherModel_4163_4293 : Sat.Fmla := otherModel_4163_4228 ++ otherModel_4228_4293
+
+theorem otherMap_4163_4293 : otherRefs_4163_4293.map otherInterpret = otherModel_4163_4293 := by
+  change (otherRefs_4163_4228 ++ otherRefs_4228_4293).map otherInterpret = otherModel_4163_4228 ++ otherModel_4228_4293
+  rw [List.map_append, otherMap_4163_4228, otherMap_4228_4293]
+
+theorem otherEq_4163_4293 : otherModel_4163_4293 = ThirteenPhaseSAT.other_refutation.node_4163_4293 := by
+  change otherModel_4163_4228 ++ otherModel_4228_4293 =
+    ThirteenPhaseSAT.other_refutation.node_4163_4228 ++
+      ThirteenPhaseSAT.other_refutation.node_4228_4293
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4163_4228 otherEq_4228_4293
+
+def otherRefs_4293_4358 : List (ClauseReference 130) := [
   .projected 193 56,
   .projected 193 57,
   .projected 193 58,
@@ -26177,15 +33262,22 @@ def otherReferences_4096 : List (ClauseReference 130) := [
   .projected 193 111,
   .projected 193 112,
   .projected 193 113,
-  .projected 193 114]
-
-def otherReferences_4352 : List (ClauseReference 130) := [
+  .projected 193 114,
   .projected 193 115,
   .projected 193 116,
   .projected 193 117,
   .projected 193 118,
   .projected 193 119,
-  .projected 193 120,
+  .projected 193 120]
+
+def otherModel_4293_4358 : Sat.Fmla := otherRefs_4293_4358.map otherInterpret
+
+theorem otherMap_4293_4358 : otherRefs_4293_4358.map otherInterpret = otherModel_4293_4358 := rfl
+
+theorem otherEq_4293_4358 : otherModel_4293_4358 = ThirteenPhaseSAT.other_refutation.node_4293_4358 := by
+  rfl
+
+def otherRefs_4358_4423 : List (ClauseReference 130) := [
   .projected 193 121,
   .projected 193 122,
   .projected 193 123,
@@ -26250,7 +33342,44 @@ def otherReferences_4352 : List (ClauseReference 130) := [
   .projected 194 54,
   .projected 194 55,
   .projected 194 56,
-  .projected 194 57,
+  .projected 194 57]
+
+def otherModel_4358_4423 : Sat.Fmla := otherRefs_4358_4423.map otherInterpret
+
+theorem otherMap_4358_4423 : otherRefs_4358_4423.map otherInterpret = otherModel_4358_4423 := rfl
+
+theorem otherEq_4358_4423 : otherModel_4358_4423 = ThirteenPhaseSAT.other_refutation.node_4358_4423 := by
+  rfl
+
+def otherRefs_4293_4423 : List (ClauseReference 130) := otherRefs_4293_4358 ++ otherRefs_4358_4423
+
+def otherModel_4293_4423 : Sat.Fmla := otherModel_4293_4358 ++ otherModel_4358_4423
+
+theorem otherMap_4293_4423 : otherRefs_4293_4423.map otherInterpret = otherModel_4293_4423 := by
+  change (otherRefs_4293_4358 ++ otherRefs_4358_4423).map otherInterpret = otherModel_4293_4358 ++ otherModel_4358_4423
+  rw [List.map_append, otherMap_4293_4358, otherMap_4358_4423]
+
+theorem otherEq_4293_4423 : otherModel_4293_4423 = ThirteenPhaseSAT.other_refutation.node_4293_4423 := by
+  change otherModel_4293_4358 ++ otherModel_4358_4423 =
+    ThirteenPhaseSAT.other_refutation.node_4293_4358 ++
+      ThirteenPhaseSAT.other_refutation.node_4358_4423
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4293_4358 otherEq_4358_4423
+
+def otherRefs_4163_4423 : List (ClauseReference 130) := otherRefs_4163_4293 ++ otherRefs_4293_4423
+
+def otherModel_4163_4423 : Sat.Fmla := otherModel_4163_4293 ++ otherModel_4293_4423
+
+theorem otherMap_4163_4423 : otherRefs_4163_4423.map otherInterpret = otherModel_4163_4423 := by
+  change (otherRefs_4163_4293 ++ otherRefs_4293_4423).map otherInterpret = otherModel_4163_4293 ++ otherModel_4293_4423
+  rw [List.map_append, otherMap_4163_4293, otherMap_4293_4423]
+
+theorem otherEq_4163_4423 : otherModel_4163_4423 = ThirteenPhaseSAT.other_refutation.node_4163_4423 := by
+  change otherModel_4163_4293 ++ otherModel_4293_4423 =
+    ThirteenPhaseSAT.other_refutation.node_4163_4293 ++
+      ThirteenPhaseSAT.other_refutation.node_4293_4423
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4163_4293 otherEq_4293_4423
+
+def otherRefs_4423_4488 : List (ClauseReference 130) := [
   .projected 194 58,
   .projected 194 59,
   .projected 194 60,
@@ -26315,7 +33444,16 @@ def otherReferences_4352 : List (ClauseReference 130) := [
   .projected 194 119,
   .projected 194 120,
   .projected 194 121,
-  .projected 194 122,
+  .projected 194 122]
+
+def otherModel_4423_4488 : Sat.Fmla := otherRefs_4423_4488.map otherInterpret
+
+theorem otherMap_4423_4488 : otherRefs_4423_4488.map otherInterpret = otherModel_4423_4488 := rfl
+
+theorem otherEq_4423_4488 : otherModel_4423_4488 = ThirteenPhaseSAT.other_refutation.node_4423_4488 := by
+  rfl
+
+def otherRefs_4488_4553 : List (ClauseReference 130) := [
   .projected 194 123,
   .projected 194 124,
   .projected 194 125,
@@ -26380,7 +33518,30 @@ def otherReferences_4352 : List (ClauseReference 130) := [
   .projected 195 56,
   .projected 195 57,
   .projected 195 58,
-  .projected 195 59,
+  .projected 195 59]
+
+def otherModel_4488_4553 : Sat.Fmla := otherRefs_4488_4553.map otherInterpret
+
+theorem otherMap_4488_4553 : otherRefs_4488_4553.map otherInterpret = otherModel_4488_4553 := rfl
+
+theorem otherEq_4488_4553 : otherModel_4488_4553 = ThirteenPhaseSAT.other_refutation.node_4488_4553 := by
+  rfl
+
+def otherRefs_4423_4553 : List (ClauseReference 130) := otherRefs_4423_4488 ++ otherRefs_4488_4553
+
+def otherModel_4423_4553 : Sat.Fmla := otherModel_4423_4488 ++ otherModel_4488_4553
+
+theorem otherMap_4423_4553 : otherRefs_4423_4553.map otherInterpret = otherModel_4423_4553 := by
+  change (otherRefs_4423_4488 ++ otherRefs_4488_4553).map otherInterpret = otherModel_4423_4488 ++ otherModel_4488_4553
+  rw [List.map_append, otherMap_4423_4488, otherMap_4488_4553]
+
+theorem otherEq_4423_4553 : otherModel_4423_4553 = ThirteenPhaseSAT.other_refutation.node_4423_4553 := by
+  change otherModel_4423_4488 ++ otherModel_4488_4553 =
+    ThirteenPhaseSAT.other_refutation.node_4423_4488 ++
+      ThirteenPhaseSAT.other_refutation.node_4488_4553
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4423_4488 otherEq_4488_4553
+
+def otherRefs_4553_4618 : List (ClauseReference 130) := [
   .projected 195 60,
   .projected 195 61,
   .projected 195 62,
@@ -26435,9 +33596,7 @@ def otherReferences_4352 : List (ClauseReference 130) := [
   .projected 195 111,
   .projected 195 112,
   .projected 195 113,
-  .projected 195 114]
-
-def otherReferences_4608 : List (ClauseReference 130) := [
+  .projected 195 114,
   .projected 195 115,
   .projected 195 116,
   .projected 195 117,
@@ -26447,7 +33606,16 @@ def otherReferences_4608 : List (ClauseReference 130) := [
   .projected 195 121,
   .projected 195 122,
   .projected 195 123,
-  .projected 195 124,
+  .projected 195 124]
+
+def otherModel_4553_4618 : Sat.Fmla := otherRefs_4553_4618.map otherInterpret
+
+theorem otherMap_4553_4618 : otherRefs_4553_4618.map otherInterpret = otherModel_4553_4618 := rfl
+
+theorem otherEq_4553_4618 : otherModel_4553_4618 = ThirteenPhaseSAT.other_refutation.node_4553_4618 := by
+  rfl
+
+def otherRefs_4618_4683 : List (ClauseReference 130) := [
   .projected 195 125,
   .projected 195 126,
   .projected 195 127,
@@ -26512,7 +33680,58 @@ def otherReferences_4608 : List (ClauseReference 130) := [
   .projected 196 58,
   .projected 196 59,
   .projected 196 60,
-  .projected 196 61,
+  .projected 196 61]
+
+def otherModel_4618_4683 : Sat.Fmla := otherRefs_4618_4683.map otherInterpret
+
+theorem otherMap_4618_4683 : otherRefs_4618_4683.map otherInterpret = otherModel_4618_4683 := rfl
+
+theorem otherEq_4618_4683 : otherModel_4618_4683 = ThirteenPhaseSAT.other_refutation.node_4618_4683 := by
+  rfl
+
+def otherRefs_4553_4683 : List (ClauseReference 130) := otherRefs_4553_4618 ++ otherRefs_4618_4683
+
+def otherModel_4553_4683 : Sat.Fmla := otherModel_4553_4618 ++ otherModel_4618_4683
+
+theorem otherMap_4553_4683 : otherRefs_4553_4683.map otherInterpret = otherModel_4553_4683 := by
+  change (otherRefs_4553_4618 ++ otherRefs_4618_4683).map otherInterpret = otherModel_4553_4618 ++ otherModel_4618_4683
+  rw [List.map_append, otherMap_4553_4618, otherMap_4618_4683]
+
+theorem otherEq_4553_4683 : otherModel_4553_4683 = ThirteenPhaseSAT.other_refutation.node_4553_4683 := by
+  change otherModel_4553_4618 ++ otherModel_4618_4683 =
+    ThirteenPhaseSAT.other_refutation.node_4553_4618 ++
+      ThirteenPhaseSAT.other_refutation.node_4618_4683
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4553_4618 otherEq_4618_4683
+
+def otherRefs_4423_4683 : List (ClauseReference 130) := otherRefs_4423_4553 ++ otherRefs_4553_4683
+
+def otherModel_4423_4683 : Sat.Fmla := otherModel_4423_4553 ++ otherModel_4553_4683
+
+theorem otherMap_4423_4683 : otherRefs_4423_4683.map otherInterpret = otherModel_4423_4683 := by
+  change (otherRefs_4423_4553 ++ otherRefs_4553_4683).map otherInterpret = otherModel_4423_4553 ++ otherModel_4553_4683
+  rw [List.map_append, otherMap_4423_4553, otherMap_4553_4683]
+
+theorem otherEq_4423_4683 : otherModel_4423_4683 = ThirteenPhaseSAT.other_refutation.node_4423_4683 := by
+  change otherModel_4423_4553 ++ otherModel_4553_4683 =
+    ThirteenPhaseSAT.other_refutation.node_4423_4553 ++
+      ThirteenPhaseSAT.other_refutation.node_4553_4683
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4423_4553 otherEq_4553_4683
+
+def otherRefs_4163_4683 : List (ClauseReference 130) := otherRefs_4163_4423 ++ otherRefs_4423_4683
+
+def otherModel_4163_4683 : Sat.Fmla := otherModel_4163_4423 ++ otherModel_4423_4683
+
+theorem otherMap_4163_4683 : otherRefs_4163_4683.map otherInterpret = otherModel_4163_4683 := by
+  change (otherRefs_4163_4423 ++ otherRefs_4423_4683).map otherInterpret = otherModel_4163_4423 ++ otherModel_4423_4683
+  rw [List.map_append, otherMap_4163_4423, otherMap_4423_4683]
+
+theorem otherEq_4163_4683 : otherModel_4163_4683 = ThirteenPhaseSAT.other_refutation.node_4163_4683 := by
+  change otherModel_4163_4423 ++ otherModel_4423_4683 =
+    ThirteenPhaseSAT.other_refutation.node_4163_4423 ++
+      ThirteenPhaseSAT.other_refutation.node_4423_4683
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4163_4423 otherEq_4423_4683
+
+def otherRefs_4683_4748 : List (ClauseReference 130) := [
   .projected 196 62,
   .projected 196 63,
   .projected 196 64,
@@ -26577,7 +33796,16 @@ def otherReferences_4608 : List (ClauseReference 130) := [
   .projected 196 123,
   .projected 196 124,
   .projected 196 125,
-  .projected 196 126,
+  .projected 196 126]
+
+def otherModel_4683_4748 : Sat.Fmla := otherRefs_4683_4748.map otherInterpret
+
+theorem otherMap_4683_4748 : otherRefs_4683_4748.map otherInterpret = otherModel_4683_4748 := rfl
+
+theorem otherEq_4683_4748 : otherModel_4683_4748 = ThirteenPhaseSAT.other_refutation.node_4683_4748 := by
+  rfl
+
+def otherRefs_4748_4813 : List (ClauseReference 130) := [
   .projected 196 127,
   .projected 197 0,
   .projected 197 1,
@@ -26642,7 +33870,30 @@ def otherReferences_4608 : List (ClauseReference 130) := [
   .projected 197 60,
   .projected 197 61,
   .projected 197 62,
-  .projected 197 63,
+  .projected 197 63]
+
+def otherModel_4748_4813 : Sat.Fmla := otherRefs_4748_4813.map otherInterpret
+
+theorem otherMap_4748_4813 : otherRefs_4748_4813.map otherInterpret = otherModel_4748_4813 := rfl
+
+theorem otherEq_4748_4813 : otherModel_4748_4813 = ThirteenPhaseSAT.other_refutation.node_4748_4813 := by
+  rfl
+
+def otherRefs_4683_4813 : List (ClauseReference 130) := otherRefs_4683_4748 ++ otherRefs_4748_4813
+
+def otherModel_4683_4813 : Sat.Fmla := otherModel_4683_4748 ++ otherModel_4748_4813
+
+theorem otherMap_4683_4813 : otherRefs_4683_4813.map otherInterpret = otherModel_4683_4813 := by
+  change (otherRefs_4683_4748 ++ otherRefs_4748_4813).map otherInterpret = otherModel_4683_4748 ++ otherModel_4748_4813
+  rw [List.map_append, otherMap_4683_4748, otherMap_4748_4813]
+
+theorem otherEq_4683_4813 : otherModel_4683_4813 = ThirteenPhaseSAT.other_refutation.node_4683_4813 := by
+  change otherModel_4683_4748 ++ otherModel_4748_4813 =
+    ThirteenPhaseSAT.other_refutation.node_4683_4748 ++
+      ThirteenPhaseSAT.other_refutation.node_4748_4813
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4683_4748 otherEq_4748_4813
+
+def otherRefs_4813_4878 : List (ClauseReference 130) := [
   .projected 197 64,
   .projected 197 65,
   .projected 197 66,
@@ -26693,9 +33944,7 @@ def otherReferences_4608 : List (ClauseReference 130) := [
   .projected 197 111,
   .projected 197 112,
   .projected 197 113,
-  .projected 197 114]
-
-def otherReferences_4864 : List (ClauseReference 130) := [
+  .projected 197 114,
   .projected 197 115,
   .projected 197 116,
   .projected 197 117,
@@ -26709,7 +33958,16 @@ def otherReferences_4864 : List (ClauseReference 130) := [
   .projected 197 125,
   .projected 197 126,
   .projected 197 127,
-  .projected 198 0,
+  .projected 198 0]
+
+def otherModel_4813_4878 : Sat.Fmla := otherRefs_4813_4878.map otherInterpret
+
+theorem otherMap_4813_4878 : otherRefs_4813_4878.map otherInterpret = otherModel_4813_4878 := rfl
+
+theorem otherEq_4813_4878 : otherModel_4813_4878 = ThirteenPhaseSAT.other_refutation.node_4813_4878 := by
+  rfl
+
+def otherRefs_4878_4943 : List (ClauseReference 130) := [
   .projected 198 1,
   .projected 198 2,
   .projected 198 3,
@@ -26774,7 +34032,44 @@ def otherReferences_4864 : List (ClauseReference 130) := [
   .projected 198 62,
   .projected 198 63,
   .projected 198 64,
-  .projected 198 65,
+  .projected 198 65]
+
+def otherModel_4878_4943 : Sat.Fmla := otherRefs_4878_4943.map otherInterpret
+
+theorem otherMap_4878_4943 : otherRefs_4878_4943.map otherInterpret = otherModel_4878_4943 := rfl
+
+theorem otherEq_4878_4943 : otherModel_4878_4943 = ThirteenPhaseSAT.other_refutation.node_4878_4943 := by
+  rfl
+
+def otherRefs_4813_4943 : List (ClauseReference 130) := otherRefs_4813_4878 ++ otherRefs_4878_4943
+
+def otherModel_4813_4943 : Sat.Fmla := otherModel_4813_4878 ++ otherModel_4878_4943
+
+theorem otherMap_4813_4943 : otherRefs_4813_4943.map otherInterpret = otherModel_4813_4943 := by
+  change (otherRefs_4813_4878 ++ otherRefs_4878_4943).map otherInterpret = otherModel_4813_4878 ++ otherModel_4878_4943
+  rw [List.map_append, otherMap_4813_4878, otherMap_4878_4943]
+
+theorem otherEq_4813_4943 : otherModel_4813_4943 = ThirteenPhaseSAT.other_refutation.node_4813_4943 := by
+  change otherModel_4813_4878 ++ otherModel_4878_4943 =
+    ThirteenPhaseSAT.other_refutation.node_4813_4878 ++
+      ThirteenPhaseSAT.other_refutation.node_4878_4943
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4813_4878 otherEq_4878_4943
+
+def otherRefs_4683_4943 : List (ClauseReference 130) := otherRefs_4683_4813 ++ otherRefs_4813_4943
+
+def otherModel_4683_4943 : Sat.Fmla := otherModel_4683_4813 ++ otherModel_4813_4943
+
+theorem otherMap_4683_4943 : otherRefs_4683_4943.map otherInterpret = otherModel_4683_4943 := by
+  change (otherRefs_4683_4813 ++ otherRefs_4813_4943).map otherInterpret = otherModel_4683_4813 ++ otherModel_4813_4943
+  rw [List.map_append, otherMap_4683_4813, otherMap_4813_4943]
+
+theorem otherEq_4683_4943 : otherModel_4683_4943 = ThirteenPhaseSAT.other_refutation.node_4683_4943 := by
+  change otherModel_4683_4813 ++ otherModel_4813_4943 =
+    ThirteenPhaseSAT.other_refutation.node_4683_4813 ++
+      ThirteenPhaseSAT.other_refutation.node_4813_4943
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4683_4813 otherEq_4813_4943
+
+def otherRefs_4943_5008 : List (ClauseReference 130) := [
   .projected 198 66,
   .projected 198 67,
   .projected 198 68,
@@ -26839,7 +34134,16 @@ def otherReferences_4864 : List (ClauseReference 130) := [
   .projected 198 127,
   .projected 199 0,
   .projected 199 1,
-  .projected 199 2,
+  .projected 199 2]
+
+def otherModel_4943_5008 : Sat.Fmla := otherRefs_4943_5008.map otherInterpret
+
+theorem otherMap_4943_5008 : otherRefs_4943_5008.map otherInterpret = otherModel_4943_5008 := rfl
+
+theorem otherEq_4943_5008 : otherModel_4943_5008 = ThirteenPhaseSAT.other_refutation.node_4943_5008 := by
+  rfl
+
+def otherRefs_5008_5073 : List (ClauseReference 130) := [
   .projected 199 3,
   .projected 199 4,
   .projected 199 5,
@@ -26904,7 +34208,30 @@ def otherReferences_4864 : List (ClauseReference 130) := [
   .projected 199 64,
   .projected 199 65,
   .projected 199 66,
-  .projected 199 67,
+  .projected 199 67]
+
+def otherModel_5008_5073 : Sat.Fmla := otherRefs_5008_5073.map otherInterpret
+
+theorem otherMap_5008_5073 : otherRefs_5008_5073.map otherInterpret = otherModel_5008_5073 := rfl
+
+theorem otherEq_5008_5073 : otherModel_5008_5073 = ThirteenPhaseSAT.other_refutation.node_5008_5073 := by
+  rfl
+
+def otherRefs_4943_5073 : List (ClauseReference 130) := otherRefs_4943_5008 ++ otherRefs_5008_5073
+
+def otherModel_4943_5073 : Sat.Fmla := otherModel_4943_5008 ++ otherModel_5008_5073
+
+theorem otherMap_4943_5073 : otherRefs_4943_5073.map otherInterpret = otherModel_4943_5073 := by
+  change (otherRefs_4943_5008 ++ otherRefs_5008_5073).map otherInterpret = otherModel_4943_5008 ++ otherModel_5008_5073
+  rw [List.map_append, otherMap_4943_5008, otherMap_5008_5073]
+
+theorem otherEq_4943_5073 : otherModel_4943_5073 = ThirteenPhaseSAT.other_refutation.node_4943_5073 := by
+  change otherModel_4943_5008 ++ otherModel_5008_5073 =
+    ThirteenPhaseSAT.other_refutation.node_4943_5008 ++
+      ThirteenPhaseSAT.other_refutation.node_5008_5073
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4943_5008 otherEq_5008_5073
+
+def otherRefs_5073_5138 : List (ClauseReference 130) := [
   .projected 199 68,
   .projected 199 69,
   .projected 199 70,
@@ -26951,9 +34278,7 @@ def otherReferences_4864 : List (ClauseReference 130) := [
   .projected 199 111,
   .projected 199 112,
   .projected 199 113,
-  .projected 199 114]
-
-def otherReferences_5120 : List (ClauseReference 130) := [
+  .projected 199 114,
   .projected 199 115,
   .projected 199 116,
   .projected 199 117,
@@ -26971,7 +34296,16 @@ def otherReferences_5120 : List (ClauseReference 130) := [
   .projected 200 1,
   .projected 200 2,
   .projected 200 3,
-  .projected 200 4,
+  .projected 200 4]
+
+def otherModel_5073_5138 : Sat.Fmla := otherRefs_5073_5138.map otherInterpret
+
+theorem otherMap_5073_5138 : otherRefs_5073_5138.map otherInterpret = otherModel_5073_5138 := rfl
+
+theorem otherEq_5073_5138 : otherModel_5073_5138 = ThirteenPhaseSAT.other_refutation.node_5073_5138 := by
+  rfl
+
+def otherRefs_5138_5203 : List (ClauseReference 130) := [
   .projected 200 5,
   .projected 200 6,
   .projected 200 7,
@@ -27036,7 +34370,72 @@ def otherReferences_5120 : List (ClauseReference 130) := [
   .projected 200 66,
   .projected 200 67,
   .projected 200 68,
-  .projected 200 69,
+  .projected 200 69]
+
+def otherModel_5138_5203 : Sat.Fmla := otherRefs_5138_5203.map otherInterpret
+
+theorem otherMap_5138_5203 : otherRefs_5138_5203.map otherInterpret = otherModel_5138_5203 := rfl
+
+theorem otherEq_5138_5203 : otherModel_5138_5203 = ThirteenPhaseSAT.other_refutation.node_5138_5203 := by
+  rfl
+
+def otherRefs_5073_5203 : List (ClauseReference 130) := otherRefs_5073_5138 ++ otherRefs_5138_5203
+
+def otherModel_5073_5203 : Sat.Fmla := otherModel_5073_5138 ++ otherModel_5138_5203
+
+theorem otherMap_5073_5203 : otherRefs_5073_5203.map otherInterpret = otherModel_5073_5203 := by
+  change (otherRefs_5073_5138 ++ otherRefs_5138_5203).map otherInterpret = otherModel_5073_5138 ++ otherModel_5138_5203
+  rw [List.map_append, otherMap_5073_5138, otherMap_5138_5203]
+
+theorem otherEq_5073_5203 : otherModel_5073_5203 = ThirteenPhaseSAT.other_refutation.node_5073_5203 := by
+  change otherModel_5073_5138 ++ otherModel_5138_5203 =
+    ThirteenPhaseSAT.other_refutation.node_5073_5138 ++
+      ThirteenPhaseSAT.other_refutation.node_5138_5203
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5073_5138 otherEq_5138_5203
+
+def otherRefs_4943_5203 : List (ClauseReference 130) := otherRefs_4943_5073 ++ otherRefs_5073_5203
+
+def otherModel_4943_5203 : Sat.Fmla := otherModel_4943_5073 ++ otherModel_5073_5203
+
+theorem otherMap_4943_5203 : otherRefs_4943_5203.map otherInterpret = otherModel_4943_5203 := by
+  change (otherRefs_4943_5073 ++ otherRefs_5073_5203).map otherInterpret = otherModel_4943_5073 ++ otherModel_5073_5203
+  rw [List.map_append, otherMap_4943_5073, otherMap_5073_5203]
+
+theorem otherEq_4943_5203 : otherModel_4943_5203 = ThirteenPhaseSAT.other_refutation.node_4943_5203 := by
+  change otherModel_4943_5073 ++ otherModel_5073_5203 =
+    ThirteenPhaseSAT.other_refutation.node_4943_5073 ++
+      ThirteenPhaseSAT.other_refutation.node_5073_5203
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4943_5073 otherEq_5073_5203
+
+def otherRefs_4683_5203 : List (ClauseReference 130) := otherRefs_4683_4943 ++ otherRefs_4943_5203
+
+def otherModel_4683_5203 : Sat.Fmla := otherModel_4683_4943 ++ otherModel_4943_5203
+
+theorem otherMap_4683_5203 : otherRefs_4683_5203.map otherInterpret = otherModel_4683_5203 := by
+  change (otherRefs_4683_4943 ++ otherRefs_4943_5203).map otherInterpret = otherModel_4683_4943 ++ otherModel_4943_5203
+  rw [List.map_append, otherMap_4683_4943, otherMap_4943_5203]
+
+theorem otherEq_4683_5203 : otherModel_4683_5203 = ThirteenPhaseSAT.other_refutation.node_4683_5203 := by
+  change otherModel_4683_4943 ++ otherModel_4943_5203 =
+    ThirteenPhaseSAT.other_refutation.node_4683_4943 ++
+      ThirteenPhaseSAT.other_refutation.node_4943_5203
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4683_4943 otherEq_4943_5203
+
+def otherRefs_4163_5203 : List (ClauseReference 130) := otherRefs_4163_4683 ++ otherRefs_4683_5203
+
+def otherModel_4163_5203 : Sat.Fmla := otherModel_4163_4683 ++ otherModel_4683_5203
+
+theorem otherMap_4163_5203 : otherRefs_4163_5203.map otherInterpret = otherModel_4163_5203 := by
+  change (otherRefs_4163_4683 ++ otherRefs_4683_5203).map otherInterpret = otherModel_4163_4683 ++ otherModel_4683_5203
+  rw [List.map_append, otherMap_4163_4683, otherMap_4683_5203]
+
+theorem otherEq_4163_5203 : otherModel_4163_5203 = ThirteenPhaseSAT.other_refutation.node_4163_5203 := by
+  change otherModel_4163_4683 ++ otherModel_4683_5203 =
+    ThirteenPhaseSAT.other_refutation.node_4163_4683 ++
+      ThirteenPhaseSAT.other_refutation.node_4683_5203
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4163_4683 otherEq_4683_5203
+
+def otherRefs_5203_5268 : List (ClauseReference 130) := [
   .projected 200 70,
   .projected 200 71,
   .projected 200 72,
@@ -27101,7 +34500,16 @@ def otherReferences_5120 : List (ClauseReference 130) := [
   .projected 201 3,
   .projected 201 4,
   .projected 201 5,
-  .projected 201 6,
+  .projected 201 6]
+
+def otherModel_5203_5268 : Sat.Fmla := otherRefs_5203_5268.map otherInterpret
+
+theorem otherMap_5203_5268 : otherRefs_5203_5268.map otherInterpret = otherModel_5203_5268 := rfl
+
+theorem otherEq_5203_5268 : otherModel_5203_5268 = ThirteenPhaseSAT.other_refutation.node_5203_5268 := by
+  rfl
+
+def otherRefs_5268_5333 : List (ClauseReference 130) := [
   .projected 201 7,
   .projected 201 8,
   .projected 201 9,
@@ -27166,7 +34574,30 @@ def otherReferences_5120 : List (ClauseReference 130) := [
   .projected 201 68,
   .projected 201 69,
   .projected 201 70,
-  .projected 201 71,
+  .projected 201 71]
+
+def otherModel_5268_5333 : Sat.Fmla := otherRefs_5268_5333.map otherInterpret
+
+theorem otherMap_5268_5333 : otherRefs_5268_5333.map otherInterpret = otherModel_5268_5333 := rfl
+
+theorem otherEq_5268_5333 : otherModel_5268_5333 = ThirteenPhaseSAT.other_refutation.node_5268_5333 := by
+  rfl
+
+def otherRefs_5203_5333 : List (ClauseReference 130) := otherRefs_5203_5268 ++ otherRefs_5268_5333
+
+def otherModel_5203_5333 : Sat.Fmla := otherModel_5203_5268 ++ otherModel_5268_5333
+
+theorem otherMap_5203_5333 : otherRefs_5203_5333.map otherInterpret = otherModel_5203_5333 := by
+  change (otherRefs_5203_5268 ++ otherRefs_5268_5333).map otherInterpret = otherModel_5203_5268 ++ otherModel_5268_5333
+  rw [List.map_append, otherMap_5203_5268, otherMap_5268_5333]
+
+theorem otherEq_5203_5333 : otherModel_5203_5333 = ThirteenPhaseSAT.other_refutation.node_5203_5333 := by
+  change otherModel_5203_5268 ++ otherModel_5268_5333 =
+    ThirteenPhaseSAT.other_refutation.node_5203_5268 ++
+      ThirteenPhaseSAT.other_refutation.node_5268_5333
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5203_5268 otherEq_5268_5333
+
+def otherRefs_5333_5398 : List (ClauseReference 130) := [
   .projected 201 72,
   .projected 201 73,
   .projected 201 74,
@@ -27209,9 +34640,7 @@ def otherReferences_5120 : List (ClauseReference 130) := [
   .projected 201 111,
   .projected 201 112,
   .projected 201 113,
-  .projected 201 114]
-
-def otherReferences_5376 : List (ClauseReference 130) := [
+  .projected 201 114,
   .projected 201 115,
   .projected 201 116,
   .projected 201 117,
@@ -27233,7 +34662,16 @@ def otherReferences_5376 : List (ClauseReference 130) := [
   .projected 202 5,
   .projected 202 6,
   .projected 202 7,
-  .projected 202 8,
+  .projected 202 8]
+
+def otherModel_5333_5398 : Sat.Fmla := otherRefs_5333_5398.map otherInterpret
+
+theorem otherMap_5333_5398 : otherRefs_5333_5398.map otherInterpret = otherModel_5333_5398 := rfl
+
+theorem otherEq_5333_5398 : otherModel_5333_5398 = ThirteenPhaseSAT.other_refutation.node_5333_5398 := by
+  rfl
+
+def otherRefs_5398_5463 : List (ClauseReference 130) := [
   .projected 202 9,
   .projected 202 10,
   .projected 202 11,
@@ -27298,7 +34736,44 @@ def otherReferences_5376 : List (ClauseReference 130) := [
   .projected 202 70,
   .projected 202 71,
   .projected 202 72,
-  .projected 202 73,
+  .projected 202 73]
+
+def otherModel_5398_5463 : Sat.Fmla := otherRefs_5398_5463.map otherInterpret
+
+theorem otherMap_5398_5463 : otherRefs_5398_5463.map otherInterpret = otherModel_5398_5463 := rfl
+
+theorem otherEq_5398_5463 : otherModel_5398_5463 = ThirteenPhaseSAT.other_refutation.node_5398_5463 := by
+  rfl
+
+def otherRefs_5333_5463 : List (ClauseReference 130) := otherRefs_5333_5398 ++ otherRefs_5398_5463
+
+def otherModel_5333_5463 : Sat.Fmla := otherModel_5333_5398 ++ otherModel_5398_5463
+
+theorem otherMap_5333_5463 : otherRefs_5333_5463.map otherInterpret = otherModel_5333_5463 := by
+  change (otherRefs_5333_5398 ++ otherRefs_5398_5463).map otherInterpret = otherModel_5333_5398 ++ otherModel_5398_5463
+  rw [List.map_append, otherMap_5333_5398, otherMap_5398_5463]
+
+theorem otherEq_5333_5463 : otherModel_5333_5463 = ThirteenPhaseSAT.other_refutation.node_5333_5463 := by
+  change otherModel_5333_5398 ++ otherModel_5398_5463 =
+    ThirteenPhaseSAT.other_refutation.node_5333_5398 ++
+      ThirteenPhaseSAT.other_refutation.node_5398_5463
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5333_5398 otherEq_5398_5463
+
+def otherRefs_5203_5463 : List (ClauseReference 130) := otherRefs_5203_5333 ++ otherRefs_5333_5463
+
+def otherModel_5203_5463 : Sat.Fmla := otherModel_5203_5333 ++ otherModel_5333_5463
+
+theorem otherMap_5203_5463 : otherRefs_5203_5463.map otherInterpret = otherModel_5203_5463 := by
+  change (otherRefs_5203_5333 ++ otherRefs_5333_5463).map otherInterpret = otherModel_5203_5333 ++ otherModel_5333_5463
+  rw [List.map_append, otherMap_5203_5333, otherMap_5333_5463]
+
+theorem otherEq_5203_5463 : otherModel_5203_5463 = ThirteenPhaseSAT.other_refutation.node_5203_5463 := by
+  change otherModel_5203_5333 ++ otherModel_5333_5463 =
+    ThirteenPhaseSAT.other_refutation.node_5203_5333 ++
+      ThirteenPhaseSAT.other_refutation.node_5333_5463
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5203_5333 otherEq_5333_5463
+
+def otherRefs_5463_5528 : List (ClauseReference 130) := [
   .projected 202 74,
   .projected 202 75,
   .projected 202 76,
@@ -27363,7 +34838,16 @@ def otherReferences_5376 : List (ClauseReference 130) := [
   .projected 203 7,
   .projected 203 8,
   .projected 203 9,
-  .projected 203 10,
+  .projected 203 10]
+
+def otherModel_5463_5528 : Sat.Fmla := otherRefs_5463_5528.map otherInterpret
+
+theorem otherMap_5463_5528 : otherRefs_5463_5528.map otherInterpret = otherModel_5463_5528 := rfl
+
+theorem otherEq_5463_5528 : otherModel_5463_5528 = ThirteenPhaseSAT.other_refutation.node_5463_5528 := by
+  rfl
+
+def otherRefs_5528_5593 : List (ClauseReference 130) := [
   .projected 203 11,
   .projected 203 12,
   .projected 203 13,
@@ -27428,7 +34912,30 @@ def otherReferences_5376 : List (ClauseReference 130) := [
   .projected 203 72,
   .projected 203 73,
   .projected 203 74,
-  .projected 203 75,
+  .projected 203 75]
+
+def otherModel_5528_5593 : Sat.Fmla := otherRefs_5528_5593.map otherInterpret
+
+theorem otherMap_5528_5593 : otherRefs_5528_5593.map otherInterpret = otherModel_5528_5593 := rfl
+
+theorem otherEq_5528_5593 : otherModel_5528_5593 = ThirteenPhaseSAT.other_refutation.node_5528_5593 := by
+  rfl
+
+def otherRefs_5463_5593 : List (ClauseReference 130) := otherRefs_5463_5528 ++ otherRefs_5528_5593
+
+def otherModel_5463_5593 : Sat.Fmla := otherModel_5463_5528 ++ otherModel_5528_5593
+
+theorem otherMap_5463_5593 : otherRefs_5463_5593.map otherInterpret = otherModel_5463_5593 := by
+  change (otherRefs_5463_5528 ++ otherRefs_5528_5593).map otherInterpret = otherModel_5463_5528 ++ otherModel_5528_5593
+  rw [List.map_append, otherMap_5463_5528, otherMap_5528_5593]
+
+theorem otherEq_5463_5593 : otherModel_5463_5593 = ThirteenPhaseSAT.other_refutation.node_5463_5593 := by
+  change otherModel_5463_5528 ++ otherModel_5528_5593 =
+    ThirteenPhaseSAT.other_refutation.node_5463_5528 ++
+      ThirteenPhaseSAT.other_refutation.node_5528_5593
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5463_5528 otherEq_5528_5593
+
+def otherRefs_5593_5658 : List (ClauseReference 130) := [
   .projected 203 76,
   .projected 203 77,
   .projected 203 78,
@@ -27467,9 +34974,7 @@ def otherReferences_5376 : List (ClauseReference 130) := [
   .cover 8,
   .cover 9,
   .cover 10,
-  .cover 11]
-
-def otherReferences_5632 : List (ClauseReference 130) := [
+  .cover 11,
   .cover 12,
   .cover 13,
   .cover 14,
@@ -27495,7 +35000,16 @@ def otherReferences_5632 : List (ClauseReference 130) := [
   .cover 34,
   .cover 35,
   .cover 36,
-  .cover 37,
+  .cover 37]
+
+def otherModel_5593_5658 : Sat.Fmla := otherRefs_5593_5658.map otherInterpret
+
+theorem otherMap_5593_5658 : otherRefs_5593_5658.map otherInterpret = otherModel_5593_5658 := rfl
+
+theorem otherEq_5593_5658 : otherModel_5593_5658 = ThirteenPhaseSAT.other_refutation.node_5593_5658 := by
+  rfl
+
+def otherRefs_5658_5723 : List (ClauseReference 130) := [
   .cover 38,
   .cover 39,
   .cover 40,
@@ -27560,7 +35074,58 @@ def otherReferences_5632 : List (ClauseReference 130) := [
   .cover 99,
   .cover 100,
   .cover 101,
-  .cover 102,
+  .cover 102]
+
+def otherModel_5658_5723 : Sat.Fmla := otherRefs_5658_5723.map otherInterpret
+
+theorem otherMap_5658_5723 : otherRefs_5658_5723.map otherInterpret = otherModel_5658_5723 := rfl
+
+theorem otherEq_5658_5723 : otherModel_5658_5723 = ThirteenPhaseSAT.other_refutation.node_5658_5723 := by
+  rfl
+
+def otherRefs_5593_5723 : List (ClauseReference 130) := otherRefs_5593_5658 ++ otherRefs_5658_5723
+
+def otherModel_5593_5723 : Sat.Fmla := otherModel_5593_5658 ++ otherModel_5658_5723
+
+theorem otherMap_5593_5723 : otherRefs_5593_5723.map otherInterpret = otherModel_5593_5723 := by
+  change (otherRefs_5593_5658 ++ otherRefs_5658_5723).map otherInterpret = otherModel_5593_5658 ++ otherModel_5658_5723
+  rw [List.map_append, otherMap_5593_5658, otherMap_5658_5723]
+
+theorem otherEq_5593_5723 : otherModel_5593_5723 = ThirteenPhaseSAT.other_refutation.node_5593_5723 := by
+  change otherModel_5593_5658 ++ otherModel_5658_5723 =
+    ThirteenPhaseSAT.other_refutation.node_5593_5658 ++
+      ThirteenPhaseSAT.other_refutation.node_5658_5723
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5593_5658 otherEq_5658_5723
+
+def otherRefs_5463_5723 : List (ClauseReference 130) := otherRefs_5463_5593 ++ otherRefs_5593_5723
+
+def otherModel_5463_5723 : Sat.Fmla := otherModel_5463_5593 ++ otherModel_5593_5723
+
+theorem otherMap_5463_5723 : otherRefs_5463_5723.map otherInterpret = otherModel_5463_5723 := by
+  change (otherRefs_5463_5593 ++ otherRefs_5593_5723).map otherInterpret = otherModel_5463_5593 ++ otherModel_5593_5723
+  rw [List.map_append, otherMap_5463_5593, otherMap_5593_5723]
+
+theorem otherEq_5463_5723 : otherModel_5463_5723 = ThirteenPhaseSAT.other_refutation.node_5463_5723 := by
+  change otherModel_5463_5593 ++ otherModel_5593_5723 =
+    ThirteenPhaseSAT.other_refutation.node_5463_5593 ++
+      ThirteenPhaseSAT.other_refutation.node_5593_5723
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5463_5593 otherEq_5593_5723
+
+def otherRefs_5203_5723 : List (ClauseReference 130) := otherRefs_5203_5463 ++ otherRefs_5463_5723
+
+def otherModel_5203_5723 : Sat.Fmla := otherModel_5203_5463 ++ otherModel_5463_5723
+
+theorem otherMap_5203_5723 : otherRefs_5203_5723.map otherInterpret = otherModel_5203_5723 := by
+  change (otherRefs_5203_5463 ++ otherRefs_5463_5723).map otherInterpret = otherModel_5203_5463 ++ otherModel_5463_5723
+  rw [List.map_append, otherMap_5203_5463, otherMap_5463_5723]
+
+theorem otherEq_5203_5723 : otherModel_5203_5723 = ThirteenPhaseSAT.other_refutation.node_5203_5723 := by
+  change otherModel_5203_5463 ++ otherModel_5463_5723 =
+    ThirteenPhaseSAT.other_refutation.node_5203_5463 ++
+      ThirteenPhaseSAT.other_refutation.node_5463_5723
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5203_5463 otherEq_5463_5723
+
+def otherRefs_5723_5788 : List (ClauseReference 130) := [
   .cover 103,
   .cover 104,
   .cover 105,
@@ -27625,7 +35190,16 @@ def otherReferences_5632 : List (ClauseReference 130) := [
   .counter 56,
   .counter 57,
   .counter 58,
-  .counter 59,
+  .counter 59]
+
+def otherModel_5723_5788 : Sat.Fmla := otherRefs_5723_5788.map otherInterpret
+
+theorem otherMap_5723_5788 : otherRefs_5723_5788.map otherInterpret = otherModel_5723_5788 := rfl
+
+theorem otherEq_5723_5788 : otherModel_5723_5788 = ThirteenPhaseSAT.other_refutation.node_5723_5788 := by
+  rfl
+
+def otherRefs_5788_5853 : List (ClauseReference 130) := [
   .counter 61,
   .counter 62,
   .counter 63,
@@ -27690,7 +35264,30 @@ def otherReferences_5632 : List (ClauseReference 130) := [
   .counter 127,
   .counter 129,
   .counter 130,
-  .counter 131,
+  .counter 131]
+
+def otherModel_5788_5853 : Sat.Fmla := otherRefs_5788_5853.map otherInterpret
+
+theorem otherMap_5788_5853 : otherRefs_5788_5853.map otherInterpret = otherModel_5788_5853 := rfl
+
+theorem otherEq_5788_5853 : otherModel_5788_5853 = ThirteenPhaseSAT.other_refutation.node_5788_5853 := by
+  rfl
+
+def otherRefs_5723_5853 : List (ClauseReference 130) := otherRefs_5723_5788 ++ otherRefs_5788_5853
+
+def otherModel_5723_5853 : Sat.Fmla := otherModel_5723_5788 ++ otherModel_5788_5853
+
+theorem otherMap_5723_5853 : otherRefs_5723_5853.map otherInterpret = otherModel_5723_5853 := by
+  change (otherRefs_5723_5788 ++ otherRefs_5788_5853).map otherInterpret = otherModel_5723_5788 ++ otherModel_5788_5853
+  rw [List.map_append, otherMap_5723_5788, otherMap_5788_5853]
+
+theorem otherEq_5723_5853 : otherModel_5723_5853 = ThirteenPhaseSAT.other_refutation.node_5723_5853 := by
+  change otherModel_5723_5788 ++ otherModel_5788_5853 =
+    ThirteenPhaseSAT.other_refutation.node_5723_5788 ++
+      ThirteenPhaseSAT.other_refutation.node_5788_5853
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5723_5788 otherEq_5788_5853
+
+def otherRefs_5853_5918 : List (ClauseReference 130) := [
   .counter 132,
   .counter 133,
   .counter 134,
@@ -27725,9 +35322,7 @@ def otherReferences_5632 : List (ClauseReference 130) := [
   .counter 164,
   .counter 165,
   .counter 166,
-  .counter 167]
-
-def otherReferences_5888 : List (ClauseReference 130) := [
+  .counter 167,
   .counter 168,
   .counter 169,
   .counter 170,
@@ -27757,7 +35352,16 @@ def otherReferences_5888 : List (ClauseReference 130) := [
   .counter 195,
   .counter 196,
   .counter 197,
-  .counter 198,
+  .counter 198]
+
+def otherModel_5853_5918 : Sat.Fmla := otherRefs_5853_5918.map otherInterpret
+
+theorem otherMap_5853_5918 : otherRefs_5853_5918.map otherInterpret = otherModel_5853_5918 := rfl
+
+theorem otherEq_5853_5918 : otherModel_5853_5918 = ThirteenPhaseSAT.other_refutation.node_5853_5918 := by
+  rfl
+
+def otherRefs_5918_5983 : List (ClauseReference 130) := [
   .counter 199,
   .counter 201,
   .counter 202,
@@ -27822,7 +35426,44 @@ def otherReferences_5888 : List (ClauseReference 130) := [
   .counter 263,
   .counter 264,
   .counter 265,
-  .counter 266,
+  .counter 266]
+
+def otherModel_5918_5983 : Sat.Fmla := otherRefs_5918_5983.map otherInterpret
+
+theorem otherMap_5918_5983 : otherRefs_5918_5983.map otherInterpret = otherModel_5918_5983 := rfl
+
+theorem otherEq_5918_5983 : otherModel_5918_5983 = ThirteenPhaseSAT.other_refutation.node_5918_5983 := by
+  rfl
+
+def otherRefs_5853_5983 : List (ClauseReference 130) := otherRefs_5853_5918 ++ otherRefs_5918_5983
+
+def otherModel_5853_5983 : Sat.Fmla := otherModel_5853_5918 ++ otherModel_5918_5983
+
+theorem otherMap_5853_5983 : otherRefs_5853_5983.map otherInterpret = otherModel_5853_5983 := by
+  change (otherRefs_5853_5918 ++ otherRefs_5918_5983).map otherInterpret = otherModel_5853_5918 ++ otherModel_5918_5983
+  rw [List.map_append, otherMap_5853_5918, otherMap_5918_5983]
+
+theorem otherEq_5853_5983 : otherModel_5853_5983 = ThirteenPhaseSAT.other_refutation.node_5853_5983 := by
+  change otherModel_5853_5918 ++ otherModel_5918_5983 =
+    ThirteenPhaseSAT.other_refutation.node_5853_5918 ++
+      ThirteenPhaseSAT.other_refutation.node_5918_5983
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5853_5918 otherEq_5918_5983
+
+def otherRefs_5723_5983 : List (ClauseReference 130) := otherRefs_5723_5853 ++ otherRefs_5853_5983
+
+def otherModel_5723_5983 : Sat.Fmla := otherModel_5723_5853 ++ otherModel_5853_5983
+
+theorem otherMap_5723_5983 : otherRefs_5723_5983.map otherInterpret = otherModel_5723_5983 := by
+  change (otherRefs_5723_5853 ++ otherRefs_5853_5983).map otherInterpret = otherModel_5723_5853 ++ otherModel_5853_5983
+  rw [List.map_append, otherMap_5723_5853, otherMap_5853_5983]
+
+theorem otherEq_5723_5983 : otherModel_5723_5983 = ThirteenPhaseSAT.other_refutation.node_5723_5983 := by
+  change otherModel_5723_5853 ++ otherModel_5853_5983 =
+    ThirteenPhaseSAT.other_refutation.node_5723_5853 ++
+      ThirteenPhaseSAT.other_refutation.node_5853_5983
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5723_5853 otherEq_5853_5983
+
+def otherRefs_5983_6048 : List (ClauseReference 130) := [
   .counter 267,
   .counter 268,
   .counter 269,
@@ -27887,7 +35528,16 @@ def otherReferences_5888 : List (ClauseReference 130) := [
   .counter 329,
   .counter 330,
   .counter 331,
-  .counter 332,
+  .counter 332]
+
+def otherModel_5983_6048 : Sat.Fmla := otherRefs_5983_6048.map otherInterpret
+
+theorem otherMap_5983_6048 : otherRefs_5983_6048.map otherInterpret = otherModel_5983_6048 := rfl
+
+theorem otherEq_5983_6048 : otherModel_5983_6048 = ThirteenPhaseSAT.other_refutation.node_5983_6048 := by
+  rfl
+
+def otherRefs_6048_6113 : List (ClauseReference 130) := [
   .counter 333,
   .counter 334,
   .counter 335,
@@ -27952,7 +35602,30 @@ def otherReferences_5888 : List (ClauseReference 130) := [
   .counter 394,
   .counter 395,
   .counter 396,
-  .counter 397,
+  .counter 397]
+
+def otherModel_6048_6113 : Sat.Fmla := otherRefs_6048_6113.map otherInterpret
+
+theorem otherMap_6048_6113 : otherRefs_6048_6113.map otherInterpret = otherModel_6048_6113 := rfl
+
+theorem otherEq_6048_6113 : otherModel_6048_6113 = ThirteenPhaseSAT.other_refutation.node_6048_6113 := by
+  rfl
+
+def otherRefs_5983_6113 : List (ClauseReference 130) := otherRefs_5983_6048 ++ otherRefs_6048_6113
+
+def otherModel_5983_6113 : Sat.Fmla := otherModel_5983_6048 ++ otherModel_6048_6113
+
+theorem otherMap_5983_6113 : otherRefs_5983_6113.map otherInterpret = otherModel_5983_6113 := by
+  change (otherRefs_5983_6048 ++ otherRefs_6048_6113).map otherInterpret = otherModel_5983_6048 ++ otherModel_6048_6113
+  rw [List.map_append, otherMap_5983_6048, otherMap_6048_6113]
+
+theorem otherEq_5983_6113 : otherModel_5983_6113 = ThirteenPhaseSAT.other_refutation.node_5983_6113 := by
+  change otherModel_5983_6048 ++ otherModel_6048_6113 =
+    ThirteenPhaseSAT.other_refutation.node_5983_6048 ++
+      ThirteenPhaseSAT.other_refutation.node_6048_6113
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5983_6048 otherEq_6048_6113
+
+def otherRefs_6113_6178 : List (ClauseReference 130) := [
   .counter 398,
   .counter 399,
   .counter 400,
@@ -27983,9 +35656,7 @@ def otherReferences_5888 : List (ClauseReference 130) := [
   .counter 425,
   .counter 426,
   .counter 427,
-  .counter 428]
-
-def otherReferences_6144 : List (ClauseReference 130) := [
+  .counter 428,
   .counter 429,
   .counter 430,
   .counter 431,
@@ -28019,7 +35690,16 @@ def otherReferences_6144 : List (ClauseReference 130) := [
   .counter 459,
   .counter 461,
   .counter 462,
-  .counter 463,
+  .counter 463]
+
+def otherModel_6113_6178 : Sat.Fmla := otherRefs_6113_6178.map otherInterpret
+
+theorem otherMap_6113_6178 : otherRefs_6113_6178.map otherInterpret = otherModel_6113_6178 := rfl
+
+theorem otherEq_6113_6178 : otherModel_6113_6178 = ThirteenPhaseSAT.other_refutation.node_6113_6178 := by
+  rfl
+
+def otherRefs_6178_6244 : List (ClauseReference 130) := [
   .counter 464,
   .counter 465,
   .counter 466,
@@ -28085,7 +35765,86 @@ def otherReferences_6144 : List (ClauseReference 130) := [
   .counter 528,
   .counter 529,
   .counter 530,
-  .counter 531,
+  .counter 531]
+
+def otherModel_6178_6244 : Sat.Fmla := otherRefs_6178_6244.map otherInterpret
+
+theorem otherMap_6178_6244 : otherRefs_6178_6244.map otherInterpret = otherModel_6178_6244 := rfl
+
+theorem otherEq_6178_6244 : otherModel_6178_6244 = ThirteenPhaseSAT.other_refutation.node_6178_6244 := by
+  rfl
+
+def otherRefs_6113_6244 : List (ClauseReference 130) := otherRefs_6113_6178 ++ otherRefs_6178_6244
+
+def otherModel_6113_6244 : Sat.Fmla := otherModel_6113_6178 ++ otherModel_6178_6244
+
+theorem otherMap_6113_6244 : otherRefs_6113_6244.map otherInterpret = otherModel_6113_6244 := by
+  change (otherRefs_6113_6178 ++ otherRefs_6178_6244).map otherInterpret = otherModel_6113_6178 ++ otherModel_6178_6244
+  rw [List.map_append, otherMap_6113_6178, otherMap_6178_6244]
+
+theorem otherEq_6113_6244 : otherModel_6113_6244 = ThirteenPhaseSAT.other_refutation.node_6113_6244 := by
+  change otherModel_6113_6178 ++ otherModel_6178_6244 =
+    ThirteenPhaseSAT.other_refutation.node_6113_6178 ++
+      ThirteenPhaseSAT.other_refutation.node_6178_6244
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6113_6178 otherEq_6178_6244
+
+def otherRefs_5983_6244 : List (ClauseReference 130) := otherRefs_5983_6113 ++ otherRefs_6113_6244
+
+def otherModel_5983_6244 : Sat.Fmla := otherModel_5983_6113 ++ otherModel_6113_6244
+
+theorem otherMap_5983_6244 : otherRefs_5983_6244.map otherInterpret = otherModel_5983_6244 := by
+  change (otherRefs_5983_6113 ++ otherRefs_6113_6244).map otherInterpret = otherModel_5983_6113 ++ otherModel_6113_6244
+  rw [List.map_append, otherMap_5983_6113, otherMap_6113_6244]
+
+theorem otherEq_5983_6244 : otherModel_5983_6244 = ThirteenPhaseSAT.other_refutation.node_5983_6244 := by
+  change otherModel_5983_6113 ++ otherModel_6113_6244 =
+    ThirteenPhaseSAT.other_refutation.node_5983_6113 ++
+      ThirteenPhaseSAT.other_refutation.node_6113_6244
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5983_6113 otherEq_6113_6244
+
+def otherRefs_5723_6244 : List (ClauseReference 130) := otherRefs_5723_5983 ++ otherRefs_5983_6244
+
+def otherModel_5723_6244 : Sat.Fmla := otherModel_5723_5983 ++ otherModel_5983_6244
+
+theorem otherMap_5723_6244 : otherRefs_5723_6244.map otherInterpret = otherModel_5723_6244 := by
+  change (otherRefs_5723_5983 ++ otherRefs_5983_6244).map otherInterpret = otherModel_5723_5983 ++ otherModel_5983_6244
+  rw [List.map_append, otherMap_5723_5983, otherMap_5983_6244]
+
+theorem otherEq_5723_6244 : otherModel_5723_6244 = ThirteenPhaseSAT.other_refutation.node_5723_6244 := by
+  change otherModel_5723_5983 ++ otherModel_5983_6244 =
+    ThirteenPhaseSAT.other_refutation.node_5723_5983 ++
+      ThirteenPhaseSAT.other_refutation.node_5983_6244
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5723_5983 otherEq_5983_6244
+
+def otherRefs_5203_6244 : List (ClauseReference 130) := otherRefs_5203_5723 ++ otherRefs_5723_6244
+
+def otherModel_5203_6244 : Sat.Fmla := otherModel_5203_5723 ++ otherModel_5723_6244
+
+theorem otherMap_5203_6244 : otherRefs_5203_6244.map otherInterpret = otherModel_5203_6244 := by
+  change (otherRefs_5203_5723 ++ otherRefs_5723_6244).map otherInterpret = otherModel_5203_5723 ++ otherModel_5723_6244
+  rw [List.map_append, otherMap_5203_5723, otherMap_5723_6244]
+
+theorem otherEq_5203_6244 : otherModel_5203_6244 = ThirteenPhaseSAT.other_refutation.node_5203_6244 := by
+  change otherModel_5203_5723 ++ otherModel_5723_6244 =
+    ThirteenPhaseSAT.other_refutation.node_5203_5723 ++
+      ThirteenPhaseSAT.other_refutation.node_5723_6244
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_5203_5723 otherEq_5723_6244
+
+def otherRefs_4163_6244 : List (ClauseReference 130) := otherRefs_4163_5203 ++ otherRefs_5203_6244
+
+def otherModel_4163_6244 : Sat.Fmla := otherModel_4163_5203 ++ otherModel_5203_6244
+
+theorem otherMap_4163_6244 : otherRefs_4163_6244.map otherInterpret = otherModel_4163_6244 := by
+  change (otherRefs_4163_5203 ++ otherRefs_5203_6244).map otherInterpret = otherModel_4163_5203 ++ otherModel_5203_6244
+  rw [List.map_append, otherMap_4163_5203, otherMap_5203_6244]
+
+theorem otherEq_4163_6244 : otherModel_4163_6244 = ThirteenPhaseSAT.other_refutation.node_4163_6244 := by
+  change otherModel_4163_5203 ++ otherModel_5203_6244 =
+    ThirteenPhaseSAT.other_refutation.node_4163_5203 ++
+      ThirteenPhaseSAT.other_refutation.node_5203_6244
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4163_5203 otherEq_5203_6244
+
+def otherRefs_6244_6309 : List (ClauseReference 130) := [
   .counter 532,
   .counter 533,
   .counter 534,
@@ -28150,7 +35909,16 @@ def otherReferences_6144 : List (ClauseReference 130) := [
   .counter 594,
   .counter 595,
   .counter 596,
-  .counter 597,
+  .counter 597]
+
+def otherModel_6244_6309 : Sat.Fmla := otherRefs_6244_6309.map otherInterpret
+
+theorem otherMap_6244_6309 : otherRefs_6244_6309.map otherInterpret = otherModel_6244_6309 := rfl
+
+theorem otherEq_6244_6309 : otherModel_6244_6309 = ThirteenPhaseSAT.other_refutation.node_6244_6309 := by
+  rfl
+
+def otherRefs_6309_6374 : List (ClauseReference 130) := [
   .counter 598,
   .counter 599,
   .counter 600,
@@ -28215,7 +35983,30 @@ def otherReferences_6144 : List (ClauseReference 130) := [
   .counter 660,
   .counter 661,
   .counter 662,
-  .counter 663,
+  .counter 663]
+
+def otherModel_6309_6374 : Sat.Fmla := otherRefs_6309_6374.map otherInterpret
+
+theorem otherMap_6309_6374 : otherRefs_6309_6374.map otherInterpret = otherModel_6309_6374 := rfl
+
+theorem otherEq_6309_6374 : otherModel_6309_6374 = ThirteenPhaseSAT.other_refutation.node_6309_6374 := by
+  rfl
+
+def otherRefs_6244_6374 : List (ClauseReference 130) := otherRefs_6244_6309 ++ otherRefs_6309_6374
+
+def otherModel_6244_6374 : Sat.Fmla := otherModel_6244_6309 ++ otherModel_6309_6374
+
+theorem otherMap_6244_6374 : otherRefs_6244_6374.map otherInterpret = otherModel_6244_6374 := by
+  change (otherRefs_6244_6309 ++ otherRefs_6309_6374).map otherInterpret = otherModel_6244_6309 ++ otherModel_6309_6374
+  rw [List.map_append, otherMap_6244_6309, otherMap_6309_6374]
+
+theorem otherEq_6244_6374 : otherModel_6244_6374 = ThirteenPhaseSAT.other_refutation.node_6244_6374 := by
+  change otherModel_6244_6309 ++ otherModel_6309_6374 =
+    ThirteenPhaseSAT.other_refutation.node_6244_6309 ++
+      ThirteenPhaseSAT.other_refutation.node_6309_6374
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6244_6309 otherEq_6309_6374
+
+def otherRefs_6374_6439 : List (ClauseReference 130) := [
   .counter 664,
   .counter 665,
   .counter 666,
@@ -28241,9 +36032,7 @@ def otherReferences_6144 : List (ClauseReference 130) := [
   .counter 686,
   .counter 687,
   .counter 688,
-  .counter 689]
-
-def otherReferences_6400 : List (ClauseReference 130) := [
+  .counter 689,
   .counter 690,
   .counter 691,
   .counter 692,
@@ -28282,7 +36071,16 @@ def otherReferences_6400 : List (ClauseReference 130) := [
   .counter 726,
   .counter 727,
   .counter 728,
-  .counter 729,
+  .counter 729]
+
+def otherModel_6374_6439 : Sat.Fmla := otherRefs_6374_6439.map otherInterpret
+
+theorem otherMap_6374_6439 : otherRefs_6374_6439.map otherInterpret = otherModel_6374_6439 := rfl
+
+theorem otherEq_6374_6439 : otherModel_6374_6439 = ThirteenPhaseSAT.other_refutation.node_6374_6439 := by
+  rfl
+
+def otherRefs_6439_6504 : List (ClauseReference 130) := [
   .counter 730,
   .counter 731,
   .counter 732,
@@ -28347,7 +36145,44 @@ def otherReferences_6400 : List (ClauseReference 130) := [
   .counter 791,
   .counter 792,
   .counter 793,
-  .counter 794,
+  .counter 794]
+
+def otherModel_6439_6504 : Sat.Fmla := otherRefs_6439_6504.map otherInterpret
+
+theorem otherMap_6439_6504 : otherRefs_6439_6504.map otherInterpret = otherModel_6439_6504 := rfl
+
+theorem otherEq_6439_6504 : otherModel_6439_6504 = ThirteenPhaseSAT.other_refutation.node_6439_6504 := by
+  rfl
+
+def otherRefs_6374_6504 : List (ClauseReference 130) := otherRefs_6374_6439 ++ otherRefs_6439_6504
+
+def otherModel_6374_6504 : Sat.Fmla := otherModel_6374_6439 ++ otherModel_6439_6504
+
+theorem otherMap_6374_6504 : otherRefs_6374_6504.map otherInterpret = otherModel_6374_6504 := by
+  change (otherRefs_6374_6439 ++ otherRefs_6439_6504).map otherInterpret = otherModel_6374_6439 ++ otherModel_6439_6504
+  rw [List.map_append, otherMap_6374_6439, otherMap_6439_6504]
+
+theorem otherEq_6374_6504 : otherModel_6374_6504 = ThirteenPhaseSAT.other_refutation.node_6374_6504 := by
+  change otherModel_6374_6439 ++ otherModel_6439_6504 =
+    ThirteenPhaseSAT.other_refutation.node_6374_6439 ++
+      ThirteenPhaseSAT.other_refutation.node_6439_6504
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6374_6439 otherEq_6439_6504
+
+def otherRefs_6244_6504 : List (ClauseReference 130) := otherRefs_6244_6374 ++ otherRefs_6374_6504
+
+def otherModel_6244_6504 : Sat.Fmla := otherModel_6244_6374 ++ otherModel_6374_6504
+
+theorem otherMap_6244_6504 : otherRefs_6244_6504.map otherInterpret = otherModel_6244_6504 := by
+  change (otherRefs_6244_6374 ++ otherRefs_6374_6504).map otherInterpret = otherModel_6244_6374 ++ otherModel_6374_6504
+  rw [List.map_append, otherMap_6244_6374, otherMap_6374_6504]
+
+theorem otherEq_6244_6504 : otherModel_6244_6504 = ThirteenPhaseSAT.other_refutation.node_6244_6504 := by
+  change otherModel_6244_6374 ++ otherModel_6374_6504 =
+    ThirteenPhaseSAT.other_refutation.node_6244_6374 ++
+      ThirteenPhaseSAT.other_refutation.node_6374_6504
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6244_6374 otherEq_6374_6504
+
+def otherRefs_6504_6569 : List (ClauseReference 130) := [
   .counter 795,
   .counter 796,
   .counter 797,
@@ -28412,7 +36247,16 @@ def otherReferences_6400 : List (ClauseReference 130) := [
   .counter 856,
   .counter 857,
   .counter 858,
-  .counter 859,
+  .counter 859]
+
+def otherModel_6504_6569 : Sat.Fmla := otherRefs_6504_6569.map otherInterpret
+
+theorem otherMap_6504_6569 : otherRefs_6504_6569.map otherInterpret = otherModel_6504_6569 := rfl
+
+theorem otherEq_6504_6569 : otherModel_6504_6569 = ThirteenPhaseSAT.other_refutation.node_6504_6569 := by
+  rfl
+
+def otherRefs_6569_6634 : List (ClauseReference 130) := [
   .counter 860,
   .counter 861,
   .counter 862,
@@ -28477,7 +36321,30 @@ def otherReferences_6400 : List (ClauseReference 130) := [
   .counter 921,
   .counter 922,
   .counter 923,
-  .counter 924,
+  .counter 924]
+
+def otherModel_6569_6634 : Sat.Fmla := otherRefs_6569_6634.map otherInterpret
+
+theorem otherMap_6569_6634 : otherRefs_6569_6634.map otherInterpret = otherModel_6569_6634 := rfl
+
+theorem otherEq_6569_6634 : otherModel_6569_6634 = ThirteenPhaseSAT.other_refutation.node_6569_6634 := by
+  rfl
+
+def otherRefs_6504_6634 : List (ClauseReference 130) := otherRefs_6504_6569 ++ otherRefs_6569_6634
+
+def otherModel_6504_6634 : Sat.Fmla := otherModel_6504_6569 ++ otherModel_6569_6634
+
+theorem otherMap_6504_6634 : otherRefs_6504_6634.map otherInterpret = otherModel_6504_6634 := by
+  change (otherRefs_6504_6569 ++ otherRefs_6569_6634).map otherInterpret = otherModel_6504_6569 ++ otherModel_6569_6634
+  rw [List.map_append, otherMap_6504_6569, otherMap_6569_6634]
+
+theorem otherEq_6504_6634 : otherModel_6504_6634 = ThirteenPhaseSAT.other_refutation.node_6504_6634 := by
+  change otherModel_6504_6569 ++ otherModel_6569_6634 =
+    ThirteenPhaseSAT.other_refutation.node_6504_6569 ++
+      ThirteenPhaseSAT.other_refutation.node_6569_6634
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6504_6569 otherEq_6569_6634
+
+def otherRefs_6634_6699 : List (ClauseReference 130) := [
   .counter 925,
   .counter 926,
   .counter 927,
@@ -28499,9 +36366,7 @@ def otherReferences_6400 : List (ClauseReference 130) := [
   .counter 943,
   .counter 944,
   .counter 945,
-  .counter 946]
-
-def otherReferences_6656 : List (ClauseReference 130) := [
+  .counter 946,
   .counter 947,
   .counter 948,
   .counter 949,
@@ -28544,7 +36409,16 @@ def otherReferences_6656 : List (ClauseReference 130) := [
   .counter 986,
   .counter 987,
   .counter 988,
-  .counter 989,
+  .counter 989]
+
+def otherModel_6634_6699 : Sat.Fmla := otherRefs_6634_6699.map otherInterpret
+
+theorem otherMap_6634_6699 : otherRefs_6634_6699.map otherInterpret = otherModel_6634_6699 := rfl
+
+theorem otherEq_6634_6699 : otherModel_6634_6699 = ThirteenPhaseSAT.other_refutation.node_6634_6699 := by
+  rfl
+
+def otherRefs_6699_6764 : List (ClauseReference 130) := [
   .counter 990,
   .counter 991,
   .counter 992,
@@ -28609,7 +36483,58 @@ def otherReferences_6656 : List (ClauseReference 130) := [
   .counter 1051,
   .counter 1052,
   .counter 1053,
-  .counter 1054,
+  .counter 1054]
+
+def otherModel_6699_6764 : Sat.Fmla := otherRefs_6699_6764.map otherInterpret
+
+theorem otherMap_6699_6764 : otherRefs_6699_6764.map otherInterpret = otherModel_6699_6764 := rfl
+
+theorem otherEq_6699_6764 : otherModel_6699_6764 = ThirteenPhaseSAT.other_refutation.node_6699_6764 := by
+  rfl
+
+def otherRefs_6634_6764 : List (ClauseReference 130) := otherRefs_6634_6699 ++ otherRefs_6699_6764
+
+def otherModel_6634_6764 : Sat.Fmla := otherModel_6634_6699 ++ otherModel_6699_6764
+
+theorem otherMap_6634_6764 : otherRefs_6634_6764.map otherInterpret = otherModel_6634_6764 := by
+  change (otherRefs_6634_6699 ++ otherRefs_6699_6764).map otherInterpret = otherModel_6634_6699 ++ otherModel_6699_6764
+  rw [List.map_append, otherMap_6634_6699, otherMap_6699_6764]
+
+theorem otherEq_6634_6764 : otherModel_6634_6764 = ThirteenPhaseSAT.other_refutation.node_6634_6764 := by
+  change otherModel_6634_6699 ++ otherModel_6699_6764 =
+    ThirteenPhaseSAT.other_refutation.node_6634_6699 ++
+      ThirteenPhaseSAT.other_refutation.node_6699_6764
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6634_6699 otherEq_6699_6764
+
+def otherRefs_6504_6764 : List (ClauseReference 130) := otherRefs_6504_6634 ++ otherRefs_6634_6764
+
+def otherModel_6504_6764 : Sat.Fmla := otherModel_6504_6634 ++ otherModel_6634_6764
+
+theorem otherMap_6504_6764 : otherRefs_6504_6764.map otherInterpret = otherModel_6504_6764 := by
+  change (otherRefs_6504_6634 ++ otherRefs_6634_6764).map otherInterpret = otherModel_6504_6634 ++ otherModel_6634_6764
+  rw [List.map_append, otherMap_6504_6634, otherMap_6634_6764]
+
+theorem otherEq_6504_6764 : otherModel_6504_6764 = ThirteenPhaseSAT.other_refutation.node_6504_6764 := by
+  change otherModel_6504_6634 ++ otherModel_6634_6764 =
+    ThirteenPhaseSAT.other_refutation.node_6504_6634 ++
+      ThirteenPhaseSAT.other_refutation.node_6634_6764
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6504_6634 otherEq_6634_6764
+
+def otherRefs_6244_6764 : List (ClauseReference 130) := otherRefs_6244_6504 ++ otherRefs_6504_6764
+
+def otherModel_6244_6764 : Sat.Fmla := otherModel_6244_6504 ++ otherModel_6504_6764
+
+theorem otherMap_6244_6764 : otherRefs_6244_6764.map otherInterpret = otherModel_6244_6764 := by
+  change (otherRefs_6244_6504 ++ otherRefs_6504_6764).map otherInterpret = otherModel_6244_6504 ++ otherModel_6504_6764
+  rw [List.map_append, otherMap_6244_6504, otherMap_6504_6764]
+
+theorem otherEq_6244_6764 : otherModel_6244_6764 = ThirteenPhaseSAT.other_refutation.node_6244_6764 := by
+  change otherModel_6244_6504 ++ otherModel_6504_6764 =
+    ThirteenPhaseSAT.other_refutation.node_6244_6504 ++
+      ThirteenPhaseSAT.other_refutation.node_6504_6764
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6244_6504 otherEq_6504_6764
+
+def otherRefs_6764_6829 : List (ClauseReference 130) := [
   .counter 1055,
   .counter 1056,
   .counter 1057,
@@ -28674,7 +36599,16 @@ def otherReferences_6656 : List (ClauseReference 130) := [
   .counter 1116,
   .counter 1117,
   .counter 1118,
-  .counter 1119,
+  .counter 1119]
+
+def otherModel_6764_6829 : Sat.Fmla := otherRefs_6764_6829.map otherInterpret
+
+theorem otherMap_6764_6829 : otherRefs_6764_6829.map otherInterpret = otherModel_6764_6829 := rfl
+
+theorem otherEq_6764_6829 : otherModel_6764_6829 = ThirteenPhaseSAT.other_refutation.node_6764_6829 := by
+  rfl
+
+def otherRefs_6829_6894 : List (ClauseReference 130) := [
   .counter 1120,
   .counter 1121,
   .counter 1122,
@@ -28739,7 +36673,30 @@ def otherReferences_6656 : List (ClauseReference 130) := [
   .counter 1181,
   .counter 1182,
   .counter 1183,
-  .counter 1184,
+  .counter 1184]
+
+def otherModel_6829_6894 : Sat.Fmla := otherRefs_6829_6894.map otherInterpret
+
+theorem otherMap_6829_6894 : otherRefs_6829_6894.map otherInterpret = otherModel_6829_6894 := rfl
+
+theorem otherEq_6829_6894 : otherModel_6829_6894 = ThirteenPhaseSAT.other_refutation.node_6829_6894 := by
+  rfl
+
+def otherRefs_6764_6894 : List (ClauseReference 130) := otherRefs_6764_6829 ++ otherRefs_6829_6894
+
+def otherModel_6764_6894 : Sat.Fmla := otherModel_6764_6829 ++ otherModel_6829_6894
+
+theorem otherMap_6764_6894 : otherRefs_6764_6894.map otherInterpret = otherModel_6764_6894 := by
+  change (otherRefs_6764_6829 ++ otherRefs_6829_6894).map otherInterpret = otherModel_6764_6829 ++ otherModel_6829_6894
+  rw [List.map_append, otherMap_6764_6829, otherMap_6829_6894]
+
+theorem otherEq_6764_6894 : otherModel_6764_6894 = ThirteenPhaseSAT.other_refutation.node_6764_6894 := by
+  change otherModel_6764_6829 ++ otherModel_6829_6894 =
+    ThirteenPhaseSAT.other_refutation.node_6764_6829 ++
+      ThirteenPhaseSAT.other_refutation.node_6829_6894
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6764_6829 otherEq_6829_6894
+
+def otherRefs_6894_6959 : List (ClauseReference 130) := [
   .counter 1185,
   .counter 1186,
   .counter 1187,
@@ -28757,9 +36714,7 @@ def otherReferences_6656 : List (ClauseReference 130) := [
   .counter 1199,
   .counter 1200,
   .counter 1201,
-  .counter 1202]
-
-def otherReferences_6912 : List (ClauseReference 130) := [
+  .counter 1202,
   .counter 1203,
   .counter 1204,
   .counter 1205,
@@ -28806,7 +36761,16 @@ def otherReferences_6912 : List (ClauseReference 130) := [
   .counter 1246,
   .counter 1247,
   .counter 1248,
-  .counter 1249,
+  .counter 1249]
+
+def otherModel_6894_6959 : Sat.Fmla := otherRefs_6894_6959.map otherInterpret
+
+theorem otherMap_6894_6959 : otherRefs_6894_6959.map otherInterpret = otherModel_6894_6959 := rfl
+
+theorem otherEq_6894_6959 : otherModel_6894_6959 = ThirteenPhaseSAT.other_refutation.node_6894_6959 := by
+  rfl
+
+def otherRefs_6959_7024 : List (ClauseReference 130) := [
   .counter 1250,
   .counter 1251,
   .counter 1252,
@@ -28871,7 +36835,44 @@ def otherReferences_6912 : List (ClauseReference 130) := [
   .counter 1311,
   .counter 1312,
   .counter 1313,
-  .counter 1314,
+  .counter 1314]
+
+def otherModel_6959_7024 : Sat.Fmla := otherRefs_6959_7024.map otherInterpret
+
+theorem otherMap_6959_7024 : otherRefs_6959_7024.map otherInterpret = otherModel_6959_7024 := rfl
+
+theorem otherEq_6959_7024 : otherModel_6959_7024 = ThirteenPhaseSAT.other_refutation.node_6959_7024 := by
+  rfl
+
+def otherRefs_6894_7024 : List (ClauseReference 130) := otherRefs_6894_6959 ++ otherRefs_6959_7024
+
+def otherModel_6894_7024 : Sat.Fmla := otherModel_6894_6959 ++ otherModel_6959_7024
+
+theorem otherMap_6894_7024 : otherRefs_6894_7024.map otherInterpret = otherModel_6894_7024 := by
+  change (otherRefs_6894_6959 ++ otherRefs_6959_7024).map otherInterpret = otherModel_6894_6959 ++ otherModel_6959_7024
+  rw [List.map_append, otherMap_6894_6959, otherMap_6959_7024]
+
+theorem otherEq_6894_7024 : otherModel_6894_7024 = ThirteenPhaseSAT.other_refutation.node_6894_7024 := by
+  change otherModel_6894_6959 ++ otherModel_6959_7024 =
+    ThirteenPhaseSAT.other_refutation.node_6894_6959 ++
+      ThirteenPhaseSAT.other_refutation.node_6959_7024
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6894_6959 otherEq_6959_7024
+
+def otherRefs_6764_7024 : List (ClauseReference 130) := otherRefs_6764_6894 ++ otherRefs_6894_7024
+
+def otherModel_6764_7024 : Sat.Fmla := otherModel_6764_6894 ++ otherModel_6894_7024
+
+theorem otherMap_6764_7024 : otherRefs_6764_7024.map otherInterpret = otherModel_6764_7024 := by
+  change (otherRefs_6764_6894 ++ otherRefs_6894_7024).map otherInterpret = otherModel_6764_6894 ++ otherModel_6894_7024
+  rw [List.map_append, otherMap_6764_6894, otherMap_6894_7024]
+
+theorem otherEq_6764_7024 : otherModel_6764_7024 = ThirteenPhaseSAT.other_refutation.node_6764_7024 := by
+  change otherModel_6764_6894 ++ otherModel_6894_7024 =
+    ThirteenPhaseSAT.other_refutation.node_6764_6894 ++
+      ThirteenPhaseSAT.other_refutation.node_6894_7024
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6764_6894 otherEq_6894_7024
+
+def otherRefs_7024_7089 : List (ClauseReference 130) := [
   .counter 1315,
   .counter 1316,
   .counter 1317,
@@ -28936,7 +36937,16 @@ def otherReferences_6912 : List (ClauseReference 130) := [
   .counter 1376,
   .counter 1377,
   .counter 1378,
-  .counter 1379,
+  .counter 1379]
+
+def otherModel_7024_7089 : Sat.Fmla := otherRefs_7024_7089.map otherInterpret
+
+theorem otherMap_7024_7089 : otherRefs_7024_7089.map otherInterpret = otherModel_7024_7089 := rfl
+
+theorem otherEq_7024_7089 : otherModel_7024_7089 = ThirteenPhaseSAT.other_refutation.node_7024_7089 := by
+  rfl
+
+def otherRefs_7089_7154 : List (ClauseReference 130) := [
   .counter 1380,
   .counter 1381,
   .counter 1382,
@@ -29001,7 +37011,30 @@ def otherReferences_6912 : List (ClauseReference 130) := [
   .counter 1441,
   .counter 1442,
   .counter 1443,
-  .counter 1444,
+  .counter 1444]
+
+def otherModel_7089_7154 : Sat.Fmla := otherRefs_7089_7154.map otherInterpret
+
+theorem otherMap_7089_7154 : otherRefs_7089_7154.map otherInterpret = otherModel_7089_7154 := rfl
+
+theorem otherEq_7089_7154 : otherModel_7089_7154 = ThirteenPhaseSAT.other_refutation.node_7089_7154 := by
+  rfl
+
+def otherRefs_7024_7154 : List (ClauseReference 130) := otherRefs_7024_7089 ++ otherRefs_7089_7154
+
+def otherModel_7024_7154 : Sat.Fmla := otherModel_7024_7089 ++ otherModel_7089_7154
+
+theorem otherMap_7024_7154 : otherRefs_7024_7154.map otherInterpret = otherModel_7024_7154 := by
+  change (otherRefs_7024_7089 ++ otherRefs_7089_7154).map otherInterpret = otherModel_7024_7089 ++ otherModel_7089_7154
+  rw [List.map_append, otherMap_7024_7089, otherMap_7089_7154]
+
+theorem otherEq_7024_7154 : otherModel_7024_7154 = ThirteenPhaseSAT.other_refutation.node_7024_7154 := by
+  change otherModel_7024_7089 ++ otherModel_7089_7154 =
+    ThirteenPhaseSAT.other_refutation.node_7024_7089 ++
+      ThirteenPhaseSAT.other_refutation.node_7089_7154
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7024_7089 otherEq_7089_7154
+
+def otherRefs_7154_7219 : List (ClauseReference 130) := [
   .counter 1445,
   .counter 1446,
   .counter 1447,
@@ -29015,9 +37048,7 @@ def otherReferences_6912 : List (ClauseReference 130) := [
   .counter 1455,
   .counter 1456,
   .counter 1457,
-  .counter 1458]
-
-def otherReferences_7168 : List (ClauseReference 130) := [
+  .counter 1458,
   .counter 1459,
   .counter 1460,
   .counter 1461,
@@ -29068,7 +37099,16 @@ def otherReferences_7168 : List (ClauseReference 130) := [
   .counter 1506,
   .counter 1507,
   .counter 1508,
-  .counter 1509,
+  .counter 1509]
+
+def otherModel_7154_7219 : Sat.Fmla := otherRefs_7154_7219.map otherInterpret
+
+theorem otherMap_7154_7219 : otherRefs_7154_7219.map otherInterpret = otherModel_7154_7219 := rfl
+
+theorem otherEq_7154_7219 : otherModel_7154_7219 = ThirteenPhaseSAT.other_refutation.node_7154_7219 := by
+  rfl
+
+def otherRefs_7219_7285 : List (ClauseReference 130) := [
   .counter 1510,
   .counter 1511,
   .counter 1512,
@@ -29134,7 +37174,72 @@ def otherReferences_7168 : List (ClauseReference 130) := [
   .counter 1572,
   .counter 1573,
   .counter 1574,
-  .counter 1575,
+  .counter 1575]
+
+def otherModel_7219_7285 : Sat.Fmla := otherRefs_7219_7285.map otherInterpret
+
+theorem otherMap_7219_7285 : otherRefs_7219_7285.map otherInterpret = otherModel_7219_7285 := rfl
+
+theorem otherEq_7219_7285 : otherModel_7219_7285 = ThirteenPhaseSAT.other_refutation.node_7219_7285 := by
+  rfl
+
+def otherRefs_7154_7285 : List (ClauseReference 130) := otherRefs_7154_7219 ++ otherRefs_7219_7285
+
+def otherModel_7154_7285 : Sat.Fmla := otherModel_7154_7219 ++ otherModel_7219_7285
+
+theorem otherMap_7154_7285 : otherRefs_7154_7285.map otherInterpret = otherModel_7154_7285 := by
+  change (otherRefs_7154_7219 ++ otherRefs_7219_7285).map otherInterpret = otherModel_7154_7219 ++ otherModel_7219_7285
+  rw [List.map_append, otherMap_7154_7219, otherMap_7219_7285]
+
+theorem otherEq_7154_7285 : otherModel_7154_7285 = ThirteenPhaseSAT.other_refutation.node_7154_7285 := by
+  change otherModel_7154_7219 ++ otherModel_7219_7285 =
+    ThirteenPhaseSAT.other_refutation.node_7154_7219 ++
+      ThirteenPhaseSAT.other_refutation.node_7219_7285
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7154_7219 otherEq_7219_7285
+
+def otherRefs_7024_7285 : List (ClauseReference 130) := otherRefs_7024_7154 ++ otherRefs_7154_7285
+
+def otherModel_7024_7285 : Sat.Fmla := otherModel_7024_7154 ++ otherModel_7154_7285
+
+theorem otherMap_7024_7285 : otherRefs_7024_7285.map otherInterpret = otherModel_7024_7285 := by
+  change (otherRefs_7024_7154 ++ otherRefs_7154_7285).map otherInterpret = otherModel_7024_7154 ++ otherModel_7154_7285
+  rw [List.map_append, otherMap_7024_7154, otherMap_7154_7285]
+
+theorem otherEq_7024_7285 : otherModel_7024_7285 = ThirteenPhaseSAT.other_refutation.node_7024_7285 := by
+  change otherModel_7024_7154 ++ otherModel_7154_7285 =
+    ThirteenPhaseSAT.other_refutation.node_7024_7154 ++
+      ThirteenPhaseSAT.other_refutation.node_7154_7285
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7024_7154 otherEq_7154_7285
+
+def otherRefs_6764_7285 : List (ClauseReference 130) := otherRefs_6764_7024 ++ otherRefs_7024_7285
+
+def otherModel_6764_7285 : Sat.Fmla := otherModel_6764_7024 ++ otherModel_7024_7285
+
+theorem otherMap_6764_7285 : otherRefs_6764_7285.map otherInterpret = otherModel_6764_7285 := by
+  change (otherRefs_6764_7024 ++ otherRefs_7024_7285).map otherInterpret = otherModel_6764_7024 ++ otherModel_7024_7285
+  rw [List.map_append, otherMap_6764_7024, otherMap_7024_7285]
+
+theorem otherEq_6764_7285 : otherModel_6764_7285 = ThirteenPhaseSAT.other_refutation.node_6764_7285 := by
+  change otherModel_6764_7024 ++ otherModel_7024_7285 =
+    ThirteenPhaseSAT.other_refutation.node_6764_7024 ++
+      ThirteenPhaseSAT.other_refutation.node_7024_7285
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6764_7024 otherEq_7024_7285
+
+def otherRefs_6244_7285 : List (ClauseReference 130) := otherRefs_6244_6764 ++ otherRefs_6764_7285
+
+def otherModel_6244_7285 : Sat.Fmla := otherModel_6244_6764 ++ otherModel_6764_7285
+
+theorem otherMap_6244_7285 : otherRefs_6244_7285.map otherInterpret = otherModel_6244_7285 := by
+  change (otherRefs_6244_6764 ++ otherRefs_6764_7285).map otherInterpret = otherModel_6244_6764 ++ otherModel_6764_7285
+  rw [List.map_append, otherMap_6244_6764, otherMap_6764_7285]
+
+theorem otherEq_6244_7285 : otherModel_6244_7285 = ThirteenPhaseSAT.other_refutation.node_6244_7285 := by
+  change otherModel_6244_6764 ++ otherModel_6764_7285 =
+    ThirteenPhaseSAT.other_refutation.node_6244_6764 ++
+      ThirteenPhaseSAT.other_refutation.node_6764_7285
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6244_6764 otherEq_6764_7285
+
+def otherRefs_7285_7350 : List (ClauseReference 130) := [
   .counter 1576,
   .counter 1577,
   .counter 1578,
@@ -29199,7 +37304,16 @@ def otherReferences_7168 : List (ClauseReference 130) := [
   .counter 1637,
   .counter 1638,
   .counter 1639,
-  .counter 1640,
+  .counter 1640]
+
+def otherModel_7285_7350 : Sat.Fmla := otherRefs_7285_7350.map otherInterpret
+
+theorem otherMap_7285_7350 : otherRefs_7285_7350.map otherInterpret = otherModel_7285_7350 := rfl
+
+theorem otherEq_7285_7350 : otherModel_7285_7350 = ThirteenPhaseSAT.other_refutation.node_7285_7350 := by
+  rfl
+
+def otherRefs_7350_7415 : List (ClauseReference 130) := [
   .counter 1641,
   .counter 1642,
   .counter 1643,
@@ -29264,7 +37378,30 @@ def otherReferences_7168 : List (ClauseReference 130) := [
   .counter 1702,
   .counter 1703,
   .counter 1704,
-  .counter 1705,
+  .counter 1705]
+
+def otherModel_7350_7415 : Sat.Fmla := otherRefs_7350_7415.map otherInterpret
+
+theorem otherMap_7350_7415 : otherRefs_7350_7415.map otherInterpret = otherModel_7350_7415 := rfl
+
+theorem otherEq_7350_7415 : otherModel_7350_7415 = ThirteenPhaseSAT.other_refutation.node_7350_7415 := by
+  rfl
+
+def otherRefs_7285_7415 : List (ClauseReference 130) := otherRefs_7285_7350 ++ otherRefs_7350_7415
+
+def otherModel_7285_7415 : Sat.Fmla := otherModel_7285_7350 ++ otherModel_7350_7415
+
+theorem otherMap_7285_7415 : otherRefs_7285_7415.map otherInterpret = otherModel_7285_7415 := by
+  change (otherRefs_7285_7350 ++ otherRefs_7350_7415).map otherInterpret = otherModel_7285_7350 ++ otherModel_7350_7415
+  rw [List.map_append, otherMap_7285_7350, otherMap_7350_7415]
+
+theorem otherEq_7285_7415 : otherModel_7285_7415 = ThirteenPhaseSAT.other_refutation.node_7285_7415 := by
+  change otherModel_7285_7350 ++ otherModel_7350_7415 =
+    ThirteenPhaseSAT.other_refutation.node_7285_7350 ++
+      ThirteenPhaseSAT.other_refutation.node_7350_7415
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7285_7350 otherEq_7350_7415
+
+def otherRefs_7415_7480 : List (ClauseReference 130) := [
   .counter 1706,
   .counter 1707,
   .counter 1708,
@@ -29273,9 +37410,7 @@ def otherReferences_7168 : List (ClauseReference 130) := [
   .counter 1711,
   .counter 1712,
   .counter 1713,
-  .counter 1714]
-
-def otherReferences_7424 : List (ClauseReference 130) := [
+  .counter 1714,
   .counter 1715,
   .counter 1716,
   .counter 1717,
@@ -29331,7 +37466,16 @@ def otherReferences_7424 : List (ClauseReference 130) := [
   .counter 1767,
   .counter 1768,
   .counter 1769,
-  .counter 1770,
+  .counter 1770]
+
+def otherModel_7415_7480 : Sat.Fmla := otherRefs_7415_7480.map otherInterpret
+
+theorem otherMap_7415_7480 : otherRefs_7415_7480.map otherInterpret = otherModel_7415_7480 := rfl
+
+theorem otherEq_7415_7480 : otherModel_7415_7480 = ThirteenPhaseSAT.other_refutation.node_7415_7480 := by
+  rfl
+
+def otherRefs_7480_7545 : List (ClauseReference 130) := [
   .counter 1771,
   .counter 1772,
   .counter 1773,
@@ -29396,7 +37540,44 @@ def otherReferences_7424 : List (ClauseReference 130) := [
   .counter 1832,
   .counter 1833,
   .counter 1834,
-  .counter 1835,
+  .counter 1835]
+
+def otherModel_7480_7545 : Sat.Fmla := otherRefs_7480_7545.map otherInterpret
+
+theorem otherMap_7480_7545 : otherRefs_7480_7545.map otherInterpret = otherModel_7480_7545 := rfl
+
+theorem otherEq_7480_7545 : otherModel_7480_7545 = ThirteenPhaseSAT.other_refutation.node_7480_7545 := by
+  rfl
+
+def otherRefs_7415_7545 : List (ClauseReference 130) := otherRefs_7415_7480 ++ otherRefs_7480_7545
+
+def otherModel_7415_7545 : Sat.Fmla := otherModel_7415_7480 ++ otherModel_7480_7545
+
+theorem otherMap_7415_7545 : otherRefs_7415_7545.map otherInterpret = otherModel_7415_7545 := by
+  change (otherRefs_7415_7480 ++ otherRefs_7480_7545).map otherInterpret = otherModel_7415_7480 ++ otherModel_7480_7545
+  rw [List.map_append, otherMap_7415_7480, otherMap_7480_7545]
+
+theorem otherEq_7415_7545 : otherModel_7415_7545 = ThirteenPhaseSAT.other_refutation.node_7415_7545 := by
+  change otherModel_7415_7480 ++ otherModel_7480_7545 =
+    ThirteenPhaseSAT.other_refutation.node_7415_7480 ++
+      ThirteenPhaseSAT.other_refutation.node_7480_7545
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7415_7480 otherEq_7480_7545
+
+def otherRefs_7285_7545 : List (ClauseReference 130) := otherRefs_7285_7415 ++ otherRefs_7415_7545
+
+def otherModel_7285_7545 : Sat.Fmla := otherModel_7285_7415 ++ otherModel_7415_7545
+
+theorem otherMap_7285_7545 : otherRefs_7285_7545.map otherInterpret = otherModel_7285_7545 := by
+  change (otherRefs_7285_7415 ++ otherRefs_7415_7545).map otherInterpret = otherModel_7285_7415 ++ otherModel_7415_7545
+  rw [List.map_append, otherMap_7285_7415, otherMap_7415_7545]
+
+theorem otherEq_7285_7545 : otherModel_7285_7545 = ThirteenPhaseSAT.other_refutation.node_7285_7545 := by
+  change otherModel_7285_7415 ++ otherModel_7415_7545 =
+    ThirteenPhaseSAT.other_refutation.node_7285_7415 ++
+      ThirteenPhaseSAT.other_refutation.node_7415_7545
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7285_7415 otherEq_7415_7545
+
+def otherRefs_7545_7610 : List (ClauseReference 130) := [
   .counter 1836,
   .counter 1837,
   .counter 1838,
@@ -29461,7 +37642,16 @@ def otherReferences_7424 : List (ClauseReference 130) := [
   .counter 1897,
   .counter 1898,
   .counter 1899,
-  .counter 1900,
+  .counter 1900]
+
+def otherModel_7545_7610 : Sat.Fmla := otherRefs_7545_7610.map otherInterpret
+
+theorem otherMap_7545_7610 : otherRefs_7545_7610.map otherInterpret = otherModel_7545_7610 := rfl
+
+theorem otherEq_7545_7610 : otherModel_7545_7610 = ThirteenPhaseSAT.other_refutation.node_7545_7610 := by
+  rfl
+
+def otherRefs_7610_7675 : List (ClauseReference 130) := [
   .counter 1901,
   .counter 1902,
   .counter 1903,
@@ -29526,14 +37716,35 @@ def otherReferences_7424 : List (ClauseReference 130) := [
   .counter 1962,
   .counter 1963,
   .counter 1964,
-  .counter 1965,
+  .counter 1965]
+
+def otherModel_7610_7675 : Sat.Fmla := otherRefs_7610_7675.map otherInterpret
+
+theorem otherMap_7610_7675 : otherRefs_7610_7675.map otherInterpret = otherModel_7610_7675 := rfl
+
+theorem otherEq_7610_7675 : otherModel_7610_7675 = ThirteenPhaseSAT.other_refutation.node_7610_7675 := by
+  rfl
+
+def otherRefs_7545_7675 : List (ClauseReference 130) := otherRefs_7545_7610 ++ otherRefs_7610_7675
+
+def otherModel_7545_7675 : Sat.Fmla := otherModel_7545_7610 ++ otherModel_7610_7675
+
+theorem otherMap_7545_7675 : otherRefs_7545_7675.map otherInterpret = otherModel_7545_7675 := by
+  change (otherRefs_7545_7610 ++ otherRefs_7610_7675).map otherInterpret = otherModel_7545_7610 ++ otherModel_7610_7675
+  rw [List.map_append, otherMap_7545_7610, otherMap_7610_7675]
+
+theorem otherEq_7545_7675 : otherModel_7545_7675 = ThirteenPhaseSAT.other_refutation.node_7545_7675 := by
+  change otherModel_7545_7610 ++ otherModel_7610_7675 =
+    ThirteenPhaseSAT.other_refutation.node_7545_7610 ++
+      ThirteenPhaseSAT.other_refutation.node_7610_7675
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7545_7610 otherEq_7610_7675
+
+def otherRefs_7675_7740 : List (ClauseReference 130) := [
   .counter 1966,
   .counter 1967,
   .counter 1968,
   .counter 1969,
-  .counter 1970]
-
-def otherReferences_7680 : List (ClauseReference 130) := [
+  .counter 1970,
   .counter 1971,
   .counter 1972,
   .counter 1973,
@@ -29593,7 +37804,16 @@ def otherReferences_7680 : List (ClauseReference 130) := [
   .counter 2027,
   .counter 2028,
   .counter 2029,
-  .counter 2030,
+  .counter 2030]
+
+def otherModel_7675_7740 : Sat.Fmla := otherRefs_7675_7740.map otherInterpret
+
+theorem otherMap_7675_7740 : otherRefs_7675_7740.map otherInterpret = otherModel_7675_7740 := rfl
+
+theorem otherEq_7675_7740 : otherModel_7675_7740 = ThirteenPhaseSAT.other_refutation.node_7675_7740 := by
+  rfl
+
+def otherRefs_7740_7805 : List (ClauseReference 130) := [
   .counter 2031,
   .counter 2032,
   .counter 2033,
@@ -29658,7 +37878,58 @@ def otherReferences_7680 : List (ClauseReference 130) := [
   .counter 2092,
   .counter 2093,
   .counter 2094,
-  .counter 2095,
+  .counter 2095]
+
+def otherModel_7740_7805 : Sat.Fmla := otherRefs_7740_7805.map otherInterpret
+
+theorem otherMap_7740_7805 : otherRefs_7740_7805.map otherInterpret = otherModel_7740_7805 := rfl
+
+theorem otherEq_7740_7805 : otherModel_7740_7805 = ThirteenPhaseSAT.other_refutation.node_7740_7805 := by
+  rfl
+
+def otherRefs_7675_7805 : List (ClauseReference 130) := otherRefs_7675_7740 ++ otherRefs_7740_7805
+
+def otherModel_7675_7805 : Sat.Fmla := otherModel_7675_7740 ++ otherModel_7740_7805
+
+theorem otherMap_7675_7805 : otherRefs_7675_7805.map otherInterpret = otherModel_7675_7805 := by
+  change (otherRefs_7675_7740 ++ otherRefs_7740_7805).map otherInterpret = otherModel_7675_7740 ++ otherModel_7740_7805
+  rw [List.map_append, otherMap_7675_7740, otherMap_7740_7805]
+
+theorem otherEq_7675_7805 : otherModel_7675_7805 = ThirteenPhaseSAT.other_refutation.node_7675_7805 := by
+  change otherModel_7675_7740 ++ otherModel_7740_7805 =
+    ThirteenPhaseSAT.other_refutation.node_7675_7740 ++
+      ThirteenPhaseSAT.other_refutation.node_7740_7805
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7675_7740 otherEq_7740_7805
+
+def otherRefs_7545_7805 : List (ClauseReference 130) := otherRefs_7545_7675 ++ otherRefs_7675_7805
+
+def otherModel_7545_7805 : Sat.Fmla := otherModel_7545_7675 ++ otherModel_7675_7805
+
+theorem otherMap_7545_7805 : otherRefs_7545_7805.map otherInterpret = otherModel_7545_7805 := by
+  change (otherRefs_7545_7675 ++ otherRefs_7675_7805).map otherInterpret = otherModel_7545_7675 ++ otherModel_7675_7805
+  rw [List.map_append, otherMap_7545_7675, otherMap_7675_7805]
+
+theorem otherEq_7545_7805 : otherModel_7545_7805 = ThirteenPhaseSAT.other_refutation.node_7545_7805 := by
+  change otherModel_7545_7675 ++ otherModel_7675_7805 =
+    ThirteenPhaseSAT.other_refutation.node_7545_7675 ++
+      ThirteenPhaseSAT.other_refutation.node_7675_7805
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7545_7675 otherEq_7675_7805
+
+def otherRefs_7285_7805 : List (ClauseReference 130) := otherRefs_7285_7545 ++ otherRefs_7545_7805
+
+def otherModel_7285_7805 : Sat.Fmla := otherModel_7285_7545 ++ otherModel_7545_7805
+
+theorem otherMap_7285_7805 : otherRefs_7285_7805.map otherInterpret = otherModel_7285_7805 := by
+  change (otherRefs_7285_7545 ++ otherRefs_7545_7805).map otherInterpret = otherModel_7285_7545 ++ otherModel_7545_7805
+  rw [List.map_append, otherMap_7285_7545, otherMap_7545_7805]
+
+theorem otherEq_7285_7805 : otherModel_7285_7805 = ThirteenPhaseSAT.other_refutation.node_7285_7805 := by
+  change otherModel_7285_7545 ++ otherModel_7545_7805 =
+    ThirteenPhaseSAT.other_refutation.node_7285_7545 ++
+      ThirteenPhaseSAT.other_refutation.node_7545_7805
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7285_7545 otherEq_7545_7805
+
+def otherRefs_7805_7870 : List (ClauseReference 130) := [
   .counter 2096,
   .counter 2097,
   .counter 2098,
@@ -29723,7 +37994,16 @@ def otherReferences_7680 : List (ClauseReference 130) := [
   .counter 2158,
   .counter 2159,
   .counter 2160,
-  .counter 2161,
+  .counter 2161]
+
+def otherModel_7805_7870 : Sat.Fmla := otherRefs_7805_7870.map otherInterpret
+
+theorem otherMap_7805_7870 : otherRefs_7805_7870.map otherInterpret = otherModel_7805_7870 := rfl
+
+theorem otherEq_7805_7870 : otherModel_7805_7870 = ThirteenPhaseSAT.other_refutation.node_7805_7870 := by
+  rfl
+
+def otherRefs_7870_7935 : List (ClauseReference 130) := [
   .counter 2162,
   .counter 2163,
   .counter 2164,
@@ -29788,10 +38068,31 @@ def otherReferences_7680 : List (ClauseReference 130) := [
   .counter 2223,
   .counter 2224,
   .counter 2225,
-  .counter 2226,
-  .counter 2227]
+  .counter 2226]
 
-def otherReferences_7936 : List (ClauseReference 130) := [
+def otherModel_7870_7935 : Sat.Fmla := otherRefs_7870_7935.map otherInterpret
+
+theorem otherMap_7870_7935 : otherRefs_7870_7935.map otherInterpret = otherModel_7870_7935 := rfl
+
+theorem otherEq_7870_7935 : otherModel_7870_7935 = ThirteenPhaseSAT.other_refutation.node_7870_7935 := by
+  rfl
+
+def otherRefs_7805_7935 : List (ClauseReference 130) := otherRefs_7805_7870 ++ otherRefs_7870_7935
+
+def otherModel_7805_7935 : Sat.Fmla := otherModel_7805_7870 ++ otherModel_7870_7935
+
+theorem otherMap_7805_7935 : otherRefs_7805_7935.map otherInterpret = otherModel_7805_7935 := by
+  change (otherRefs_7805_7870 ++ otherRefs_7870_7935).map otherInterpret = otherModel_7805_7870 ++ otherModel_7870_7935
+  rw [List.map_append, otherMap_7805_7870, otherMap_7870_7935]
+
+theorem otherEq_7805_7935 : otherModel_7805_7935 = ThirteenPhaseSAT.other_refutation.node_7805_7935 := by
+  change otherModel_7805_7870 ++ otherModel_7870_7935 =
+    ThirteenPhaseSAT.other_refutation.node_7805_7870 ++
+      ThirteenPhaseSAT.other_refutation.node_7870_7935
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7805_7870 otherEq_7870_7935
+
+def otherRefs_7935_8000 : List (ClauseReference 130) := [
+  .counter 2227,
   .counter 2228,
   .counter 2229,
   .counter 2230,
@@ -29855,7 +38156,16 @@ def otherReferences_7936 : List (ClauseReference 130) := [
   .counter 2288,
   .counter 2289,
   .counter 2290,
-  .counter 2291,
+  .counter 2291]
+
+def otherModel_7935_8000 : Sat.Fmla := otherRefs_7935_8000.map otherInterpret
+
+theorem otherMap_7935_8000 : otherRefs_7935_8000.map otherInterpret = otherModel_7935_8000 := rfl
+
+theorem otherEq_7935_8000 : otherModel_7935_8000 = ThirteenPhaseSAT.other_refutation.node_7935_8000 := by
+  rfl
+
+def otherRefs_8000_8065 : List (ClauseReference 130) := [
   .counter 2292,
   .counter 2293,
   .counter 2294,
@@ -29920,7 +38230,44 @@ def otherReferences_7936 : List (ClauseReference 130) := [
   .counter 2353,
   .counter 2354,
   .counter 2355,
-  .counter 2356,
+  .counter 2356]
+
+def otherModel_8000_8065 : Sat.Fmla := otherRefs_8000_8065.map otherInterpret
+
+theorem otherMap_8000_8065 : otherRefs_8000_8065.map otherInterpret = otherModel_8000_8065 := rfl
+
+theorem otherEq_8000_8065 : otherModel_8000_8065 = ThirteenPhaseSAT.other_refutation.node_8000_8065 := by
+  rfl
+
+def otherRefs_7935_8065 : List (ClauseReference 130) := otherRefs_7935_8000 ++ otherRefs_8000_8065
+
+def otherModel_7935_8065 : Sat.Fmla := otherModel_7935_8000 ++ otherModel_8000_8065
+
+theorem otherMap_7935_8065 : otherRefs_7935_8065.map otherInterpret = otherModel_7935_8065 := by
+  change (otherRefs_7935_8000 ++ otherRefs_8000_8065).map otherInterpret = otherModel_7935_8000 ++ otherModel_8000_8065
+  rw [List.map_append, otherMap_7935_8000, otherMap_8000_8065]
+
+theorem otherEq_7935_8065 : otherModel_7935_8065 = ThirteenPhaseSAT.other_refutation.node_7935_8065 := by
+  change otherModel_7935_8000 ++ otherModel_8000_8065 =
+    ThirteenPhaseSAT.other_refutation.node_7935_8000 ++
+      ThirteenPhaseSAT.other_refutation.node_8000_8065
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7935_8000 otherEq_8000_8065
+
+def otherRefs_7805_8065 : List (ClauseReference 130) := otherRefs_7805_7935 ++ otherRefs_7935_8065
+
+def otherModel_7805_8065 : Sat.Fmla := otherModel_7805_7935 ++ otherModel_7935_8065
+
+theorem otherMap_7805_8065 : otherRefs_7805_8065.map otherInterpret = otherModel_7805_8065 := by
+  change (otherRefs_7805_7935 ++ otherRefs_7935_8065).map otherInterpret = otherModel_7805_7935 ++ otherModel_7935_8065
+  rw [List.map_append, otherMap_7805_7935, otherMap_7935_8065]
+
+theorem otherEq_7805_8065 : otherModel_7805_8065 = ThirteenPhaseSAT.other_refutation.node_7805_8065 := by
+  change otherModel_7805_7935 ++ otherModel_7935_8065 =
+    ThirteenPhaseSAT.other_refutation.node_7805_7935 ++
+      ThirteenPhaseSAT.other_refutation.node_7935_8065
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7805_7935 otherEq_7935_8065
+
+def otherRefs_8065_8130 : List (ClauseReference 130) := [
   .counter 2357,
   .counter 2358,
   .counter 2359,
@@ -29985,7 +38332,16 @@ def otherReferences_7936 : List (ClauseReference 130) := [
   .counter 2418,
   .counter 2419,
   .counter 2420,
-  .counter 2421,
+  .counter 2421]
+
+def otherModel_8065_8130 : Sat.Fmla := otherRefs_8065_8130.map otherInterpret
+
+theorem otherMap_8065_8130 : otherRefs_8065_8130.map otherInterpret = otherModel_8065_8130 := rfl
+
+theorem otherEq_8065_8130 : otherModel_8065_8130 = ThirteenPhaseSAT.other_refutation.node_8065_8130 := by
+  rfl
+
+def otherRefs_8130_8195 : List (ClauseReference 130) := [
   .counter 2422,
   .counter 2423,
   .counter 2424,
@@ -30047,12 +38403,33 @@ def otherReferences_7936 : List (ClauseReference 130) := [
   .counter 2482,
   .counter 2483,
   .counter 2484,
-  .counter 2485]
-
-def otherReferences_8192 : List (ClauseReference 130) := [
+  .counter 2485,
   .counter 2486,
   .counter 2487,
-  .counter 2488,
+  .counter 2488]
+
+def otherModel_8130_8195 : Sat.Fmla := otherRefs_8130_8195.map otherInterpret
+
+theorem otherMap_8130_8195 : otherRefs_8130_8195.map otherInterpret = otherModel_8130_8195 := rfl
+
+theorem otherEq_8130_8195 : otherModel_8130_8195 = ThirteenPhaseSAT.other_refutation.node_8130_8195 := by
+  rfl
+
+def otherRefs_8065_8195 : List (ClauseReference 130) := otherRefs_8065_8130 ++ otherRefs_8130_8195
+
+def otherModel_8065_8195 : Sat.Fmla := otherModel_8065_8130 ++ otherModel_8130_8195
+
+theorem otherMap_8065_8195 : otherRefs_8065_8195.map otherInterpret = otherModel_8065_8195 := by
+  change (otherRefs_8065_8130 ++ otherRefs_8130_8195).map otherInterpret = otherModel_8065_8130 ++ otherModel_8130_8195
+  rw [List.map_append, otherMap_8065_8130, otherMap_8130_8195]
+
+theorem otherEq_8065_8195 : otherModel_8065_8195 = ThirteenPhaseSAT.other_refutation.node_8065_8195 := by
+  change otherModel_8065_8130 ++ otherModel_8130_8195 =
+    ThirteenPhaseSAT.other_refutation.node_8065_8130 ++
+      ThirteenPhaseSAT.other_refutation.node_8130_8195
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_8065_8130 otherEq_8130_8195
+
+def otherRefs_8195_8260 : List (ClauseReference 130) := [
   .counter 2489,
   .counter 2490,
   .counter 2491,
@@ -30117,7 +38494,16 @@ def otherReferences_8192 : List (ClauseReference 130) := [
   .counter 2556,
   .counter 2557,
   .counter 2558,
-  .counter 2559,
+  .counter 2559]
+
+def otherModel_8195_8260 : Sat.Fmla := otherRefs_8195_8260.map otherInterpret
+
+theorem otherMap_8195_8260 : otherRefs_8195_8260.map otherInterpret = otherModel_8195_8260 := rfl
+
+theorem otherEq_8195_8260 : otherModel_8195_8260 = ThirteenPhaseSAT.other_refutation.node_8195_8260 := by
+  rfl
+
+def otherRefs_8260_8326 : List (ClauseReference 130) := [
   .counter 2560,
   .counter 2565,
   .counter 2566,
@@ -30185,49 +38571,120 @@ def otherReferences_8192 : List (ClauseReference 130) := [
   .six 50,
   .six 51]
 
-def otherInitialReferences : List (ClauseReference 130) :=
-  otherReferences_0 ++
-  otherReferences_256 ++
-  otherReferences_512 ++
-  otherReferences_768 ++
-  otherReferences_1024 ++
-  otherReferences_1280 ++
-  otherReferences_1536 ++
-  otherReferences_1792 ++
-  otherReferences_2048 ++
-  otherReferences_2304 ++
-  otherReferences_2560 ++
-  otherReferences_2816 ++
-  otherReferences_3072 ++
-  otherReferences_3328 ++
-  otherReferences_3584 ++
-  otherReferences_3840 ++
-  otherReferences_4096 ++
-  otherReferences_4352 ++
-  otherReferences_4608 ++
-  otherReferences_4864 ++
-  otherReferences_5120 ++
-  otherReferences_5376 ++
-  otherReferences_5632 ++
-  otherReferences_5888 ++
-  otherReferences_6144 ++
-  otherReferences_6400 ++
-  otherReferences_6656 ++
-  otherReferences_6912 ++
-  otherReferences_7168 ++
-  otherReferences_7424 ++
-  otherReferences_7680 ++
-  otherReferences_7936 ++
-  otherReferences_8192
+def otherModel_8260_8326 : Sat.Fmla := otherRefs_8260_8326.map otherInterpret
 
-def otherModelFormula : Sat.Fmla :=
-  otherInitialReferences.map
-    (interpretReference (by decide : 0 < 260) Projected.certificateBatches
-      (Finset.univ \ eightRows) otherCounterSlots otherCounterInput 4)
+theorem otherMap_8260_8326 : otherRefs_8260_8326.map otherInterpret = otherModel_8260_8326 := rfl
+
+theorem otherEq_8260_8326 : otherModel_8260_8326 = ThirteenPhaseSAT.other_refutation.node_8260_8326 := by
+  rfl
+
+def otherRefs_8195_8326 : List (ClauseReference 130) := otherRefs_8195_8260 ++ otherRefs_8260_8326
+
+def otherModel_8195_8326 : Sat.Fmla := otherModel_8195_8260 ++ otherModel_8260_8326
+
+theorem otherMap_8195_8326 : otherRefs_8195_8326.map otherInterpret = otherModel_8195_8326 := by
+  change (otherRefs_8195_8260 ++ otherRefs_8260_8326).map otherInterpret = otherModel_8195_8260 ++ otherModel_8260_8326
+  rw [List.map_append, otherMap_8195_8260, otherMap_8260_8326]
+
+theorem otherEq_8195_8326 : otherModel_8195_8326 = ThirteenPhaseSAT.other_refutation.node_8195_8326 := by
+  change otherModel_8195_8260 ++ otherModel_8260_8326 =
+    ThirteenPhaseSAT.other_refutation.node_8195_8260 ++
+      ThirteenPhaseSAT.other_refutation.node_8260_8326
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_8195_8260 otherEq_8260_8326
+
+def otherRefs_8065_8326 : List (ClauseReference 130) := otherRefs_8065_8195 ++ otherRefs_8195_8326
+
+def otherModel_8065_8326 : Sat.Fmla := otherModel_8065_8195 ++ otherModel_8195_8326
+
+theorem otherMap_8065_8326 : otherRefs_8065_8326.map otherInterpret = otherModel_8065_8326 := by
+  change (otherRefs_8065_8195 ++ otherRefs_8195_8326).map otherInterpret = otherModel_8065_8195 ++ otherModel_8195_8326
+  rw [List.map_append, otherMap_8065_8195, otherMap_8195_8326]
+
+theorem otherEq_8065_8326 : otherModel_8065_8326 = ThirteenPhaseSAT.other_refutation.node_8065_8326 := by
+  change otherModel_8065_8195 ++ otherModel_8195_8326 =
+    ThirteenPhaseSAT.other_refutation.node_8065_8195 ++
+      ThirteenPhaseSAT.other_refutation.node_8195_8326
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_8065_8195 otherEq_8195_8326
+
+def otherRefs_7805_8326 : List (ClauseReference 130) := otherRefs_7805_8065 ++ otherRefs_8065_8326
+
+def otherModel_7805_8326 : Sat.Fmla := otherModel_7805_8065 ++ otherModel_8065_8326
+
+theorem otherMap_7805_8326 : otherRefs_7805_8326.map otherInterpret = otherModel_7805_8326 := by
+  change (otherRefs_7805_8065 ++ otherRefs_8065_8326).map otherInterpret = otherModel_7805_8065 ++ otherModel_8065_8326
+  rw [List.map_append, otherMap_7805_8065, otherMap_8065_8326]
+
+theorem otherEq_7805_8326 : otherModel_7805_8326 = ThirteenPhaseSAT.other_refutation.node_7805_8326 := by
+  change otherModel_7805_8065 ++ otherModel_8065_8326 =
+    ThirteenPhaseSAT.other_refutation.node_7805_8065 ++
+      ThirteenPhaseSAT.other_refutation.node_8065_8326
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7805_8065 otherEq_8065_8326
+
+def otherRefs_7285_8326 : List (ClauseReference 130) := otherRefs_7285_7805 ++ otherRefs_7805_8326
+
+def otherModel_7285_8326 : Sat.Fmla := otherModel_7285_7805 ++ otherModel_7805_8326
+
+theorem otherMap_7285_8326 : otherRefs_7285_8326.map otherInterpret = otherModel_7285_8326 := by
+  change (otherRefs_7285_7805 ++ otherRefs_7805_8326).map otherInterpret = otherModel_7285_7805 ++ otherModel_7805_8326
+  rw [List.map_append, otherMap_7285_7805, otherMap_7805_8326]
+
+theorem otherEq_7285_8326 : otherModel_7285_8326 = ThirteenPhaseSAT.other_refutation.node_7285_8326 := by
+  change otherModel_7285_7805 ++ otherModel_7805_8326 =
+    ThirteenPhaseSAT.other_refutation.node_7285_7805 ++
+      ThirteenPhaseSAT.other_refutation.node_7805_8326
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_7285_7805 otherEq_7805_8326
+
+def otherRefs_6244_8326 : List (ClauseReference 130) := otherRefs_6244_7285 ++ otherRefs_7285_8326
+
+def otherModel_6244_8326 : Sat.Fmla := otherModel_6244_7285 ++ otherModel_7285_8326
+
+theorem otherMap_6244_8326 : otherRefs_6244_8326.map otherInterpret = otherModel_6244_8326 := by
+  change (otherRefs_6244_7285 ++ otherRefs_7285_8326).map otherInterpret = otherModel_6244_7285 ++ otherModel_7285_8326
+  rw [List.map_append, otherMap_6244_7285, otherMap_7285_8326]
+
+theorem otherEq_6244_8326 : otherModel_6244_8326 = ThirteenPhaseSAT.other_refutation.node_6244_8326 := by
+  change otherModel_6244_7285 ++ otherModel_7285_8326 =
+    ThirteenPhaseSAT.other_refutation.node_6244_7285 ++
+      ThirteenPhaseSAT.other_refutation.node_7285_8326
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_6244_7285 otherEq_7285_8326
+
+def otherRefs_4163_8326 : List (ClauseReference 130) := otherRefs_4163_6244 ++ otherRefs_6244_8326
+
+def otherModel_4163_8326 : Sat.Fmla := otherModel_4163_6244 ++ otherModel_6244_8326
+
+theorem otherMap_4163_8326 : otherRefs_4163_8326.map otherInterpret = otherModel_4163_8326 := by
+  change (otherRefs_4163_6244 ++ otherRefs_6244_8326).map otherInterpret = otherModel_4163_6244 ++ otherModel_6244_8326
+  rw [List.map_append, otherMap_4163_6244, otherMap_6244_8326]
+
+theorem otherEq_4163_8326 : otherModel_4163_8326 = ThirteenPhaseSAT.other_refutation.node_4163_8326 := by
+  change otherModel_4163_6244 ++ otherModel_6244_8326 =
+    ThirteenPhaseSAT.other_refutation.node_4163_6244 ++
+      ThirteenPhaseSAT.other_refutation.node_6244_8326
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_4163_6244 otherEq_6244_8326
+
+def otherRefs_0_8326 : List (ClauseReference 130) := otherRefs_0_4163 ++ otherRefs_4163_8326
+
+def otherModel_0_8326 : Sat.Fmla := otherModel_0_4163 ++ otherModel_4163_8326
+
+theorem otherMap_0_8326 : otherRefs_0_8326.map otherInterpret = otherModel_0_8326 := by
+  change (otherRefs_0_4163 ++ otherRefs_4163_8326).map otherInterpret = otherModel_0_4163 ++ otherModel_4163_8326
+  rw [List.map_append, otherMap_0_4163, otherMap_4163_8326]
+
+theorem otherEq_0_8326 : otherModel_0_8326 = ThirteenPhaseSAT.other_refutation.node_0_8326 := by
+  change otherModel_0_4163 ++ otherModel_4163_8326 =
+    ThirteenPhaseSAT.other_refutation.node_0_4163 ++
+      ThirteenPhaseSAT.other_refutation.node_4163_8326
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) otherEq_0_4163 otherEq_4163_8326
+
+def otherInitialReferences : List (ClauseReference 130) := otherRefs_0_8326
+
+def otherModelFormula : Sat.Fmla := otherModel_0_8326
+
+theorem otherInitialReferences_map :
+    otherInitialReferences.map otherInterpret = otherModelFormula := otherMap_0_8326
 
 theorem otherModelFormula_eq :
-    otherModelFormula = ThirteenPhaseSAT.other_refutation.formula := by
-  decide +kernel
+    otherModelFormula = ThirteenPhaseSAT.other_refutation.formula := otherEq_0_8326
 
 #print axioms otherModelFormula_eq
 

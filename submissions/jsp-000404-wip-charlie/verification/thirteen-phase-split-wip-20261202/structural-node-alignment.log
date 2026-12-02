@@ -1,0 +1,1 @@
+'local_alignment' depends on axioms: [propext, Classical.choice, Quot.sound]

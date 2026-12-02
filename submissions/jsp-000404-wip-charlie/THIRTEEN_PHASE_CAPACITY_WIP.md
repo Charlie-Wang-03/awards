@@ -190,6 +190,22 @@ shared phases and every coherent triple, and gives pairwise disjoint supports.
 It has no assumed capacity bound. This supplies the geometric-to-finite-row
 interface needed after the remaining formula checks.
 
+The downstream candidate sources `ThirteenPhasePackingLogic`,
+`ThirteenPhaseCapacity`, `ThirteenPhaseScheduleCapacity`, `OrderedThirteenPhase`,
+`PlanarThirteenPhaseThreshold`, and `OriginalOneSixtyCases` have been written.
+They are not yet claimed as checked: their imports await completion of the
+batch family, both importable refutations, and exact CNF equality. They are
+outside the current umbrella, whose completed endpoint remains N<=80.
+
+A monolithic alignment probe for the 2,654 retained structural clauses of the
+other-row CNF exhausted a 4 GiB kernel memory limit; this failed check is not
+accepted evidence. A 65-clause actual formula subtree then passed direct
+definitional equality at the same limit. The full generated CNF model now
+uses the original balanced formula tree, checks leaves of at most 128 clauses,
+and composes their equalities by congruence. The larger monolithic `rfl`
+experiment was canceled after the bounded-subtree success. Full alignment
+remains pending; no clauses or proof obligations have been removed.
+
 The larger all-four-core master timed out after 240 seconds and was not
 restarted unchanged. Splitting by occupied length plus the stronger six-row
 propagation produced the two refutations above. Merely choosing a phase with

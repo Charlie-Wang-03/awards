@@ -49,6 +49,7 @@ namespace JSP000404Research.ThirteenPhase
 
 set_option maxRecDepth 262144
 set_option maxHeartbeats 0
+set_option Elab.async false
 
 '''
     for name, stem, lengths, threshold, count, budget in (
@@ -72,28 +73,59 @@ set_option maxHeartbeats 0
                 references.append(f'.counter {counter[clause]}')
             else:
                 raise ValueError(f'Unclassified clause {stem}:{i}: {clause}')
-        pieces = []
-        for start in range(0, len(references), 256):
-            piece = f'{name}References_{start}'
-            pieces.append(piece)
-            text += f'def {piece} : List (ClauseReference {slots}) := [\n  '
-            text += ',\n  '.join(references[start:start+256]) + ']\n\n'
-        text += f'def {name}InitialReferences : List (ClauseReference {slots}) :=\n  '
-        text += ' ++\n  '.join(pieces) + '\n\n'
         active = 'eightRows' if name == 'eight' else '(Finset.univ \\ eightRows)'
-        text += f'''def {name}ModelFormula : Sat.Fmla :=
-  {name}InitialReferences.map
-    (interpretReference (by decide : 0 < {count}) Projected.certificateBatches
-      {active} {name}CounterSlots {name}CounterInput {budget})
+        text += f'''def {name}Interpret : ClauseReference {slots} → Sat.Clause :=
+  interpretReference (by decide : 0 < {count}) Projected.certificateBatches
+    {active} {name}CounterSlots {name}CounterInput {budget}
+
+'''
+        leaves = 0
+        def emit(start, stop):
+            nonlocal text, leaves
+            suffix=f'{start}_{stop}'
+            refs=f'{name}Refs_{suffix}'; model=f'{name}Model_{suffix}'
+            eq=f'{name}Eq_{suffix}'; mapped=f'{name}Map_{suffix}'
+            node=f'ThirteenPhaseSAT.{name}_refutation.node_{suffix}'
+            if stop-start <= 128:
+                leaves += 1
+                text += f'def {refs} : List (ClauseReference {slots}) := [\n  '
+                text += ',\n  '.join(references[start:stop]) + ']\n\n'
+                text += f'def {model} : Sat.Fmla := {refs}.map {name}Interpret\n\n'
+                text += f'theorem {mapped} : {refs}.map {name}Interpret = {model} := rfl\n\n'
+                text += f'theorem {eq} : {model} = {node} := by\n  rfl\n\n'
+            else:
+                mid=(start+stop)//2
+                lr,lm,le,lmap=emit(start,mid)
+                rr,rm,re,rmap=emit(mid,stop)
+                text += f'def {refs} : List (ClauseReference {slots}) := {lr} ++ {rr}\n\n'
+                text += f'def {model} : Sat.Fmla := {lm} ++ {rm}\n\n'
+                text += f'''theorem {mapped} : {refs}.map {name}Interpret = {model} := by
+  change ({lr} ++ {rr}).map {name}Interpret = {lm} ++ {rm}
+  rw [List.map_append, {lmap}, {rmap}]
+
+theorem {eq} : {model} = {node} := by
+  change {lm} ++ {rm} =
+    ThirteenPhaseSAT.{name}_refutation.node_{start}_{mid} ++
+      ThirteenPhaseSAT.{name}_refutation.node_{mid}_{stop}
+  exact congrArg₂ (fun (a b : Sat.Fmla) ↦ a ++ b) {le} {re}
+
+'''
+            return refs,model,eq,mapped
+        refs,model,eq,mapped=emit(0,len(references))
+        text += f'''def {name}InitialReferences : List (ClauseReference {slots}) := {refs}
+
+def {name}ModelFormula : Sat.Fmla := {model}
+
+theorem {name}InitialReferences_map :
+    {name}InitialReferences.map {name}Interpret = {name}ModelFormula := {mapped}
 
 theorem {name}ModelFormula_eq :
-    {name}ModelFormula = ThirteenPhaseSAT.{name}_refutation.formula := by
-  decide +kernel
+    {name}ModelFormula = ThirteenPhaseSAT.{name}_refutation.formula := {eq}
 
 #print axioms {name}ModelFormula_eq
 
 '''
-        print(f'{name}: {len(references)} exact references, {len(pieces)} source chunks')
+        print(f'{name}: {len(references)} exact references, {leaves} formula-tree leaves for kernel checking')
     text += 'end JSP000404Research.ThirteenPhase\n'
     Path('JSP000404Research/ThirteenPhaseCNFModel.lean').write_text(text, encoding='utf-8', newline='\n')
 
